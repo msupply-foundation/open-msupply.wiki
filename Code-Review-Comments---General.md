@@ -5,6 +5,10 @@ This page aims to support common code review comments and feedback to open-mSupp
 As a code reviewer, we recommend you point to the explanations here when referring to a common code review feedback.
 If you find yourself making a similar comment regularly add it here so we can improve our knowledge base and support new developers learning without repeating yourself too often.
 
+See also:
+[Code Review Comments for Rust](Code-Review-Comments---Rust)
+[Code Review Comments for Typescript](Code-Review-Comments---Typescript)
+
 ## Prefer a simple solution over a complex one
 Experienced Developers often argue for a simple solution rather than a complex and re-usable approach.
 **Why?**
