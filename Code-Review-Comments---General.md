@@ -10,8 +10,8 @@ See also:
 - [Code Review Comments for Typescript](Code-Review-Comments---Typescript)
 
 ## Prefer a simple solution over a complex one
-Experienced Developers often argue for a simple solution rather than a complex and re-usable approach.
-**Why?**
+Experienced Developers often argue for a simple solution rather than a complex and re-usable approach.  
+**Why?**. 
 Complex code is hard to read, debug and understand, which means it can take time to review, test and is more likely to contain errors.
 
 We often end up with overly complex or complicated code when...
