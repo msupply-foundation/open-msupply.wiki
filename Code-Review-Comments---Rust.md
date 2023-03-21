@@ -1,7 +1,12 @@
-# Code Review Comments/Preferences
-For our rust code, we recommend reviewing the clippy Lint list
-https://rust-lang.github.io/rust-clippy/master/index.html
+# Code Review Comments/Preferences for mSupply Rust Code
 
+## Run Clippy
+Installing and running clippy can help identify a lot of common rust style issues, see https://github.com/rust-lang/rust-clippy
+
+Unfortunately, a lot of our code doesn't follow clippy style guides right now, so it can be hard to identify where your code represented amongst other errors.
+
+The list of clippy lints can be found here:
+https://rust-lang.github.io/rust-clippy/master/index.html
 
 ## Prefer `.to_string()`
 When working with strings in rust, there's a number of ways to convert a `str` value into a Owned String.
