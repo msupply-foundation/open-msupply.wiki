@@ -44,6 +44,7 @@ fn uppercaseFirstLetter(str:string): string{
 ```
 
 **Suggestion**
+
 "It's unlikely we'll need to uppercase anything but the first character of the string so a simpler solution like this could be considered."
 ```
 function uppercaseFirstLetter(str: string): string {
