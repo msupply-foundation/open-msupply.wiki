@@ -17,7 +17,7 @@ We often end up with overly complex or complicated code when...
 
 If one of these factors is encouraging you to choose a complex solution, it might be worth discussing your solution with another developer to get another brain on the task.
 
-Obviously sometimes we need complex code, and some problems are inherently complex, we need to identify the issue.
+Obviously sometimes we need complex code, and some problems are inherently complex, it isn't always possible to simplify.
 
 When using this comment, it should always come with a suggestion on how to simplify the code.
 
