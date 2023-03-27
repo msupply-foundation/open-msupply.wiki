@@ -14,7 +14,7 @@ When working with strings in rust, there's a number of ways to convert a `str` v
 Given this code:
 `let hello = "Hello World";`
 
-However we prefer using
+We prefer using
 ```
 let hello = hello.to_string();
 ``` 
