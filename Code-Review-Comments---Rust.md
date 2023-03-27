@@ -14,19 +14,14 @@ When working with strings in rust, there's a number of ways to convert a `str` v
 Given this code:
 `let hello = "Hello World";`
 
-You could convert `hello` to a owned string with
-
-`let hello = hello.to_owned();`
-
-or 
-
-`let hello = String::from(hello);`
-
 However we prefer using
 ```
 let hello = hello.to_string();
 ``` 
+
 This is fast to type, is easy to read, and logically the easiest to follow for less experienced rust developers.
+
+**Avoid** alternatives such as `let hello = hello.to_owned();` or `let hello = String::from(hello);`
 
 ## Record `modified_datetime` and `created_datetime` in database records
 
