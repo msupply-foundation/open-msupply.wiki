@@ -15,8 +15,11 @@ Given this code:
 `let hello = "Hello World";`
 
 You could convert `hello` to a owned string with
+
 `let hello = hello.to_owned();`
+
 or 
+
 `let hello = String::from(hello);`
 
 However we prefer using
