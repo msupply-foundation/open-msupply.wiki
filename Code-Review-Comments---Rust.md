@@ -24,3 +24,8 @@ However we prefer using
 let hello = hello.to_string();
 ``` 
 This is fast to type, is easy to read, and logically the easiest to follow for less experienced rust developers.
+
+## Record `modified_datetime` and `created_datetime` in database records
+
+When investigating an issue, it is often helpful to see when a record was first created and when it was last modified.
+For most records that can be updated (e.g. master_data records, user accounts, items, etc) `modified_datetime` and `created_datetime` should be recorded in the database.
