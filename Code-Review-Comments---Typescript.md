@@ -61,7 +61,7 @@ This can be accomplished using a `_one` and `_other` suffix on the translation k
 
 `example.ts`
 ```
-const t = useTranslation();'
+const t = useTranslation();
 
 let permissionList = ['Permission a'];
 
