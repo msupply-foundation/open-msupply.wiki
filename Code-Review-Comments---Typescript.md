@@ -51,7 +51,7 @@ This can be accomplished using a `_one` and `_other` suffix on the translation k
 
 **Example**
 
-common.json
+`common.json`
 ```
 {
   "permissions_one": "Permission",
@@ -59,7 +59,7 @@ common.json
 }
 ```
 
-Returns 'Permissions'
+`example.ts`
 ```
 const t = useTranslation();'
 
