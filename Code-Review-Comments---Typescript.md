@@ -7,7 +7,7 @@ Prefer
 
 Rather than
 
-`const t = useTranslation(['distribution','common]);`
+`const t = useTranslation(['distribution','common']);`
 
 ## useTranslation() with multiple translation files (namespaces)
 
