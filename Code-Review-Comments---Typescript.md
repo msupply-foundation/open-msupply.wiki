@@ -14,29 +14,9 @@ Rather than
 We're using [react-i18next](https://react.i18next.com/) for localisations. 
 Collections of translatable items are grouped into namespaces so that we can reduce bundle sizes and keep files contained to specific areas. The namespace files are json files - kept separate from the main bundles and downloaded on demand. These are also cached locally in the browser.
 
-When using translations in your code, you may need to specify the namespace to use e.g.
-
+When using translations in your code, if you specify multiple name spaces, only first one will to be used by default.
 ```
-import { useTranslation } from '@openmsupply-client/common';
-
-...
-
-const t = useTranslation('distribution');
-
-...
-<ModalLabel label={t('label.item-name')} />
-```
-
-You can specify multiple namespaces when using the hook:
-
-```
-  const t = useTranslation([ 'distribution', 'app']);
-```
-
-the t function will be set to first namespace as default
-
-```
-const { t, i18n } = useTranslation(['distribution', 'app', 'someothernamespace']);
+const t = useTranslation(['distribution', 'app']);
 t('button.add-item'); // This will use the distribution.json translation
 t('button.open-the-menu', { ns: 'app' }); // This will use the app.json translation
 ```
