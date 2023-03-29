@@ -43,3 +43,34 @@ t('button.open-the-menu', { ns: 'app' }); // This will use the app.json translat
 
 the `common` namespace is always included as a fallback option, so you do not need to specify it as a namespace
 `const t = useTranslation();`
+
+
+## useTranslation() with plurals
+When translating strings, it's common to need a singular and plural option.
+This can be accomplished using a `_one` and `_other` suffix on the translation key and passing a parameter to the translation request called 'count'.
+
+**Example**
+
+common.json
+```
+{
+  "permissions_one": "Permission",
+  "permissions_other": "Permissions"
+}
+```
+
+Returns 'Permissions'
+```
+const t = useTranslation();'
+
+let permissionList = ['Permission a'];
+
+let translation = t("permissions", {count: permissionList.length});
+// translation will contain 'Permission' 
+
+let permissionList = ['Permission a', 'Permission b'];
+
+let translation = t("permissions", {count: permissionList.length});
+// translation will now contain 'Permissions' 
+```
+
