@@ -41,5 +41,5 @@ t('button.add-item'); // This will use the distribution.json translation
 t('button.open-the-menu', { ns: 'app' }); // This will use the app.json translation
 ```
 
-the `common` namespace is always included as a fallback option, but you can specific it if you only need common translations.
-`const t = useTranslation('common');`
+the `common` namespace is always included as a fallback option, so you do not need to specify it as a namespace
+`const t = useTranslation();`
