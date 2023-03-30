@@ -27,3 +27,7 @@ This is fast to type, is easy to read, and logically the easiest to follow for l
 
 When investigating an issue, it is often helpful to see when a record was first created and when it was last modified.
 For most records that can be updated (e.g. master_data records, user accounts, items, etc) `modified_datetime` and `created_datetime` should be recorded in the database.
+
+## Record `user_id` in database records
+
+When investigating an issue, it is often helpful to see who last modified a record.
