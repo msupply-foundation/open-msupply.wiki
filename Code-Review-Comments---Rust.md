@@ -31,3 +31,10 @@ For most records that can be updated (e.g. master_data records, user accounts, i
 ## Record `user_id` in database records
 
 When investigating an issue, it is often helpful to see who last modified a record.
+
+## Don't use `unwrap()` unless in tests
+
+When you make a call to `unwrap()` if an error was to occur in the code the whole server could crash.
+In tests this is ok, but in production code it should almost never be used.
+If you have a use case where unwrap does make sense (say if you can't connect to the database on server start up) this useage must include a comment and justification.
+See Also: https://levelup.gitconnected.com/rust-never-use-unwrap-in-production-c123b311f620
