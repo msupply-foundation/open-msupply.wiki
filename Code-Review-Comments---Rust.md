@@ -38,3 +38,66 @@ When you make a call to `unwrap()` if an error was to occur in the code the whol
 In tests this is ok, but in production code it should almost never be used.
 If you have a use case where unwrap does make sense (say if you can't connect to the database on server start up) this useage must include a comment and justification.
 See Also: https://levelup.gitconnected.com/rust-never-use-unwrap-in-production-c123b311f620
+
+## Avoid indirection with From implementation
+
+Avoid using `From` implementation, unless it's for a common type like `RepositoryError`.
+
+Generally in Rust, `From` implementation is used to translate between types, then translations are done with `.into()` or `?` (for errors), this created a bit of indirection which is harder to trace (navigation to implementation or definition in IDE brings you to `trait` implementation). Although it's possible to navigate to actual implementation of the trait (by examining implementations of a type), it's much easier to navigate to a standard method for a type, like `to_domain`. And when re-mapping errors, it's more clearly done inline.
+
+```rust
+// Preferred:
+
+let result = validate_parameter(&parameter).map_err(|e| match e {
+     ValidateParameterResult::One(extra) => ValidateResult::One(extra),
+     ValidateParameterResult::Two => ValidateResult::Two,
+     ValidateParameterResult::Three => ValidateResult::Three,
+})?;
+
+// vs To be avoided:
+
+let result = validate_parameter(&parameter)?; // Can't navigate to `?`
+
+// ..
+
+impl From<ValidateParameterResult> for ValidateResult {
+    fn from(result: ValidateParameterResult) -> ValidateResult {
+        match e {
+            ValidateParameterResult::One(extra) => ValidateResult::One(extra),
+            ValidateParameterResult::Two => ValidateResult::Two,
+            ValidateParameterResult::Three => ValidateResult::Three,
+        }
+    }
+}
+
+
+// Preferred:
+
+let result = get_record().map(RecordNode::to_domain)?;
+
+// ..
+
+impl RecordNode {
+    fn do_domain(row: RecordRow) -> RecordNode {
+        //  mapper
+    }
+}
+
+// vs To be avoided:
+
+let result = get_record().map(RecordNode::from)?;
+
+// or
+
+let result = get_record().map(|r| r.into())?;
+
+// ..
+
+impl From<RecordRow> for RecordNode {
+    fn from(row: RecordRow) -> RecordNode {
+        //  mapper
+    }
+}
+
+```
+
