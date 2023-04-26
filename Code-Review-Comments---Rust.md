@@ -78,7 +78,7 @@ let result = get_record().map(RecordNode::to_domain)?;
 // ..
 
 impl RecordNode {
-    fn do_domain(row: RecordRow) -> RecordNode {
+    fn to_domain(row: RecordRow) -> RecordNode {
         //  mapper
     }
 }
