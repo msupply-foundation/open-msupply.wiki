@@ -56,7 +56,7 @@ let translation = t("permissions", {count: permissionList.length});
 
 ## Avoid using type assertions ('as' keyword)
 
-Use of [type assertion](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#type-assertions) should be avoided, it can cause runtime errors in what looks like safe code. If type assertions has to be used, the resulting type should be consumed entirely in the same scope (with maximum amount of safety checks):
+Use of [type assertion](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#type-assertions) should be avoided, it can cause runtime errors in what looks like safe code. If type assertions have to be used, the resulting type should be consumed entirely in the same scope (with maximum amount of safety checks):
 
 ```typescript
 const myCanvas = document.getElementById("main_canvas") as HTMLCanvasElement;
@@ -86,7 +86,7 @@ const doCheck = (check: Check) => {
 }
 
 const helper = (check: Check) => {
-   console.log(check.willBeMissing.length) // runtime error (if Check not Check)
+   console.log(check.willBeMissing.length) // runtime error (if check not Check)
 }
 
 // .. 
