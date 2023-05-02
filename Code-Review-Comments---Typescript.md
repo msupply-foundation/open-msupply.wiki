@@ -101,7 +101,7 @@ doCheck(getLooksLikeCheck() as Check) // runtime error
 
 ## Imports
 
-If using co-pilot, you may have an auto generated import appear which has the format 'packages/..'
+If using co-pilot ( and possibly other helpers 🤷 ), you may have an auto generated import appear which has the format 'packages/..'
 Do not use these! While it will work as a standard runtime import, it will cause jest tests to fail.
 
 Instead of 
