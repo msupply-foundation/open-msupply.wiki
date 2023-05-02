@@ -96,3 +96,5 @@ const getLooksLikeCheck = () => ({ id: 'one' });
 doCheck(getLooksLikeCheck() as Check) // runtime error
 ```
 
+[Union alternative to the above](https://www.typescriptlang.org/play?#code/JYOwLgpgTgZghgYwgAgMIAsIINbIN4BQyxYAngA4QhwC2EAXMgOQZbZMA0RxwAJowGcwUUAHMuxZAHdgAG1kAhCAFlgAgWMHCxBAL4ECoSLEQoA8iFmkAkr3zdkZStTqMmFq7c4O+WkSHE9AwB6YOQAOnCDBAB7ECFkXhjWHGQAXmQACgRMHEYU3AAfZA8bXgBKdIA+e0lY+JjZCHDZGNFs3OxwvnKHUIioyWAYLJy2cKcqWhQ02eYCpl7JTFlKKA62Xv0CeoSVtfTRzvzOyrSawjq4gUbm1vaxnHCZeSVVdTEWqlEwdEr+qAAV3AwDoyGgUBiUCywzQnWQIBiYDhmyCBH6kWQ0WuyNEEDAABkYjFsAICcBsBACodMuVGKVbNUsnhkL5mHEIJxHBQpq5mAzeExkLpygBuAxJAqZPGE4mk8mUqXlf5hIEgsEQqEEIA) (with minimum changes)
+
