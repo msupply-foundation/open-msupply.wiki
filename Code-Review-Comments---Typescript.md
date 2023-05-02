@@ -99,3 +99,32 @@ doCheck(getLooksLikeCheck() as Check) // runtime error
 
 [Union alternative to the above](https://www.typescriptlang.org/play?#code/JYOwLgpgTgZghgYwgAgMIAsIINbIN4BQyxYAngA4QhwC2EAXMgOQZbZMA0RxwAJowGcwUUAHMuxZAHdgAG1kAhCAFlgAgWMHCxBAL4ECoSLEQoA8iFmkAkr3zdkZStTqMmFq7c4O+WkSHE9AwB6YOQAOnCDBAB7ECFkXhjWHGQAXmQACgRMHEYU3AAfZA8bXgBKdIA+e0lY+JjZCHDZGNFs3OxwvnKHUIioyWAYLJy2cKcqWhQ02eYCpl7JTFlKKA62Xv0CeoSVtfTRzvzOyrSawjq4gUbm1vaxnHCZeSVVdTEWqlEwdC2QsKRZDRa5gZCiCBgAAyMRi2AEUOA2AgBUOmXKjFKtmqWTwyF8zDiEE4jgoU1czCxvCYyF05QA3AYkgVMhDobD4YjkSzyr0gA) (with minimum changes)
 
+## Imports
+
+If using co-pilot, you may have an auto generated import appear which has the format 'packages/..'
+Do not use these! While it will work as a standard runtime import, it will cause jest tests to fail.
+
+Instead of 
+
+`import { InternalSupplierSearchModal, InternalSupplierSearchModal, NameRowFragment, NameRowFragment } from 'packages/system/src';`
+
+Prefer
+
+`import { InternalSupplierSearchModal, NameRowFragment } from '@openmsupply-client/system';`
+
+You can generally find an aliased path to use instead, or a reference which is relative to the current file.
+
+When exporting from packages, if an item is to be used outside of the package, export it from the package itself. This may require exporting from the root `index.ts` of the package and back up the tree of index files.
+
+Prefer
+
+`import { InternalSupplierSearchModal, NameRowFragment } from '@openmsupply-client/system';`
+
+Instead of
+
+`import { NameRowFragment } from '@openmsupply-client/system/src/Name/api';`
+
+This makes is clear exactly what is being exported, and therefore depended on, out of the package. It's also neater ( personal opinion! ) and less fragile. If you are exporting from the root of the package then the internal structure can safely change.
+
+
+
