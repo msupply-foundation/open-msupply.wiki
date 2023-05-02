@@ -3,7 +3,8 @@
 When using the useTranslation() webhook, you don't need to include the `common` translation file as it is included by default.
 
 Prefer
-`const t = useTranslation('distribution');
+
+`const t = useTranslation('distribution');`
 
 Rather than
 
