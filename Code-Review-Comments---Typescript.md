@@ -54,3 +54,45 @@ let translation = t("permissions", {count: permissionList.length});
 // translation will now contain 'Permissions' 
 ```
 
+## Avoid using type assertions ('as' keyword)
+
+Use of [type assertion](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#type-assertions) should be avoided, it can cause runtime errors in what looks like safe code. If type assertions has to be used, the resulting type should be consumed entirely in the same scope (with maximum amount of safety checks):
+
+```typescript
+const myCanvas = document.getElementById("main_canvas") as HTMLCanvasElement;
+if (!myCanvas) throw new Error("no canvas");
+if (!myCanvas.getContext) throw new Error("not a canvas");
+
+const gl = myCanvas.getContext("webgl", {
+  antialias: false,
+  depth: false,
+});
+```
+
+Example of why type assertions can be dangerous
+
+```typescript
+interface Check {
+   id: string,
+   willBeMissing: string
+}
+
+// ..
+
+const doCheck = (check: Check) => {
+   console.log(check.id)
+   // ..
+   helper(check)
+}
+
+const helper = (check: Check) => {
+   console.log(check.willBeMissing.length) // runtime error (if Check not Check)
+}
+
+// .. 
+
+const getLooksLikeCheck = () => ({ id: 'one' });
+
+doCheck(getLooksLikeCheck() as Check) // runtime error
+```
+
