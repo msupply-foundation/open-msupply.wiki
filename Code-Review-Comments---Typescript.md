@@ -104,13 +104,13 @@ doCheck(getLooksLikeCheck() as Check) // runtime error
 If using co-pilot ( and possibly other helpers 🤷 ), you may have an auto generated import appear which has the format 'packages/..'
 Do not use these! While it will work as a standard runtime import, it will cause jest tests to fail.
 
-Instead of 
-
-`import { InternalSupplierSearchModal, InternalSupplierSearchModal, NameRowFragment, NameRowFragment } from 'packages/system/src';`
-
 Prefer
 
 `import { InternalSupplierSearchModal, NameRowFragment } from '@openmsupply-client/system';`
+
+Instead of 
+
+`import { InternalSupplierSearchModal, InternalSupplierSearchModal, NameRowFragment, NameRowFragment } from 'packages/system/src';`
 
 You can generally find an aliased path to use instead, or a reference which is relative to the current file.
 
