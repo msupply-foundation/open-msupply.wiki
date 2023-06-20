@@ -9,6 +9,13 @@ See also:
 - [Code Review Comments for Rust](Code-Review-Comments---Rust)
 - [Code Review Comments for Typescript](Code-Review-Comments---Typescript)
 
+## Remember PRs are for the reviewer
+When working on code, it's common to think about what will be fast to write, what will make code faster, trying to optimise for future use cases, etc.
+However when creating a PR it's important to think about the code reviewer's time, as well as people reading the code in the future.
+
+When writing code keep in mind how the code will be reviewed and try to make sure the PR is focussed and easy to understand.
+This might mean including screenshots of any UI changes to add context, breaking a PR up into smaller PRs to make reviewing easier, pulling unrelated changes into a separate PR, adding good test cases, and pointing out tricky edge cases in comments.
+
 ## Prefer a simple solution over a complex one
 Experienced Developers often argue for a simple solution rather than a complex and re-usable approach.  
 **Why?**
@@ -59,6 +66,40 @@ function uppercaseFirstLetter(str: string): string {
 > Note: Simplicity can be subjective, so take care when using this comment. Remember to respect other developers ideas and code, even if someone has gone about a change differently to what you might have, it doesn't mean it's bad or wrong.
 
 See also: https://go.dev/talks/2015/simplicity-is-complicated.slide#11
+
+
+## Should I make small unrelated `fixes` in my PR?
+
+When working on an issue it's common to notice small things that could be fixed or improved along the way.
+For example you might see a misspelling in a comment, or find that the one of the screens has a small UI bug that's easy to fix or improve.
+
+Even though it's a lot more work on create an issue, and separate PR for these kinds of things, if in doubt we prefer to make these kinds of changes in a separate PR.
+
+Obviously it can be a lot more work to create an issues, PRs, and commits for small changes so there is a judgement call to be made here.
+
+If the change is closely related to the issue you are working on, and doesn't obfuscate the code changes then it's fine to make the change in the same PR, but if it's affecting multiple files, would require new test cases, it should almost certainly be done in a separate PR.
+
+It's also ok for a reviewer to ask for unrelated changes to be moved to a separate PR, if they feel that it justifies a separate PR and possibly a new issue.
+
+In the case that you have a change ready to go, it is sometimes ok to just raise PR with a suggested improvement or change without first creating an issue. However it's prefered that we first have an issue to allow prioritisation of that work against other things we could spend our time on.
+
+For example...
+
+```
+const MAX_SZIE: i32 = 100;
+
+pub fn limted_add(a: i32, b: i32) -> i32 {
+    let sum = a + b;
+    if sum > MAX_SZIE{
+        return MAX_SZIE; // If we add beyond the max size we coul dhave a buffer over
+    }
+    sum
+}
+```
+
+If the issue you were working on asked you to increase MAX_SIZE to 1000, it would probably make sense to also fix the spelling of `MAX_SZIE` to `MAX_SIZE` and fix the typos in the comment as part of the issue.
+
+However, if the constant `MAX_SZIE` was used in 100 files through our the project, it would be better to first rename the constant in separate PR, otherwise the key change of the size going from 100 to 1000 would be lost amongst the other changes in the code base.
 
 ## Nit's Don't need to be actioned
 Comments are often prefixed with `nit:` this represents something a reviewer has noticed about the code, but doesn't think is important to enough to stop the code from being merged. Often used for spelling mistakes in comments for example.
