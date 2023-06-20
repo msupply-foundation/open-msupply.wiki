@@ -79,11 +79,11 @@ Obviously it can be a lot more work to create an issues, PRs, and commits for sm
 
 If the change is closely related to the issue you are working on, and doesn't obfuscate the code changes then it's fine to make the change in the same PR, but if it's affecting multiple files, would require new test cases, it should almost certainly be done in a separate PR.
 
-It's also ok for a reviewer to ask for unrelated changes to be moved to a separate PR, if they feel that it justifies a separate PR and possibly a new issue.
+> Note: It should be considered acceptable for a reviewer to ask for unrelated changes to be moved to a separate PR, if they feel that it justifies it.
 
-In the case that you have a change ready to go, it is sometimes ok to just raise PR with a suggested improvement or change without first creating an issue. However it's prefered that we first have an issue to allow prioritisation of that work against other things we could spend our time on.
+In the case that you have a change ready to go, it is sometimes ok to just raise PR with a suggested improvement or change without first creating an issue. However in most cases it's better to have an issue to allow prioritisation of that work against other things we could spend our time on.
 
-For example...
+For example imagine you are working on an issue which requires increasing MAX_SIZE to 1000 and you come across this code...
 
 ```
 const MAX_SZIE: i32 = 100;
@@ -96,8 +96,7 @@ pub fn limted_add(a: i32, b: i32) -> i32 {
     sum
 }
 ```
-
-If the issue you were working on asked you to increase MAX_SIZE to 1000, it would probably make sense to also fix the spelling of `MAX_SZIE` to `MAX_SIZE` and fix the typos in the comment as part of the issue.
+In this case it would probably make sense to also fix the spelling of `MAX_SZIE` to `MAX_SIZE` and fix the typos in the comment as part of the issue.
 
 However, if the constant `MAX_SZIE` was used in 100 files through our the project, it would be better to first rename the constant in separate PR, otherwise the key change of the size going from 100 to 1000 would be lost amongst the other changes in the code base.
 
