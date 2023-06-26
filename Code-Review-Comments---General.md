@@ -73,11 +73,11 @@ See also: https://go.dev/talks/2015/simplicity-is-complicated.slide#11
 When working on an issue it's common to notice small things that could be fixed or improved along the way.
 For example you might see a misspelling in a comment, or find that the one of the screens has a small UI bug that's easy to fix or improve.
 
-Even though it's a lot more work on create an issue, and separate PR for these kinds of things, if in doubt we prefer to make these kinds of changes in a separate PR.
+Even though it's a lot more work to create an issue, and separate PR for these kinds of things, if in doubt we prefer to make these kinds of changes in a separate PR.
 
-Obviously it can be a lot more work to create an issues, PRs, and commits for small changes so there is a judgement call to be made here.
+Obviously it can be a lot more work to create issues, PRs, and commits for small changes so there is a judgement call to be made here.
 
-If the change is closely related to the issue you are working on, and doesn't obfuscate the code changes then it's fine to make the change in the same PR, but if it's affecting multiple files, would require new test cases, it should almost certainly be done in a separate PR.
+If the change is closely related to the issue you are working on, and doesn't obfuscate the core code changes then it's fine to make the change in the same PR, but if it's affecting multiple files, would require new test cases, it should almost certainly be done in a separate PR.
 
 > Note: It should be considered acceptable for a reviewer to ask for unrelated changes to be moved to a separate PR, if they feel that it justifies it.
 
