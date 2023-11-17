@@ -1,10 +1,7 @@
 A selection of test scripts for Open mSupply
 
-- #Distribution [script](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Distribution)
-  - Customers
-  - Requisitions
-  - Outbound Shipments
-- Replenishment
+- #### [Distribution](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Distribution)
+- ### [Replenishment](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Replenishment)
     - [ ] Suppliers
     - [ ] Internal Orders
     - [ ] Inbound Shipments
