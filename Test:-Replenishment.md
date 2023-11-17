@@ -1,4 +1,4 @@
-# REPLENISHMENT
+
 ## Suppliers
 - [ ] To view the suppliers of your store, go to `Replenishment` > `Supplier` in the navigation panel.
 - [ ] A list of you store's suppliers appears
