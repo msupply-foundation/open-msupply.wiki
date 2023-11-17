@@ -1,69 +1,71 @@
 
-- [ ] Customers
-  - [ ] In this section simply the list of visible customer is given in the omSupply store.
-  - [ ] The list is shown  according to the visibility.
-  - [ ] The sync is working smoothly.
-- [ ] Requisitions
-  - [ ] When customer create internal order in their store requisition will appear in the supplying store
-  - [ ] To check the requisition goto Distribution> Requisition
-  - [ ] You can view and export the requisition list to .csv file
-  - [ ] Clicking the individual item will show you the details of particular item where supplying quantity can be adjusted
-  - [ ] Another way to supply quantity is to click the button `Supply requested`
-  - [ ] To create the outbound shipment, click on the `create shipment` button 
-  - [ ] It will create shipment and all the items which are not supplied and open that shipment in a new tab
-  - [ ] After creating such a shipment, you will see the shipment number, along with a link to view it, in the `Related documents` section of the additional details panel on the right of the screen.
-- [ ] Outbound Shipments
-  - [ ] Choose Distribution > Outbound Shipment in the navigation panel.
-  - [ ] You will be presented with a list of Outbound Shipments (if you don't see any, you are probably just starting!).
-  - [ ] View a list of Outbound Shipments
-  - [ ] Create a new Outbound Shipment
-  - [ ] Export Outbound Shipments to a .csv file
-  - [ ] Print one or multiple Outbound Shipments
-  - [ ] The list can display a fixed number of shipments per page. On the bottom left corner, you can see how many shipments are currently displayed on your screen.
-  - [ ] If you have more shipments than the current limit, you can navigate to the other pages by tapping on the page number or using the right of left arrows (bottom right corner).
-  - [ ] You can also select a different number of rows to show per page using the option at the bottom right of the page.
-     ###   Search by Customer Name
-  - [ ] You can filter the list of shipments by customer name. The filter should work properly.
-  - [ ] Type the name of customer in the `search by name` field (on the left, just above the headers). All the shipments for this customer will appear in the list.
-     ###  Exporting Outbound Shipments
-  - [ ] The list of Outbound Shipments can be exported to a comma separated file (csv). Simply click the export button (on the right, at the top of the page)
-  - [ ] The file will be downloaded right after that
-  - [ ] This should download all the Outbound shipments, not just the current page
-  - [ ] Shipments are exported using selected table in the table.
-     ### Delete an Outbound Shipment
-  - [ ] Select the shipment that you want to delete by checking the box on the left end of the list. You can select more than one shipment to be deleted. You can even select them all using the master checkbox in the list headers.
-  - [ ] Open the Select dropdown (top right corner, above the list) and select Delete selected lines.
-  - [ ] A notification confirms how many shipments were deleted (bottom left corner).
-  - [ ] A notification confirms how many shipments were deleted(bottom left corner).
-  - [ ] You can only delete outbound shipments with s status `NEW`
-     ### Creating an Outbound Shipment
-   - [ ] Press the `New Shipment` button, in the top right corner
-   - [ ] A new window `Customers` opens, inviting you to select a customer.
-   - [ ] There you will be presented with a list of available customers(which are visible in the list of customer of current store)
-   - [ ] You can either select your customer from the list or you can type as much of a customer name
-   - [ ] Once you press` Enter`, your Outbound Shipment is automatically created
-   - [ ] If you have selected the wrong customer, you can change the customer name in the Customer Name field or select one the dropdown list.
-   - [ ] Once your Outbound Shipment has been created, you can enter a customer reference in the Customer Ref field, if they have one (eg. PO#1234567)
-      ### Additional Info
-   - [ ] In the additional info section, you can see who created the Outbound Shipment (name of the user)
-   - [ ] View and edit the Outbound Shipment color. Tap on the coloured circle and select a color from the pop-up
-   - [ ] Write or edit a comment
-      ### Related Documents
-   - [ ] In the Related Documents section, you can see other related transaction document for the Outbound Shipment.
-   - [ ] If your Outbound Shipment was created to fulfil a Requisition, the reference number of the requisition would appear in this section. In the future, other documents such as temperature records, transportation documents or pick slips will also be included.
-       ### Invoice Details
-   - [ ] In this section, you will see by default the total selling price of the items listed in the Outbound Shipment.
-   - [ ] You can also add service charges by the following ways
-       - [ ] Tap on the Edit Service Charges button. A new window opens.
-       - [ ] Tap on the Add charge button on the new window. A new line appears in the list of charges. You tap on Cancel if you do not wish to add anything.
-       - [ ] Name: Select a service charges in the dropdown list. You can customise the list of available charges. Contact your administrator
-       - [ ] Comment: You can add a comment to provide further details about the new charge
-       - [ ] Amount: Enter the amount of the charge
-       - [ ] Tax: Enter a % of tax for the charge
-       - [ ] Total: The total field is automatically calculated based on the Amount and the Tax percentage
-       - [ ] Delete: You can tap on the Delete icon to delete the charge
-     ### Transport Details
-  - [ ] In this section, you can see or edit a transport reference number (eg. a booking or a tracking reference number)
+## Customers
+- [ ] In this section simply the list of visible customer is given in the omSupply store.
+- [ ] The list is shown  according to the visibility.
+- [ ] The sync is working smoothly.
+
+## Requisitions
+- [ ] When customer create internal order in their store requisition will appear in the supplying store
+- [ ] To check the requisition goto Distribution> Requisition
+- [ ] You can view and export the requisition list to .csv file
+- [ ] Clicking the individual item will show you the details of particular item where supplying quantity can be adjusted
+- [ ] Another way to supply quantity is to click the button `Supply requested`
+- [ ] To create the outbound shipment, click on the `create shipment` button 
+- [ ] It will create shipment and all the items which are not supplied and open that shipment in a new tab
+- [ ] After creating such a shipment, you will see the shipment number, along with a link to view it, in the `Related documents` section of the additional details panel on the right of the screen.
+
+## Outbound Shipments
+- [ ] Choose Distribution > Outbound Shipment in the navigation panel.
+- [ ] You will be presented with a list of Outbound Shipments (if you don't see any, you are probably just starting!).
+- [ ] View a list of Outbound Shipments
+- [ ] Create a new Outbound Shipment
+- [ ] Export Outbound Shipments to a .csv file
+- [ ] Print one or multiple Outbound Shipments
+- [ ] The list can display a fixed number of shipments per page. On the bottom left corner, you can see how many shipments are currently displayed on your screen.
+- [ ] If you have more shipments than the current limit, you can navigate to the other pages by tapping on the page number or using the right of left arrows (bottom right corner).
+- [ ] You can also select a different number of rows to show per page using the option at the bottom right of the page.
+   ###   Search by Customer Name
+- [ ] You can filter the list of shipments by customer name. The filter should work properly.
+- [ ] Type the name of customer in the `search by name` field (on the left, just above the headers). All the shipments for this customer will appear in the list.
+   ###  Exporting Outbound Shipments
+- [ ] The list of Outbound Shipments can be exported to a comma separated file (csv). Simply click the export button (on the right, at the top of the page)
+- [ ] The file will be downloaded right after that
+- [ ] This should download all the Outbound shipments, not just the current page
+- [ ] Shipments are exported using selected table in the table.
+   ### Delete an Outbound Shipment
+- [ ] Select the shipment that you want to delete by checking the box on the left end of the list. You can select more than one shipment to be deleted. You can even select them all using the master checkbox in the list headers.
+- [ ] Open the Select dropdown (top right corner, above the list) and select Delete selected lines.
+- [ ] A notification confirms how many shipments were deleted (bottom left corner).
+- [ ] A notification confirms how many shipments were deleted(bottom left corner).
+- [ ] You can only delete outbound shipments with s status `NEW`
+### Creating an Outbound Shipment
+- [ ] Press the `New Shipment` button, in the top right corner
+- [ ] A new window `Customers` opens, inviting you to select a customer.
+- [ ] There you will be presented with a list of available customers(which are visible in the list of customer of current store)
+- [ ] You can either select your customer from the list or you can type as much of a customer name
+- [ ] Once you press` Enter`, your Outbound Shipment is automatically created
+- [ ] If you have selected the wrong customer, you can change the customer name in the Customer Name field or select one the dropdown list.
+- [ ] Once your Outbound Shipment has been created, you can enter a customer reference in the Customer Ref field, if they have one (eg. PO#1234567)
+   ### Additional Info
+- [ ] In the additional info section, you can see who created the Outbound Shipment (name of the user)
+- [ ] View and edit the Outbound Shipment color. Tap on the coloured circle and select a color from the pop-up
+- [ ] Write or edit a comment
+   ### Related Documents
+- [ ] In the Related Documents section, you can see other related transaction document for the Outbound Shipment.
+- [ ] If your Outbound Shipment was created to fulfil a Requisition, the reference number of the requisition would appear in this section. In the future, other documents such as temperature records, transportation documents or pick slips will also be included.
+### Invoice Details
+- [ ] In this section, you will see by default the total selling price of the items listed in the Outbound Shipment.
+- [ ] You can also add service charges by the following ways
+- [ ] Tap on the Edit Service Charges button. A new window opens.
+- [ ] Tap on the Add charge button on the new window. A new line appears in the list of charges. You tap on Cancel if you do not wish to add anything.
+- [ ] Name: Select a service charges in the dropdown list. You can customise the list of available charges. Contact your administrator
+- [ ] Comment: You can add a comment to provide further details about the new charge
+- [ ] Amount: Enter the amount of the charge
+- [ ] Tax: Enter a % of tax for the charge
+- [ ] Total: The total field is automatically calculated based on the Amount and the Tax percentage
+- [ ] Delete: You can tap on the Delete icon to delete the charge
+### Transport Details
+- [ ] In this section, you can see or edit a transport reference number (eg. a booking or a tracking reference number)
 - [ ] Outbound Shipment Status Sequence
 - [ ] The status sequence is located at the bottom left corner of the Outbound Shipment screen.
 - [ ] Passed statuses are hightlighted in blue, next statuses appear in grey.
@@ -142,7 +144,7 @@
 - [ ] Go to the `Actions` dropdown menu (top right corner, above the list)
 - [ ] Select the action `Delete selected lines`
 
-### Processing an Outbound Shipment
+#### Processing an Outbound Shipment
 - [ ] Allocating an Outbound Shipment
 - [ ] There are 2 main ways to allocate a shipment line:
 - [ ] When adding items, the system will automatically assign stock to the new shipment line when you enter a quantity. If you don't have enough stock, the system will add placeholder lines (unallocated lines).
