@@ -1,19 +1,18 @@
-Tested in omSupply `v1.5.00-RC1` with mSupply `V7-10-00-Beta9`
-# DISTRIBUTION
-- [x] Customers
-  - [x] In this section simply the list of visible customer is given in the omSupply store.
-  - [x] The list is shown  according to the visibility.
-  - [x] The sync is working smoothly.
-- [x] Requisitions
-  - [x] When customer create internal order in their store requisition will appear in the supplying store
-  - [x] To check the requisition goto Distribution> Requisition
-  - [x] You can view and export the requisition list to .csv file
-  - [x] Clicking the individual item will show you the details of particular item where supplying quantity can be adjusted
-  - [x] Another way to supply quantity is to click the button `Supply requested`
-  - [x] To create the outbound shipment, click on the `create shipment` button 
-  - [x] It will create shipment and all the items which are not supplied and open that shipment in a new tab
-  - [x] After creating such a shipment, you will see the shipment number, along with a link to view it, in the `Related documents` section of the additional details panel on the right of the screen.
-- [x] Outbound Shipments
+
+- [ ] Customers
+  - [ ] In this section simply the list of visible customer is given in the omSupply store.
+  - [ ] The list is shown  according to the visibility.
+  - [ ] The sync is working smoothly.
+- [ ] Requisitions
+  - [ ] When customer create internal order in their store requisition will appear in the supplying store
+  - [ ] To check the requisition goto Distribution> Requisition
+  - [ ] You can view and export the requisition list to .csv file
+  - [ ] Clicking the individual item will show you the details of particular item where supplying quantity can be adjusted
+  - [ ] Another way to supply quantity is to click the button `Supply requested`
+  - [ ] To create the outbound shipment, click on the `create shipment` button 
+  - [ ] It will create shipment and all the items which are not supplied and open that shipment in a new tab
+  - [ ] After creating such a shipment, you will see the shipment number, along with a link to view it, in the `Related documents` section of the additional details panel on the right of the screen.
+- [ ] Outbound Shipments
   - [ ] Choose Distribution > Outbound Shipment in the navigation panel.
   - [ ] You will be presented with a list of Outbound Shipments (if you don't see any, you are probably just starting!).
   - [ ] View a list of Outbound Shipments
