@@ -2,23 +2,20 @@ A selection of test scripts for Open mSupply
 
 - ### [Distribution](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Distribution)
 - ### [Replenishment](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Replenishment)
-    - [ ] Suppliers
-    - [ ] Internal Orders
-    - [ ] Inbound Shipments
-- ### Catalogue
+- ### [Catalogue](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Catalogue)
     - [ ] Items
     - [ ] Master Lists
-- [ ] INVENTORY
+- ### [Inventory](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Inventory)
     - [ ] Locations
     - [ ] Stocktakes
     - [ ] Stock
-- [ ] ADMINISTRATION
+- ### [Administration](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Administration)
     - [ ] Display Settings
     - [ ] Synchronisation
     - [ ] Permissions    
-- [ ] SYNCHRONISATION
+- ### [Synchronisation](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Synchronisation)
     - [ ] Synchronisation
-- Cold Chain
+- ### [Cold Chain](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Cold-Chain)
   - Monitoring: Chart
   - Monitoring: Breaches
   - Monitoring: Log
@@ -26,9 +23,9 @@ A selection of test scripts for Open mSupply
   - Upload of fridge tag data
   - Cold chain application integration
   - Notifications
-- Dispensary
-- Patient programs
-- Remote authorisation
-- Android
-- Desktop
-- Installers
+- ### [Dispensary](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Dispensary)
+- ### [Patient programs](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Patient-Programs)
+- ### [Remote authorisation](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Remote-Authorisation)
+- ### [Android](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Android)
+- ### [Desktop](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Desktop)
+- ### [Installers](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Installers)
