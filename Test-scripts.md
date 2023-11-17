@@ -1,0 +1,37 @@
+A selection of test scripts for Open mSupply
+
+- Distribution
+  - Customers
+  - Requisitions
+  - Outbound Shipments
+- Replenishment
+    - [ ] Suppliers
+    - [ ] Internal Orders
+    - [ ] Inbound Shipments
+- [ ] CATALOGUE
+    - [ ] Items
+    - [ ] Master Lists
+- [ ] INVENTORY
+    - [ ] Locations
+    - [ ] Stocktakes
+    - [ ] Stock
+- [ ] ADMINISTRATION
+    - [ ] Display Settings
+    - [ ] Synchronisation
+    - [ ] Permissions    
+- [ ] SYNCHRONISATION
+    - [ ] Synchronisation
+- Cold Chain
+  - Monitoring: Chart
+  - Monitoring: Breaches
+  - Monitoring: Log
+  - Sensors
+  - Upload of fridge tag data
+  - Cold chain application integration
+  - Notifications
+- Dispensary
+- Patient programs
+- Remote authorisation
+- Android
+- Desktop
+- Installers
