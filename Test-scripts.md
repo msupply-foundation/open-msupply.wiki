@@ -1,6 +1,6 @@
 A selection of test scripts for Open mSupply
 
-- #Distribution [Distribution](Test:-Distribution)
+- #Distribution [script](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Distribution)
   - Customers
   - Requisitions
   - Outbound Shipments
