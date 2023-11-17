@@ -24,15 +24,15 @@
 - [ ] The list can display a fixed number of shipments per page. On the bottom left corner, you can see how many shipments are currently displayed on your screen.
 - [ ] If you have more shipments than the current limit, you can navigate to the other pages by tapping on the page number or using the right of left arrows (bottom right corner).
 - [ ] You can also select a different number of rows to show per page using the option at the bottom right of the page.
-   ###   Search by Customer Name
+###   Search by Customer Name
 - [ ] You can filter the list of shipments by customer name. The filter should work properly.
 - [ ] Type the name of customer in the `search by name` field (on the left, just above the headers). All the shipments for this customer will appear in the list.
-   ###  Exporting Outbound Shipments
+###  Exporting Outbound Shipments
 - [ ] The list of Outbound Shipments can be exported to a comma separated file (csv). Simply click the export button (on the right, at the top of the page)
 - [ ] The file will be downloaded right after that
 - [ ] This should download all the Outbound shipments, not just the current page
 - [ ] Shipments are exported using selected table in the table.
-   ### Delete an Outbound Shipment
+### Delete an Outbound Shipment
 - [ ] Select the shipment that you want to delete by checking the box on the left end of the list. You can select more than one shipment to be deleted. You can even select them all using the master checkbox in the list headers.
 - [ ] Open the Select dropdown (top right corner, above the list) and select Delete selected lines.
 - [ ] A notification confirms how many shipments were deleted (bottom left corner).
@@ -70,10 +70,10 @@
 - [ ] The status sequence is located at the bottom left corner of the Outbound Shipment screen.
 - [ ] Passed statuses are hightlighted in blue, next statuses appear in grey.
 - [ ] If you hover over the status sequence, a shipment history window appears. You can see the date when a shipment was updated from one status to another.
-  ### Hold Checkbox
+### Hold Checkbox
 - [ ] Located on the buttom left corner, on the left of the status sequence
 - [ ] Checking the `Hold` checkbox prevents the Outbound Shipment from being updated to the next status.
-  ### Cancel and Confirm button
+### Cancel and Confirm button
 - [ ] Tap on the Cancel button to quit the Outbound Shipment view and return to the Outbound Shipments list.
 - [ ] The Confirm button updates the status of a shipment. The status which you can confirm depends on the current status of the shipment and follows the sequence shown below.
 ![Screenshot 2023-11-09 at 3 54 32 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/f84b845a-a333-4c4b-8aa4-6d1f00b0d0e9)
