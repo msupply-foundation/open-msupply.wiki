@@ -4,7 +4,7 @@ Refactoring code is an important part of the lifecycle of software.
 As we add features, or learn new techniques it often makes sense to make significant code changes to support improved maintainability in future.
 
 However, refactoring can often be a contentious area, and not everyone might agree on the best approach.
-It can also take time away from developing features, or making bugfixes.
+It can also take time away from developing features, or making bug fixes.
 
 Refactors needs to be weighed up against these factors and planned in as part of the sprint planning work.
 
@@ -12,9 +12,9 @@ Refactors needs to be weighed up against these factors and planned in as part of
 
 * Discuss with a teammate first to make sure that more than one person sees the value of the change
 * Raise a new Github Issue For Refactor (using the refactor issue template)
-> In some cases, where a small refactor is needed and is directly related to the task the team might agree to that a separate issue isn't needed
+> In some cases, where a small refactor is needed and is directly related to the task, the team might agree that a separate issue isn't needed
 * Discuss the issue with the wider team, if it's a small enough issue the team might agree to take it on as part of the current sprint. If not the issue can be left to be considered as part of the triage and sprint planning process.
-* If there isn't consensus with the team, on the best approach for a refactor the options might be considered in a KDD style process.
+* If there isn't consensus with the team on the best approach for a refactor, the options might be considered in a KDD style process.
 
 # Long Term Refactoring
 
