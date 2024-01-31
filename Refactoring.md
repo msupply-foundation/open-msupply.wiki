@@ -21,4 +21,4 @@ Refactors needs to be weighed up against these factors and planned in as part of
 Some refactors involve updating code in a lot of different places.
 These kinds of refactors can sometimes be done, piece by piece. 
 E.g. Switching out an old table component for a new more powerful one.
-In this case it often makes sense to set a pattern on how to do the refactor, then plan in small chunks of the refactoring to do as we go.
+In this case it often makes sense to set a pattern on how to do the refactor, then plan in small chunks on how to refactor as we go.
