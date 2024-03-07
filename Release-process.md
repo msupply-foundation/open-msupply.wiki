@@ -32,7 +32,7 @@ Here's an outline of the steps to take when making a release. Think of this as y
 
 ### Create and deploy a release
 
-![Create and deploy a release](images/release-release.png)
+![image](https://github.com/msupply-foundation/open-msupply/assets/9192912/0ea2699b-fe7b-4e0b-86c5-b0c71ed2cbf4)
 
 1. Merge `master` into `develop` to ensure the new release will contain the
    latest production code. This reduces the chance of a merge conflict during
