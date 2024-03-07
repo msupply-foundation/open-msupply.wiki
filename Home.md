@@ -7,3 +7,5 @@ User docs are at [https://docs.msupply.foundation](https://docs.msupply.foundati
 
 
 [Code Review Comments](Code-Review-Comments---General)
+
+[Release process](release-process)
