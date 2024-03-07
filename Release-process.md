@@ -6,8 +6,8 @@ This is the process followed when creating a release. It's written out here as a
 Here's an outline of the steps to take when making a release. Think of this as your cheatsheet - for more information see the sections below
 
 * [ ] Git fetch 
-* [ ] Pull develop & main
-* [ ] Merge develop into main
+* [ ] Pull release branch & main
+* [ ] Merge release branch into main
 * [ ] (maybe) Bump the version in the root `package.json`
 * [ ] Push the changes
 * [ ] Add tag `git tag vX.Y.Z`
@@ -17,6 +17,7 @@ Here's an outline of the steps to take when making a release. Think of this as y
 * [ ] Edit details
 * [ ] Upload assets
 * [ ] Merge main into develop
+* [ ] Delete the release branch
 
 ## Branches overview
 This is the branching strategy that we're using ([ref](https://github.com/mobify/branching-strategy/tree/master))
@@ -61,16 +62,52 @@ When it comes to release time, the process is as follows:
    * Compare: `release-vX.Y.Z`
    Update with details of the release
 
+1. If the version hasn't been bumped in the root `package.json` then do this now
+
 1. At some point in the checklist you will merge the release branch into `main`.
    You can do this by using the "Merge pull request" button on the release PR.
 
-1. Now you are ready to create the actual release. Navigate to the project page
-   on Github and draft a new release with the following settings:
-   * Tag version: `vX.Y.Z`
-   * Target: `master`
-   * Release title: `Release vX.Y.Z`
-   * Description: Include a high-level list of things changed in this release.
-   Click `Publish release`.
+1. Add a tag, this will start a build process on Jenkins
+
+   ```
+   git tag vX.Y.Z
+   git push origin tag vX.Y.Z
+   ```
+
+   note that for the Jenkins build, the tag must start with `v`
+
+1. Create the android build
+   ```
+   cd ./client
+   yarn android:build:release
+   ```
+
+1. Now you are ready to create the actual release. Navigate to the [project page](https://github.com/openmsupply/open-msupply/releases)
+   on Github and draft a new release
+   * Click on the Draft a new release button:
+      ![image](https://github.com/msupply-foundation/open-msupply/assets/9192912/a078e8d8-53e8-4e04-84d6-11b96d7f99f9)
+   * Click on Choose a tag
+      ![image](https://github.com/msupply-foundation/open-msupply/assets/9192912/473824a5-1894-47eb-9c02-6ee34ac99f62)
+   * Select vX.Y.Z from the list
+   * Edit the description. This is the format used:
+   ```
+   ### What's in this release
+   [a brief description of the highlights]
+
+   #### Features
+   - [bullet point for each feature, with a one-liner about them]
+
+   #### Bugs fixed
+   - #[issue number] [hand crafted description]
+
+   **Full Changelog**: https://github.com/openmsupply/open-msupply/compare/v1.1.14...v1.1.15
+   ```
+   You will find it helpful to click the **Generate release notes** button. This will give you a list of all PRs merged in this release. From there you can rewrite descriptions and gather up a list of changes.
+   * Upload the assets
+      * Android apk which you've just built
+      * All the assets from the jenkins build. Note that dropbox is much faster to download from!
+   * Set as latest release
+   * Click `Publish release`
 
 1. Merge the `release-vX.Y.Z` into `develop`.
 
