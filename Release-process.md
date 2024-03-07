@@ -89,6 +89,9 @@ When it comes to release time, the process is as follows:
    * Click on Choose a tag
       ![image](https://github.com/msupply-foundation/open-msupply/assets/9192912/473824a5-1894-47eb-9c02-6ee34ac99f62)
    * Select vX.Y.Z from the list
+   * This should set the 'previous tag' to 'auto'. Enter the tag as the heading of the release:
+      ![image](https://github.com/msupply-foundation/open-msupply/assets/9192912/0fff0be2-1d15-4001-8697-bf3885f3cb76)
+
    * Edit the description. This is the format used:
    ```
    ### What's in this release
