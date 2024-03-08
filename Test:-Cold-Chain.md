@@ -3,12 +3,11 @@
    - [ ] In chart view there should be summary of data from all sensors which are connected.
 ![Screenshot 2024-02-19 at 12 18 31 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/9d97ec5c-5100-4c27-9a83-20802d0e8e1f)
    - [ ] You should be able to filter the data disply by sensor name, Location, Date/Time Range and Breach type.
-    **_There's [existing issue](https://github.com/msupply-foundation/open-msupply/issues/2758) in the date filter_** 
    - [ ] The filter dropdown should work properly
    - [ ] An icon should be shown in the chart if there's breach and detail info like this should be shown while clicking the icon.
 ![Screenshot 2024-02-19 at 12 40 04 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/8fca2be6-f59c-4c9c-a6e3-ee66eede6b3d)
    - [ ] The Breaches tab shows the list of all recorded breaches
-      _**[Issue](https://github.com/msupply-foundation/open-msupply/issues/3207) found on the breaches tab.Also the location is not shown in the breaches tab**_ 
+    
 _**There's another issue related to [BREACH](https://github.com/msupply-foundation/open-msupply/issues/3033)  needed to fix**_
 ![Screenshot 2024-03-06 at 3 29 33 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/faba9960-5b7d-4945-9bd9-d04026805561)
    - [ ] You should be able to filter the data display by the sensor name, location, Date/Time Range, Type and Unacknowledged  
