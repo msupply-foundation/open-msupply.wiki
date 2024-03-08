@@ -7,9 +7,6 @@
    - [ ] An icon should be shown in the chart if there's breach and detail info like this should be shown while clicking the icon.
 ![Screenshot 2024-02-19 at 12 40 04 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/8fca2be6-f59c-4c9c-a6e3-ee66eede6b3d)
    - [ ] The Breaches tab shows the list of all recorded breaches
-    
-_**There's another issue related to [BREACH](https://github.com/msupply-foundation/open-msupply/issues/3033)  needed to fix**_
-![Screenshot 2024-03-06 at 3 29 33 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/faba9960-5b7d-4945-9bd9-d04026805561)
    - [ ] You should be able to filter the data display by the sensor name, location, Date/Time Range, Type and Unacknowledged  
    - [ ] The `Remove all filters` option should remove all the filters
    - [ ] The list display a fixed number of breaches per page. On the left corner of the page limit number should be shown.
