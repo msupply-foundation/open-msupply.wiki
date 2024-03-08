@@ -19,6 +19,7 @@
 ![Screenshot 2024-02-19 at 1 22 51 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/ebc4086e-c3fd-4e66-8bae-c30bfc7d865e)
    - [ ] Clicking the button will show a window, in this you can enter a comment to acknowledge the breach
    - [ ] If the breach is ongoing i.e. it has not ended yet, then you are unable to acknowledge it yet, and the window is disabled
+
 ![Screenshot 2024-03-06 at 5 42 35 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/16efd9aa-df14-46a8-b10e-6bf01c7c2c49)
    - [ ] Once a breach is acknowledged, the red alert icon is no longer shown for that breach row. Instead, a speech bubble icon should be shown and hovering over this (on the desktop / web version) or pressing it for a second (on tablets) will show the comment.
    ![Screenshot 2024-03-06 at 5 44 03 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/ff030ca0-b3ea-488f-b83a-67f9c28fac4c)
