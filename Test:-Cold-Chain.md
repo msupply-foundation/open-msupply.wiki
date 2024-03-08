@@ -40,3 +40,11 @@
 # Upload of fridge tag data
 # Cold chain application integration
 # Notifications
+## Breaches
+- [ ] If the following conditions have all been met, then a notification bar should appear on all pages
+  - [ ] The vaccine module has been enabled for the current store
+  - [ ] The currently logged in user has permission to view temperature logs
+  - [ ] One or more sensors have recorded a temperature breach
+  - [ ] One or more of those breaches has not been acknowledged
+
+<img width="647" alt="Screenshot 2024-02-19 at 9 28 16 pm" src="https://github.com/msupply-foundation/open-msupply/assets/115983430/0d9fb0a5-bc6e-4d6b-85fc-b64655ad6f0a">
