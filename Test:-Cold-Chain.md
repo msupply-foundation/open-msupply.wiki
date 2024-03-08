@@ -1,4 +1,4 @@
-# Monitoring: Chart
+# Monitoring: [ Chart, Breaches and Log ]
 - [ ] This section should have 3 views:
    - [ ] In chart view there should be summary of data from all sensors which are connected.
 ![Screenshot 2024-02-19 at 12 18 31 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/9d97ec5c-5100-4c27-9a83-20802d0e8e1f)
@@ -39,8 +39,6 @@ _**There's another issue related to [BREACH](https://github.com/msupply-foundati
   - [ ] Insert the USB of the Fridge-tag into computer and click `Import Fridge-tag` button 
   - [ ] Click on the file and wait for the import to complete
   - [ ] The temperature logs should be shown in the Open mSupply
-# Monitoring: Breaches
-# Monitoring: Log
 # Sensors
 # Upload of fridge tag data
 # Cold chain application integration
