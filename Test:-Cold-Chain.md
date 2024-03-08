@@ -36,6 +36,7 @@
   - [ ] Insert the USB of the Fridge-tag into computer and click `Import Fridge-tag` button 
   - [ ] Click on the file and wait for the import to complete
   - [ ] The temperature logs should be shown in the Open mSupply
+https://docs.msupply.foundation/docs/coldchain/images/import_fridge_tag.gif
 # Sensors
 ## Viewing Sensors
 - [ ] Choose Cold chain > Sensors in the navigation panel.
