@@ -66,6 +66,13 @@
    <img width="308" alt="Screenshot 2024-03-07 at 10 29 39 am" src="https://github.com/msupply-foundation/open-msupply/assets/115983430/6064a672-b404-4550-9bf7-c3febfe4bdc4">
   
 # Upload of fridge tag data
+- [ ] Importing Fridge-tags
+  - [ ] You should be able to import the data from Berlinger Fridge-tags into Open mSupply
+  - [ ] Insert the USB of the Fridge-tag into computer and click `Import Fridge-tag` button 
+  - [ ] Click on the file and wait for the import to complete
+  - [ ] The temperature logs should be shown in the Open mSupply
+  - [ ] It should show the correct alert for the file which is being imported if the file is empty or contains not valid entry.
+
 # Cold chain application integration
 ## Setup
 - [ ] To begin, enable the store preference for mobile: Uses Vaccine Module (see the [store preferences](https://docs.msupply.org.nz/other_stuff:virtual_stores#preferences_tab) documentation for how to do this).
