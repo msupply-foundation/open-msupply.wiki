@@ -1,3 +1,27 @@
+# Cold chain application integration
+## Setup
+- [ ] To begin, enable the store preference for mobile: Uses Vaccine Module (see the [store preferences](https://docs.msupply.org.nz/other_stuff:virtual_stores#preferences_tab) documentation for how to do this).
+- [ ] User permission:
+  - [ ] In the Vaccines section turn on `view sensor details` and `edit sensor location` 
+![Screenshot 2024-03-05 at 4 40 30 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/ce39dcaa-c204-4659-8abc-6d316076c678)
+  - [ ] The user should be default user to the store in which the temperature data will be saved
+  - [ ] The user must have the omSupply permission of `Cold chain API access` (see below)
+![Screenshot 2024-03-06 at 10 13 51 am](https://github.com/msupply-foundation/open-msupply/assets/115983430/bbb9c94d-2955-4277-bf6a-73a492c04d6e)
+  - [ ] The default store assigned to the user should be the store which the temperature data will be associated with
+  - [ ] The store should be the part of the site that Open mSupply is synchronising with (The omSupply should include the correct store )
+  - [ ] After these setup the oms store should be ready to get all the information of coldchain application if connection is made form the CCA app
+
+# Notifications
+## Breaches
+- [ ] If the following conditions have all been met, then a notification bar should appear on all pages
+  - [ ] The vaccine module has been enabled for the current store
+  - [ ] The currently logged in user has permission to view temperature logs
+  - [ ] One or more sensors have recorded a temperature breach
+  - [ ] One or more of those breaches has not been acknowledged
+
+<img width="647" alt="Screenshot 2024-02-19 at 9 28 16 pm" src="https://github.com/msupply-foundation/open-msupply/assets/115983430/0d9fb0a5-bc6e-4d6b-85fc-b64655ad6f0a">
+
+
 # Monitoring: [ Chart, Breaches and Log ]
 - [ ] This section should have 3 views:
    - [ ] In chart view there should be summary of data from all sensors which are connected.
@@ -74,25 +98,3 @@ https://docs.msupply.foundation/docs/coldchain/images/import_fridge_tag.gif
   - [ ] The temperature logs should be shown in the Open mSupply
   - [ ] It should show the correct alert for the file which is being imported if the file is empty or contains not valid entry.
 
-# Cold chain application integration
-## Setup
-- [ ] To begin, enable the store preference for mobile: Uses Vaccine Module (see the [store preferences](https://docs.msupply.org.nz/other_stuff:virtual_stores#preferences_tab) documentation for how to do this).
-- [ ] User permission:
-  - [ ] In the Vaccines section turn on `view sensor details` and `edit sensor location` 
-![Screenshot 2024-03-05 at 4 40 30 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/ce39dcaa-c204-4659-8abc-6d316076c678)
-  - [ ] The user should be default user to the store in which the temperature data will be saved
-  - [ ] The user must have the omSupply permission of `Cold chain API access` (see below)
-![Screenshot 2024-03-06 at 10 13 51 am](https://github.com/msupply-foundation/open-msupply/assets/115983430/bbb9c94d-2955-4277-bf6a-73a492c04d6e)
-  - [ ] The default store assigned to the user should be the store which the temperature data will be associated with
-  - [ ] The store should be the part of the site that Open mSupply is synchronising with (The omSupply should include the correct store )
-  - [ ] After these setup the oms store should be ready to get all the information of coldchain application if connection is made form the CCA app
-
-# Notifications
-## Breaches
-- [ ] If the following conditions have all been met, then a notification bar should appear on all pages
-  - [ ] The vaccine module has been enabled for the current store
-  - [ ] The currently logged in user has permission to view temperature logs
-  - [ ] One or more sensors have recorded a temperature breach
-  - [ ] One or more of those breaches has not been acknowledged
-
-<img width="647" alt="Screenshot 2024-02-19 at 9 28 16 pm" src="https://github.com/msupply-foundation/open-msupply/assets/115983430/0d9fb0a5-bc6e-4d6b-85fc-b64655ad6f0a">
