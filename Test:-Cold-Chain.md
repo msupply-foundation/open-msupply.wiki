@@ -26,6 +26,7 @@
 - [ ] This section should have 3 views:
    - [ ] In chart view there should be summary of data from all sensors which are connected.
 <img width="814" alt="image" src="https://github.com/msupply-foundation/open-msupply/assets/59193490/78c70ae4-6123-48f7-b7c7-ab984af1d674">
+
    - [ ] You should be able to filter the data disply by sensor name, Location, Date/Time Range and Breach type.
    - [ ] The filter dropdown should work properly
    - [ ] An icon should be shown in the chart if there's breach and detail info like this should be shown while clicking the icon.
