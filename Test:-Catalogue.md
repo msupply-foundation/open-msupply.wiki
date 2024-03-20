@@ -2,7 +2,7 @@
 
 ## DESKTOP TESTING
 
-### Items
+### General
 
 A few things to note:
 
@@ -28,7 +28,7 @@ A few things to note:
 
 ## TABLET TESTING
 
-### Items
+### General
 
 A few things to note:
 
@@ -53,7 +53,7 @@ A few things to note:
 
 ## DESKTOP TESTING
 
-### Master Lists
+### General
 - [ ] Choose Catalogue -> Master Lists in the Navigation Panel.
 - [ ] You will be presented with a list of Master Lists (if you don't see any, you are probably just starting!).
 ### Filtering
@@ -73,7 +73,7 @@ A few things to note:
 
 ## TABLET TESTING
 
-### Master Lists
+### General
 - [ ] Choose Catalogue -> Master Lists in the Navigation Panel.
 - [ ] You will be presented with a list of Master Lists (if you don't see any, you are probably just starting!).
 ### Filtering
