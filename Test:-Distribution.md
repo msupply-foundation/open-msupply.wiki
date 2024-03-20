@@ -74,7 +74,7 @@
 - [ ] Located on the buttom left corner, on the left of the status sequence
 - [ ] Checking the `Hold` checkbox prevents the Outbound Shipment from being updated to the next status.
 ### Cancel and Confirm button
-- [ ] Tap on the Cancel button to quit the Outbound Shipment view and return to the Outbound Shipments list.
+- [ ] Tap on the Cancel button to quit the Outbound Shipment view and return to the Outbound Shipments list. (Click on the "X"  on the tablet)
 - [ ] The Confirm button updates the status of a shipment. The status which you can confirm depends on the current status of the shipment and follows the sequence shown below.
 ![Screenshot 2023-11-09 at 3 54 32 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/f84b845a-a333-4c4b-8aa4-6d1f00b0d0e9)
 - [ ] You don't have to update a shipment to the next status in the sequence. You can choose to skip some of them to go directly to `Confirm Shipped` for example.
