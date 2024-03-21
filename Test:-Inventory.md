@@ -11,10 +11,15 @@
 - [ ] option to start from "Items with Stock", with a checkbox.
 All options above should take you to the stocktake initial page with appropriate outcome. ex: if selected from Masterlist, all items form that specific Masterlist should appear.
 - [ ] Click on the top button “Add item" and you can search by item name or code
-- [ ] Click on Description and type a new description.
-- [ ] Click on Comment and type a comment.
-- [ ] When you double click on the item, the window for Stocktake line edit will show. All fields must be enterable except for ‘Snapshot quantity’ and ‘Pack Size’.
-- [ ] Try changing the ‘Stock take qty’, the change should reflect on the listbox also.
+- [ ] Click on Description and type a new description.The information should be saved.
+- [ ] Click on Comment and type a comment. The information should be saved.
+- [ ] When you double click on the item, the window for Stocktake line edit will show. All fields must be enterable except for ‘# packs’ 
+- [ ] 'Add batch' button should be enabled
+- [ ] When you add a batch, a new item line comes up
+- [ ] Try changing the ‘Counted packs', the change should reflect on the listbox also.
+- [ ] If you click on 'Expiry', a calendar window will come up. A month and year should be selected before the window closes
+- [ ] 'Reason' has a drop down list of reasons configured for the store
+- [ ] A 'Reason' must be provided before you click on 'Ok', otherwise a warning message comes up
 - [ ] Check the Log tab, all your changes must show in the Log list.
 - [ ] Test the ‘Order by’ button. It should sort properly depending on the option you selected.
 - [ ] Test the ‘Print’ button. For ‘General’, the output should match depending on the option you chose.
