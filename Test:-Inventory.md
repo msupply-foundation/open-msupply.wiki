@@ -3,10 +3,16 @@
 # Stocktakes
 
 - [ ] Make sure your user account has permission to do Stocktake processes like New, Edit, Delete, etc.
-- [ ] Open Stocktakes, a window with open displaying the list of existing Stocktakes.
-- [ ] Buttons ‘New stock take’, ‘New blank stock take’, ‘Delete stock take’ and the “Show” filter should be enabled.
-- [ ] Click the ‘New stock take’ and create a new stock take. Stock take sheet window will open and the cursor should go first to the “Search by item name and code” field.
-- [ ] Input info to Description, Comment, and Stock take date.
+- [ ] Open Stocktakes, a list of existing Stocktakes should come up.
+- [ ] Button ‘New stocktake’ should be enabled
+- [ ] Click the ‘New stock take’ and create a new stock take. Stock take sheet window will open and the cursor will show:
+- [ ] option to start from a Masterlist, with a drop down list, according to store visibility
+- [ ] option to start from a location, with a drop down list.
+- [ ] option to start from "Items with Stock", with a checkbox.
+All options above should take you to the stocktake initial page with appropriate outcome. ex: if selected from Masterlist, all items form that specific Masterlist should appear.
+- [ ] Click on the top button “Add item" and you can search by item name or code
+- [ ] Click on Description and type a new description.
+- [ ] Click on Comment and type a comment.
 - [ ] For Stocktake items listbox, the ‘Enter Quantity’ and ‘Comment’ should be enterable
 - [ ] When you double click on the item, the window for Stocktake line edit will show. All fields must be enterable except for ‘Snapshot quantity’ and ‘Pack Size’.
 - [ ] Try changing the ‘Stock take qty’, the change should reflect on the listbox also.
@@ -24,7 +30,6 @@
 - [ ] Click ‘Create Inventory adjustments’, the prompt will depend if there is an adjustment.
 - [ ] Once the process is done, the Stocktake is Finalised.
 - [ ] Once it’s Finalised, you should not be able to edit any details.
-
 
 
 # Adjusting Stock
