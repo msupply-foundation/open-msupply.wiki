@@ -13,7 +13,6 @@ All options above should take you to the stocktake initial page with appropriate
 - [ ] Click on the top button “Add item" and you can search by item name or code
 - [ ] Click on Description and type a new description.
 - [ ] Click on Comment and type a comment.
-- [ ] For Stocktake items listbox, the ‘Enter Quantity’ and ‘Comment’ should be enterable
 - [ ] When you double click on the item, the window for Stocktake line edit will show. All fields must be enterable except for ‘Snapshot quantity’ and ‘Pack Size’.
 - [ ] Try changing the ‘Stock take qty’, the change should reflect on the listbox also.
 - [ ] Check the Log tab, all your changes must show in the Log list.
