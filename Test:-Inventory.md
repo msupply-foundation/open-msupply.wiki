@@ -2,4 +2,39 @@
 
 # Stocktakes
 
-# Stock
+- [ ] Make sure your user account has permission to do Stocktake processes like New, Edit, Delete, etc.
+- [ ] Open Stocktakes, a window with open displaying the list of existing Stocktakes.
+- [ ] Buttons ‘New stock take’, ‘New blank stock take’, ‘Delete stock take’ and the “Show” filter should be enabled.
+- [ ] Click the ‘New stock take’ and create a new stock take. Stock take sheet window will open and the cursor should go first to the “Search by item name and code” field.
+- [ ] Input info to Description, Comment, and Stock take date.
+- [ ] For Stocktake items listbox, the ‘Enter Quantity’ and ‘Comment’ should be enterable
+- [ ] When you double click on the item, the window for Stocktake line edit will show. All fields must be enterable except for ‘Snapshot quantity’ and ‘Pack Size’.
+- [ ] Try changing the ‘Stock take qty’, the change should reflect on the listbox also.
+- [ ] Check the Log tab, all your changes must show in the Log list.
+- [ ] Test the ‘Order by’ button. It should sort properly depending on the option you selected.
+- [ ] Test the ‘Print’ button. For ‘General’, the output should match depending on the option you chose.
+- [ ] Deletion of Stocktake Item
+- [ ] Try to Delete line, there should be a confirmation dialog, click ‘Yes’, the line should be deleted in the list
+- [ ] Try to Delete line again, click ‘No’, the line should NOT be deleted in the list.
+- [ ] Adding a Stocktake Item
+- [ ] Click ‘New line’  to add a new Item,  the Add stocktake lines window will appear. 
+- [ ] Add a new stock line, fill up all the field
+- [ ] Click ‘Add new’, the newly added item should be shown on the list.
+- [ ] Finalised Stocktake
+- [ ] Click ‘Create Inventory adjustments’, the prompt will depend if there is an adjustment.
+- [ ] Once the process is done, the Stocktake is Finalised.
+- [ ] Once it’s Finalised, you should not be able to edit any details.
+
+
+
+# Adjusting Stock
+
+- [ ] Inventory adjust - Add Stock
+- [ ] In Menu, click Item > Inventory adjust- add stock… , the input form will show.
+- [ ] The name should not be enterable, the buttons are enabled, tabs are working properly. 
+- [ ] Click the ‘+’ New line to add an Item for adjustment, the dialog for item adjustment will appear.
+- [ ] Choose an Item and input all necessary details.
+- [ ] Click OK and Next, and another Item for adjustment.
+- [ ] One done, click the OK button and Confirm the transaction.
+- [ ] In the Navigator, click the Item list and check the Item you just adjusted. Check in the Stocks tab if it does reflect the adjustment you made.
+- [ ] Do the steps again for the 'Inventory adjust - Reduce Stock' process.
