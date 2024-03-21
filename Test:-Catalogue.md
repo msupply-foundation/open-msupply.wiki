@@ -91,4 +91,4 @@ A few things to note:
 - [ ] Tap on arrow next to Unit -> the lists should be sorted alphabetically. If the unit is left blank, it will come before the first letter 'A', so all blank units will appear at the top of the page, followed by normal alphabetic order. 
 ### Other
 - [ ] Rows per page in the bottom right corner should be clickable - e.g. click between different options of how to display records per page. You should be able to change between pages as well.
-- [ ] In the top right corner, you should click the 'Export' button. The expected behaviour is that the exported Excel sheet will show the Master Lists the store has visibility into. E.g. if you are seeing 2 Master Lists in omSupply, the report will also only show 2 Master Lists. Check the report to make sure other Master Lists are not visible. 
+- [ ] In the top right corner, you should click the 'Export' button. It should be greyed out as Export is not currently supported in omSupply. 
