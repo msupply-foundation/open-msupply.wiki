@@ -2,15 +2,11 @@
 
 ## DESKTOP TESTING
 
-### Display Settings
-
 - [ ] Click on the field dropdown to select a Language -> click between each Language to ensure the translations are displaying properly and the layout of the page stays the same (with the exception of Arabic). 
 - [ ] Toggle the Custom Theme on -> a text box should appear where you can enter custom code. Save button should be enabled. 
 - [ ] Toggle the Custom Logo on -> an empty text box should appear where you can enter a link. Save button should be enabled. Hovering over the ⓘ symbol next to 'Custom Logo' will show a text box explaining the necessary format to upload the picture. 
 
 ## TABLET TESTING
-
-### Display Settings
 
 - [ ] Click on the field dropdown to select a Language -> click between each Language to ensure the translations are displaying properly and the layout of the page stays the same (with the exception of Arabic). 
 - [ ] Toggle the Custom Theme on -> a text box should appear where you can enter custom code. Save button should be enabled. 
@@ -20,8 +16,6 @@
 
 ## DESKTOP TESTING
 
-### Synchronisation
-
 - [ ] Central Server URL text field should be editable.
 - [ ] Site name text field should be editable.
 - [ ] Site password text field should be editable. Clicking the eye icon will either hide or show your password. 
@@ -30,19 +24,15 @@
 
 ## TABLET TESTING
 
-### Synchronisation
-
 - [ ] Central Server URL text field should be editable.
 - [ ] Site name text field should be editable.
 - [ ] Site password text field should be editable. Clicking the eye icon will either hide or show your password. 
 - [ ] Interval seconds text field should be editable. 
 - [ ] For the time being, none of the changes can be saved unless the password is entered. If the password is not entered, the Save button is greyed out and not clickable. 
 
-# Support  
+# Support/Android Settings  
 
 ## DESKTOP TESTING
-
-### Support
 
 - [ ] You can click the 'View' button next to Server Log -> a window will appear, where you can choose a log file. Depending on how big the log file is, it can be split into multiple ones -> omsupply.log will always have the most up-to-date information. You should be able to click on the dropdown field to choose a log file. 
 - [ ] Clicking 'Save' will download the file. 
@@ -52,8 +42,6 @@
 - [ ] In the bottom right corner, omSupply version number should be displayed. 
 
 ## TABLET TESTING
-
-### Android Settings
 
 - [ ] You can toggle the Mode between Client and Server. If you are on a Server setting, switching to Client will log you out and present you with the initial setup screen. There, you can select Available Servers -> select your home one. After that, you will need to log into omSupply. When using Client mode, you are unable to download the Database. The rest of the settings should look the same. 
 - [ ] If you are on a Client setting, switching to Server will not log you out, and you can continue testing as per normal. 
