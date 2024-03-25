@@ -70,3 +70,20 @@ All options above should take you to the stocktake initial page with appropriate
 - [ ] If you click 'cancel' the window should close and nothing changes.
 - [ ] If you click on 'Ok' the changes are saved.
 - [ ] At the very bottom of the screen you should eb able to change the number of rows per page.
+
+# Repack
+
+- [ ] Go on 'Inventory' and click on the box icon on the left. Icon should be clickable.
+  ![Screenshot 2024-03-25 at 12 50 39 PM](https://github.com/msupply-foundation/open-msupply/assets/132425096/51941020-9fc9-4e56-887f-539f1984115b)
+  
+- [ ] A new window should come up with repack details
+ ![Screenshot 2024-03-25 at 12 51 27 PM](https://github.com/msupply-foundation/open-msupply/assets/132425096/debbe982-e2c6-44e3-afde-a1abaf7c6d59)
+
+- [ ] Click on 'New' and more fields should come up on the window:
+![Screenshot 2024-03-25 at 12 52 32 PM](https://github.com/msupply-foundation/open-msupply/assets/132425096/3b1e55f5-bdb7-4f54-92c1-1c281470056d)
+
+- [ ] On the left side, 'Packs available' and 'Pack size' numbers and 'Location' should match your stock levels/details. These fields are not editable. Only 'Number of packs to repack' is editable.
+- [ ] On the right side, 'New number of packs' is not editable.  'New pack size' and 'New location' are editable fields.
+- [ ] Choose the number of packs to be repacked, same for new pack size. The field 'New number of packs' should be automatically updated following the calculation: number of packs/pack size = new number of packs
+- [ ] Press save. the information should be saved.
+
