@@ -69,10 +69,6 @@
 - [ ] The `confirm` Button is the button to update the status of a shipment.
 - [ ] You don't need to update a shipment to next status in the sequence . You can skip some of them directly and `Confirm Verified` for example.
 
-## Suppliers
-- [ ] To view the suppliers of your store, go to `Replenishment` > `Supplier` in the navigation panel.
-- [ ] A list of you store's suppliers appears
-- [ ] To see the details of one supplier, simply tap on its name.
 ## Internal Orders
 **-Viewing Internal Orders-**
 - [ ] Navigate to the Replenishment menu > Internal Orders
@@ -159,3 +155,8 @@ Order quantity: the quantity of units that you request from your supplier
 - [ ] Inbound Shipments
 - [ ]  This can be used to receive stock from suppliers(Supplier Invoice)
 - [ ] All received goods should be recorded in mSupply either by manually creating an Inbound Shipment or working with an Inbound Shipment that has been created automatically as a result of a stock transfer from another store in your mSupply
+
+## Suppliers
+- [ ] To view the suppliers of your store, go to `Replenishment` > `Supplier` in the navigation panel.
+- [ ] A list of you store's suppliers appears
+- [ ] To see the details of one supplier, simply tap on its name.
