@@ -1,3 +1,73 @@
+## Inbound Shipments
+**Viewing Inbound Shipments**
+- [ ] Go to the Replenishment menu in the navigation panel
+- [ ] Click on Inbound Shipment
+- [ ] First thing you see is a list of existing Inbound Shipments.
+- [ ] The Inbound Shipments list is divided into these 7 columns
+![Screenshot 2023-11-16 at 3 09 11 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/fdc50d6d-76f0-4dd5-a757-72056fa41b4b)
+- [ ] The list can display a fixed number of shipments per page. On the bottom left corner, you can see how many shipments are currently displayed on your screen.
+![Screenshot 2023-11-16 at 3 21 46 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/36b3e9db-1cb4-438f-887e-4d07d76b93a2)
+- [ ] If you have more shipments than the current limit, you can navigate to the other pages by clicking on the page number or using the right of left arrows (bottom right corner).
+![Screenshot 2023-11-16 at 3 27 29 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/7ce200a8-caee-4c9c-af4c-abbfcdaf7c34)
+- [ ] You can also select a different number of rows to show per page using the option at the bottom right of the page.
+![Screenshot 2023-11-16 at 3 28 21 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/3e0b9d9b-7947-42ae-b94d-62cb3892a321)
+**Search by SUpplier Name**
+- [ ] You can filter the list of shipments by supplier name. This can be useful if you're looking for one particular shipment!
+- [ ] You should be able to type the name of a supplier in the Search by name field (on the left, just above the list headers). 
+- [ ] All the shipments for this supplier should appear in the list.
+**Exporting Inbound Shipments**
+- [ ] The list of Inbound Shipments can be exported to a .csv file. Simply click the export button (on the right, at the top of the page)
+- [ ] The export function will download all Inbound Shipments, not just the current page, if you have more than 20 of them.
+**Delete an Inbound Shipment**
+- [ ] Select the shipment that you want to delete by checking the box on the left end of the list. 
+- [ ] You can select more than one shipments to be deleted. 
+- [ ] You can even select them all using the master checkbox in the list headers.
+- [ ] Open the Select dropdown (top right corner, above the list) and select `Delete selected lines`
+- [ ] A notification confirms how many shipments were deleted(buttom left corner)
+- [ ] You can only delete Inbound Shipments with a status `NEW`
+**Creating a new manual Inbound Shipment**
+- [ ] Go to Replenishment> Inbound Shipment
+- [ ] Press the New Shipment button, in the top right corner
+- [ ] A new window Suppliers opens, inviting you to select a supplier
+- [ ] Select a supplier
+- [ ] You can select your supplier from the list or you can type as much of a supplier name.
+- [ ] Once you have selected the supplier, your Inbound shipment is created.
+- [ ] You can edit the supplier if you've selected the wrong one by clicking on the dropdown in the `Supplier Name` field
+- [ ] After creating Inbound shipment you can capture a supplier reference in the `Supplier Ref` field, if they have one.
+**-View or edit the Inbound Shipment Information Panel-**
+- [ ] You can open information panel by tapping on `More` button, located in the top right corner of the Inbound Shipment view.
+- [ ] You can close it by tapping on `X`
+- [ ] The information panel allows you to see or edit information about the inbound Shipment.
+- [ ] It is divided into multiple sections such as : Additional info, Related Documents, Invoice Details, Transport Details.
+- [ ] In **Additional Info** section you can:
+- [ ] See who created the Inbound Shipment (name of the user)
+- [ ] View and edit the Inbound Shipment color. To edit the color, tap on the colored circle and select a color from the pop-up
+- [ ] Write or edit a comment
+- [ ] In the Related Documents section, you can see other related transaction document for the Inbound Shipment.
+- [ ] If your Inbound Shipment was created to fulfill a Internal Order, the reference number of your order would appear in this section.
+- [ ] There may be included other documents in the future
+- [ ] Invoice Details
+- [ ] In this section, you will see by default the total cost price of the items listed in the Inbound Shipment.
+- [ ] You can also add a Service charges if you wish to add other charges such as Freight Costs.
+- [ ] Tap on the Edit Service Charges button. A new window opens.
+- [ ] Tap on the `Add charge` button on the new window. A new line appears in the list of charges. You tap on `Cancel` if you do not wish to add anything.
+- [ ] You can also edit the tax rate for the cost price in this section.
+- [ ] Tranport Details
+- [ ] In this section, you can see or edit a transport reference number (eg. booking or a tracking reference number)
+- [ ] Inbound Shipment Status Sequence
+- [ ] The status sequence is located at the bottom left corner of the Inbound Shipment screen.
+- [ ] New: This is the first status when you create a new manual Inbound Shipment.
+- [ ] Picked: Supplier has confirmed that shipment is picked and ready to ship (applies only to automatically created shipment)
+- [ ] Shipped: Shipment has been shipped and goods are now in transit (applies only to automatically created shipments)
+- [ ] Delivered: When you confirm that the shipment has been delivered
+- [ ] Verified: When you have verified the inbound shipment.
+- [ ] Two of the status values will be only applied to automatically created shipments. These are created by system when another store in the system creates an outbound shipment to deliver stock to your store.
+- [ ] If this happens then you will see alert on the top of the page.
+- [ ] The `Hold checkbox` is located on the bottom of the corner, on the left of the status sequence
+- [ ] Check the `Hold` checkbox prevents the Inbound Shipment from being updated to the next status.
+- [ ] The `Close` Button can be used to quit the Inbound Shipment view and return to the Inbound Shipment list.
+- [ ] The `confirm` Button is the button to update the status of a shipment.
+- [ ] You don't need to update a shipment to next status in the sequence . You can skip some of them directly and `Confirm Verified` for example.
 
 ## Suppliers
 - [ ] To view the suppliers of your store, go to `Replenishment` > `Supplier` in the navigation panel.
@@ -89,74 +159,3 @@ Order quantity: the quantity of units that you request from your supplier
 - [ ] Inbound Shipments
 - [ ]  This can be used to receive stock from suppliers(Supplier Invoice)
 - [ ] All received goods should be recorded in mSupply either by manually creating an Inbound Shipment or working with an Inbound Shipment that has been created automatically as a result of a stock transfer from another store in your mSupply
-
-## Inbound Shipments
-**Viewing Inbound Shipments**
-- [ ] Go to the Replenishment menu in the navigation panel
-- [ ] Click on Inbound Shipment
-- [ ] First thing you see is a list of existing Inbound Shipments.
-- [ ] The Inbound Shipments list is divided into these 7 columns
-![Screenshot 2023-11-16 at 3 09 11 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/fdc50d6d-76f0-4dd5-a757-72056fa41b4b)
-- [ ] The list can display a fixed number of shipments per page. On the bottom left corner, you can see how many shipments are currently displayed on your screen.
-![Screenshot 2023-11-16 at 3 21 46 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/36b3e9db-1cb4-438f-887e-4d07d76b93a2)
-- [ ] If you have more shipments than the current limit, you can navigate to the other pages by clicking on the page number or using the right of left arrows (bottom right corner).
-![Screenshot 2023-11-16 at 3 27 29 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/7ce200a8-caee-4c9c-af4c-abbfcdaf7c34)
-- [ ] You can also select a different number of rows to show per page using the option at the bottom right of the page.
-![Screenshot 2023-11-16 at 3 28 21 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/3e0b9d9b-7947-42ae-b94d-62cb3892a321)
-**Search by SUpplier Name**
-- [ ] You can filter the list of shipments by supplier name. This can be useful if you're looking for one particular shipment!
-- [ ] You should be able to type the name of a supplier in the Search by name field (on the left, just above the list headers). 
-- [ ] All the shipments for this supplier should appear in the list.
-**Exporting Inbound Shipments**
-- [ ] The list of Inbound Shipments can be exported to a .csv file. Simply click the export button (on the right, at the top of the page)
-- [ ] The export function will download all Inbound Shipments, not just the current page, if you have more than 20 of them.
-**Delete an Inbound Shipment**
-- [ ] Select the shipment that you want to delete by checking the box on the left end of the list. 
-- [ ] You can select more than one shipments to be deleted. 
-- [ ] You can even select them all using the master checkbox in the list headers.
-- [ ] Open the Select dropdown (top right corner, above the list) and select `Delete selected lines`
-- [ ] A notification confirms how many shipments were deleted(buttom left corner)
-- [ ] You can only delete Inbound Shipments with a status `NEW`
-**Creating a new manual Inbound Shipment**
-- [ ] Go to Replenishment> Inbound Shipment
-- [ ] Press the New Shipment button, in the top right corner
-- [ ] A new window Suppliers opens, inviting you to select a supplier
-- [ ] Select a supplier
-- [ ] You can select your supplier from the list or you can type as much of a supplier name.
-- [ ] Once you have selected the supplier, your Inbound shipment is created.
-- [ ] You can edit the supplier if you've selected the wrong one by clicking on the dropdown in the `Supplier Name` field
-- [ ] After creating Inbound shipment you can capture a supplier reference in the `Supplier Ref` field, if they have one.
-**-View or edit the Inbound Shipment Information Panel-**
-- [ ] You can open information panel by tapping on `More` button, located in the top right corner of the Inbound Shipment view.
-- [ ] You can close it by tapping on `X`
-- [ ] The information panel allows you to see or edit information about the inbound Shipment.
-- [ ] It is divided into multiple sections such as : Additional info, Related Documents, Invoice Details, Transport Details.
-- [ ] In **Additional Info** section you can:
-- [ ] See who created the Inbound Shipment (name of the user)
-- [ ] View and edit the Inbound Shipment color. To edit the color, tap on the colored circle and select a color from the pop-up
-- [ ] Write or edit a comment
-- [ ] In the Related Documents section, you can see other related transaction document for the Inbound Shipment.
-- [ ] If your Inbound Shipment was created to fulfill a Internal Order, the reference number of your order would appear in this section.
-- [ ] There may be included other documents in the future
-- [ ] Invoice Details
-- [ ] In this section, you will see by default the total cost price of the items listed in the Inbound Shipment.
-- [ ] You can also add a Service charges if you wish to add other charges such as Freight Costs.
-- [ ] Tap on the Edit Service Charges button. A new window opens.
-- [ ] Tap on the `Add charge` button on the new window. A new line appears in the list of charges. You tap on `Cancel` if you do not wish to add anything.
-- [ ] You can also edit the tax rate for the cost price in this section.
-- [ ] Tranport Details
-- [ ] In this section, you can see or edit a transport reference number (eg. booking or a tracking reference number)
-- [ ] Inbound Shipment Status Sequence
-- [ ] The status sequence is located at the bottom left corner of the Inbound Shipment screen.
-- [ ] New: This is the first status when you create a new manual Inbound Shipment.
-- [ ] Picked: Supplier has confirmed that shipment is picked and ready to ship (applies only to automatically created shipment)
-- [ ] Shipped: Shipment has been shipped and goods are now in transit (applies only to automatically created shipments)
-- [ ] Delivered: When you confirm that the shipment has been delivered
-- [ ] Verified: When you have verified the inbound shipment.
-- [ ] Two of the status values will be only applied to automatically created shipments. These are created by system when another store in the system creates an outbound shipment to deliver stock to your store.
-- [ ] If this happens then you will see alert on the top of the page.
-- [ ] The `Hold checkbox` is located on the bottom of the corner, on the left of the status sequence
-- [ ] Check the `Hold` checkbox prevents the Inbound Shipment from being updated to the next status.
-- [ ] The `Close` Button can be used to quit the Inbound Shipment view and return to the Inbound Shipment list.
-- [ ] The `confirm` Button is the button to update the status of a shipment.
-- [ ] You don't need to update a shipment to next status in the sequence . You can skip some of them directly and `Confirm Verified` for example.
