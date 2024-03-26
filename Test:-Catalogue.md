@@ -59,7 +59,7 @@ A few things to note:
 ### Filtering
 - [ ] Click on arrow next to Name -> the lists should be sorted alphabetically.
 - [ ] Click on arrow next to Description -> the lists should be sorted alphabetically. 
-- [ ] In the top left corner, you will see a search box. Typing in a few letters from a word should bring up results, for example if you type in 'SAM', the results will include words such as 'SAMES', 'SAMES - DNFM' etc. 
+- [ ] In the top left corner, you will see a search box. Typing in a few letters from a word should bring up results, for example if you type in 'MOS', the results will include words such as 'Moscow', 'Thermos' etc.
 - [ ] You cannot search by words in Description. 
 ### Master List Details
 - [ ] You should be able to click on any Master List and the new window, showing detailed view, will appear.
@@ -80,7 +80,7 @@ A few things to note:
 ### Filtering
 - [ ] Tap on arrow next to Name -> the lists should be sorted alphabetically.
 - [ ] Tap on arrow next to Description -> the lists should be sorted alphabetically. 
-- [ ] In the top left corner, you will see a search box. Typing in a few letters from a word should bring up results, for example if you type in 'SAM', the results will include words such as 'SAMES', 'SAMES - DNFM' etc. 
+- [ ] In the top left corner, you will see a search box. Typing in a few letters from a word should bring up results, for example if you type in 'MOS', the results will include words such as 'Moscow', 'Thermos' etc.
 - [ ] You cannot search by words in Description. 
 ### Master List Details
 - [ ] You should be able to click on any Master List and the new window, showing detailed view, will appear.
