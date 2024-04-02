@@ -8,6 +8,7 @@ A selection of test scripts for Open mSupply
 - ### [Cold Chain](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Cold-Chain)
 - ### [Dispensary](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Dispensary)
 - ### [Patient programs](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Patient-Programs)
+- ### [Program Requisition](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Program-Requisition)
 - ### [Remote authorisation](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Remote-Authorisation)
 - ### [Administration](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Administration)
 - ### [Android](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Android)
