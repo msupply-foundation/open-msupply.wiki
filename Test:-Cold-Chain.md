@@ -17,8 +17,7 @@
   - [ ] The vaccine module has been enabled for the current store
   - [ ] The currently logged in user has permission to view temperature logs
   - [ ] One or more sensors have recorded a temperature breach
-  - [ ] One or more of those breaches has not been acknowledged
-
+  - [ ] Once the breach is acknowledged it won't be shown in the notification bar
 <img width="647" alt="Screenshot 2024-02-19 at 9 28 16 pm" src="https://github.com/msupply-foundation/open-msupply/assets/115983430/0d9fb0a5-bc6e-4d6b-85fc-b64655ad6f0a">
 
 
@@ -27,7 +26,7 @@
    - [ ] In chart view there should be summary of data from all sensors which are connected.
 <img width="814" alt="image" src="https://github.com/msupply-foundation/open-msupply/assets/59193490/78c70ae4-6123-48f7-b7c7-ab984af1d674">
 
-   - [ ] You should be able to filter the data disply by sensor name, Location, Date/Time Range and Breach type.
+   - [ ] You should be able to filter the data display by sensor name, Location, Date/Time Range and Breach type.
    - [ ] The filter dropdown should work properly
    - [ ] An icon should be shown in the chart if there's breach and detail info like this should be shown while clicking the icon.
 ![Screenshot 2024-02-19 at 12 40 04 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/8fca2be6-f59c-4c9c-a6e3-ee66eede6b3d)
@@ -61,6 +60,7 @@
   - [ ] Insert the USB of the Fridge-tag into computer and click `Import Fridge-tag` button 
   - [ ] Click on the file and wait for the import to complete
   - [ ] The temperature logs should be shown in the Open mSupply
+  - [ ] It should show the correct alert for the file which is being imported if the file is empty or contains not valid entry.
 https://docs.msupply.foundation/docs/coldchain/images/import_fridge_tag.gif
 # Sensors
 ## Viewing Sensors
