@@ -1,14 +1,10 @@
 # Display Settings
 
-## DESKTOP TESTING
-
 - [ ] Click on the field dropdown to select a Language -> click between each Language to ensure the translations are displaying properly and the layout of the page stays the same (with the exception of Arabic). 
 - [ ] Toggle the Custom Theme on -> a text box should appear where you can enter custom code. Save button should be enabled. 
 - [ ] Toggle the Custom Logo on -> an empty text box should appear where you can enter a link. Save button should be enabled. Hovering over the ⓘ symbol next to 'Custom Logo' will show a text box explaining the necessary format to upload the picture. Note that on omSupply mobile, you need to press the ⓘ symbol for a few seconds for the information to appear. 
 
 # Synchronisation
-
-## DESKTOP TESTING
 
 - [ ] Central Server URL text field should be editable.
 - [ ] Site name text field should be editable.
