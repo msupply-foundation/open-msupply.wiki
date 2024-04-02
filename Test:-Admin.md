@@ -4,25 +4,11 @@
 
 - [ ] Click on the field dropdown to select a Language -> click between each Language to ensure the translations are displaying properly and the layout of the page stays the same (with the exception of Arabic). 
 - [ ] Toggle the Custom Theme on -> a text box should appear where you can enter custom code. Save button should be enabled. 
-- [ ] Toggle the Custom Logo on -> an empty text box should appear where you can enter a link. Save button should be enabled. Hovering over the ⓘ symbol next to 'Custom Logo' will show a text box explaining the necessary format to upload the picture. 
-
-## TABLET TESTING
-
-- [ ] Click on the field dropdown to select a Language -> click between each Language to ensure the translations are displaying properly and the layout of the page stays the same (with the exception of Arabic). 
-- [ ] Toggle the Custom Theme on -> a text box should appear where you can enter custom code. Save button should be enabled. 
-- [ ] Toggle the Custom Logo on -> an empty text box should appear where you can enter a link. Save button should be enabled. Pressing on the ⓘ symbol next to 'Custom Logo' will show a text box explaining the necessary format to upload the picture. 
+- [ ] Toggle the Custom Logo on -> an empty text box should appear where you can enter a link. Save button should be enabled. Hovering over the ⓘ symbol next to 'Custom Logo' will show a text box explaining the necessary format to upload the picture. Note that on omSupply mobile, you need to press the ⓘ symbol for a few seconds for the information to appear. 
 
 # Synchronisation
 
 ## DESKTOP TESTING
-
-- [ ] Central Server URL text field should be editable.
-- [ ] Site name text field should be editable.
-- [ ] Site password text field should be editable. Clicking the eye icon will either hide or show your password. 
-- [ ] Interval seconds text field should be editable. 
-- [ ] For the time being, none of the changes can be saved unless the password is entered. If the password is not entered, the Save button is greyed out and not clickable. 
-
-## TABLET TESTING
 
 - [ ] Central Server URL text field should be editable.
 - [ ] Site name text field should be editable.
@@ -48,3 +34,8 @@
 - [ ] You can click the 'View' button next to Server Log -> a window will appear, where you can choose a log file. At the moment, there is no functionality to close the window, so you will have to use Android's back button to navigate out of this area. 
 - [ ] Download button next to 'Download Database' should be enabled -> clicking the button will download the Database file. 
 - [ ] In the bottom right corner, omSupply version number should be displayed, alongside the Site's name and the server being used. Clicking on a pen icon next to the server will allow you to switch servers. 
+
+# Barcode Scanners
+
+- [ ] You can toggle the Scanner Type between USB Serial and USB Keyboard. If USB Serial mode is selected, you will see an option to Detect one, and connect one to omSupply. The 'Detect' button should be clickable, and a barcode should be visible for your scanner to scan. 
+- [ ] If 'USB Keyboard' option is toggled, the option to detect a barcode scanner disappears. 
