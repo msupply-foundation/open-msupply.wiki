@@ -30,7 +30,7 @@ This is the branching strategy that we're using ([ref](https://github.com/mobify
 | `develop`     | YES        | `main`    | The latest state of development (**unstable**). |
 | feature       | NO         | `develop`   | Cutting-edge features (**unstable**). These branches are used for any maintenance features / active development. |
 | `release-vX.Y.Z` | NO      | `develop`    | A temporary release branch that follows the [semver](http://semver.org/) versioning. This is what is sent to UAT.<br/>A pull request is required to merge code into any `release-vX.Y.Z` branch. |
-| `hotfix-*`    | NO         | `master`    | These are bug fixes against production.<br/>This is used because develop might have moved on from the last published state.<br/>Remember to merge this back into develop and any release branches. |
+| `hotfix-*`    | NO         | `main`    | These are bug fixes against production.<br/>This is used because develop might have moved on from the last published state.<br/>Remember to merge this back into develop and any release branches. |
 
 ### Create and deploy a release
 When it comes to release time, the process is as follows:
