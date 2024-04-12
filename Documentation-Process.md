@@ -1,5 +1,5 @@
 ## Public Documentation: 
-**Feature documentation should be done by the team that implemented the feature. Please also update the `Introduction` and `Permissions` pages if needed.**
+**Feature documentation should be done by the team that implemented the feature. Please also update the [Introduction](https://docs.msupply.foundation/docs/introduction/introduction/) and [Permissions](https://docs.msupply.foundation/docs/administration/permissions/) pages if needed.**
 
 Any Pull Request (PR) that has changes to the functionality or User Interface (UI) needs to be labelled with `docs: external` and the `Documentation` part of the PR needs to be filled out. You do not have to write up the whole documentation here, just a couple of bullet points or screenshots to indicate what has been changed / how it should work.
 
