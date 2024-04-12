@@ -3,7 +3,7 @@
 
 Any Pull Request (PR) that has changes to the functionality or User Interface (UI) needs to be labelled with `docs: external` and the Documentation part of the PR needs to be filled out. You do not have to write up the whole documentation here. Just a couple of bullet points or screenshots to indicate what has been changed / how it should work.
 
-Any updates to the public docs should be done in a PR in the [mSupply_docs](https://github.com/msupply-foundation/msupply_docs) and will be merged in release cycle's PR merged date.
+Any updates to the public docs should be done in a PR in the [mSupply_docs](https://github.com/msupply-foundation/msupply_docs) repository and will be merged in release cycle's PR merged date.
 
 Example:
 
