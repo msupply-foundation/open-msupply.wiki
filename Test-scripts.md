@@ -1,4 +1,4 @@
-A selection of test scripts for Open mSupply
+Links to Open mSupply test scripts:
 
 - [Distribution](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Distribution)
 - [Replenishment](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Replenishment)
