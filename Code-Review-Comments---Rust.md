@@ -23,10 +23,19 @@ This is fast to type, is easy to read, and logically the easiest to follow for l
 
 **Avoid** alternatives such as `let hello = hello.to_owned();` or `let hello = String::from(hello);`
 
-## Record `modified_datetime` and `created_datetime` in database records
+## Soft Delete
 
-When investigating an issue, it is often helpful to see when a record was first created and when it was last modified.
-For most records that can be updated (e.g. master_data records, user accounts, items, etc) `modified_datetime` and `created_datetime` should be recorded in the database.
+Any record that is deletable, and used in sync must be `soft deleted` this means that instead of entirely removing the record from the database is is marked as deleted and this `Delete` status of the record can be synced across to any related sites.
+This allows a record to essentially be removed for new data entry, but available for reference.
+
+* When soft deleting a new record type, we recommend creating a nullable database field `deleted_datetime`
+This allows for recording the status of deleted, but also tells us when it happened which can be useful if tracing back an issue related to the record.
+
+> HOWEVER if we are migration a record from legacy mSupply and it uses another field type such as `is_active` or `is_enabled` we should keep this naming to avoid confusion across the databases.
+
+* If a record is soft deleted, the repository `delete` method should be named `mark_deleted` to signal that it is using a soft delete
+* By default repository `query` methods should filter out all deleted records by default
+* Id based requests such as `find_one_by_id` should still succeed even if the record is deleted, as it's often used to look up and associated record that might be needed for viewing in an historical context (e.g. a deleted user's name should still show up when viewing activity log records)
 
 ## Record `user_id` in database records
 
