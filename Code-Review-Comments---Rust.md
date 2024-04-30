@@ -35,7 +35,7 @@ This allows for recording the status of deleted, but also tells us when it happe
 
 * If a record is soft deleted, the repository `delete` method should be named `mark_deleted` to signal that it is using a soft delete
 * Repository `query` methods should filter out all deleted records by default
-* Id based requests such as `find_one_by_id` should still succeed even if the record is deleted, as it's often used to look up associated records that might be needed for viewing in an historical context (e.g. a deleted user's name should still show up when viewing activity log records).
+* Id based requests such as `find_one_by_id` should still succeed even if the record is deleted, as it's often used to look up associated records that might be needed for viewing in an historical context (e.g. Invoices should still show the associated supplier and receiver even if one of them is now deleted).
 
 ## Record `modified_datetime` and `created_datetime` in database records
 When investigating an issue, it is often helpful to see when a record was first created and when it was last modified. For most records that can be updated (e.g. master_data records, user accounts, items, etc) `modified_datetime` and `created_datetime` should be recorded in the database.
