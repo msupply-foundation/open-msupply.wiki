@@ -37,6 +37,10 @@ This allows for recording the status of deleted, but also tells us when it happe
 * By default repository `query` methods should filter out all deleted records by default
 * Id based requests such as `find_one_by_id` should still succeed even if the record is deleted, as it's often used to look up and associated record that might be needed for viewing in an historical context (e.g. a deleted user's name should still show up when viewing activity log records)
 
+## Record `modified_datetime` and `created_datetime` in database records
+When investigating an issue, it is often helpful to see when a record was first created and when it was last modified. For most records that can be updated (e.g. master_data records, user accounts, items, etc) `modified_datetime` and `created_datetime` should be recorded in the database.
+
+
 ## Record `user_id` in database records
 
 When investigating an issue, it is often helpful to see who last modified a record.
