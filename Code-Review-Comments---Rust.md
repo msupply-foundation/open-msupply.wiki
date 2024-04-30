@@ -25,7 +25,7 @@ This is fast to type, is easy to read, and logically the easiest to follow for l
 
 ## Soft Delete
 
-Any record that is deletable, and used in sync must be `soft deleted` this means that instead of entirely removing the record from the database is is marked as deleted and this `Delete` status of the record can be synced across to any related sites.
+Any record that is deletable, and used in sync must be `soft deleted` this means that instead of entirely removing the record from the database is marked as deleted and this `Delete` status of the record can be synced across to any related sites.
 This allows a record to essentially be removed for new data entry, but available for reference.
 
 * When soft deleting a new record type, we recommend creating a nullable database field `deleted_datetime`
