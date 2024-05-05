@@ -5,18 +5,23 @@ This is the process followed when creating a release. It's written out here as a
 ## Checklist
 Here's an outline of the steps to take when making a release. Think of this as your cheatsheet - for more information see the sections below
 
+### RC
+
 * [ ] Git fetch 
 * [ ] Pull release branch & main
-* [ ] Merge release branch into main
 * [ ] (maybe) Bump the version in the root `package.json`
 * [ ] Push the changes
 * [ ] Add tag `git tag vX.Y.Z`
 * [ ] Push tag `git push origin vX.Y.Z`
 * [ ] Create android build
-* [ ] Draft a new release on GitHub
+* [ ] Draft a new pre-release on GitHub
 * [ ] Edit details
 * [ ] Upload assets
-* [ ] Merge main into develop
+
+### Release
+
+* [ ] Merge feature branch to main
+* [ ] Merge main to develop
 * [ ] Delete the release branch
 
 ## Branches overview
@@ -53,7 +58,7 @@ When it comes to release time, the process is as follows:
    $ git push --set-upstream release-vX.Y.Z
    ```
 
-1. From here, any bug fixes as a result of QA will go into the release branch
+1. Create a new milestone `vX.Y.Z-RCx` and move all the uncompleted issues for version into this milestone so testers know which bugs have been fixed with what version in their tester board. From here, any bug fixes as a result of QA will go into the release branch
 
 1. When the code is ready to release, navigate to the project on
    [Github](www.github.com) and open a pull request with the following branch
@@ -83,7 +88,7 @@ When it comes to release time, the process is as follows:
    ```
 
 1. Now you are ready to create the actual release. Navigate to the [project page](https://github.com/openmsupply/open-msupply/releases)
-   on Github and draft a new release
+   on Github and draft a new release (or pre-release for RC versions)
    * Click on the Draft a new release button:
       ![image](https://github.com/msupply-foundation/open-msupply/assets/9192912/a078e8d8-53e8-4e04-84d6-11b96d7f99f9)
    * Click on Choose a tag
@@ -111,6 +116,10 @@ When it comes to release time, the process is as follows:
       * All the assets from the jenkins build. Note that dropbox is much faster to download from!
    * Set as latest release
    * Click `Publish release`
+
+1. Move all completed issues that are in milestone `vX.Y.Z-RCx` into the version milestone.
+
+1. Update docs for current version by filtering out `docs: external` in the `Done` PR list, and re-label the PRs with `docs: done`.
 
 1. Merge the `release-vX.Y.Z` into `develop`.
 
