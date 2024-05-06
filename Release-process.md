@@ -127,6 +127,8 @@ When it comes to release time, the process is as follows:
 
 1. Evenly assign bug issues to each team.
 
+## Release
+
 1. Merge the `release-vX.Y.Z` into `develop`.
 
     ```
