@@ -20,39 +20,39 @@ Adding a location
 
 ## Stocktakes
 
-- [x] Make sure your user account has permission to do Stocktake processes like New, Edit, Delete, etc.
-- [x] Open Stocktakes, a list of existing Stocktakes should come up.
-- [x] Button ‘New stocktake’ should be enabled
-- [x] Click the ‘New stock take’ and create a new stock take. Stock take sheet window will open and the cursor will show:
-- [x] option to start from a Masterlist, with a drop down list, according to store visibility
-- [x] option to start from a location, with a drop down list.
-- [x] option to start from "Items with Stock", with a checkbox.
+- [ ] Make sure your user account has permission to do Stocktake processes like New, Edit, Delete, etc.
+- [ ] Open Stocktakes, a list of existing Stocktakes should come up.
+- [ ] Button ‘New stocktake’ should be enabled
+- [ ] Click the ‘New stock take’ and create a new stock take. Stock take sheet window will open and the cursor will show:
+- [ ] option to start from a Masterlist, with a drop down list, according to store visibility
+- [ ] option to start from a location, with a drop down list.
+- [ ] option to start from "Items with Stock", with a checkbox.
 All options above should take you to the stocktake initial page with appropriate outcome. ex: if selected from Masterlist, all items form that specific Masterlist should appear.
-- [x] On the left corner, click on 'Description' and type something.The information should be saved.
-- [x] Click on the top button “Add item" and you can search by item name or code
-- [x] Click ‘Add new’, the newly added item should be shown on the list.
-- [x] Batch,  pack size, counted packs and expiry date are editable fields.
-- [x] If 'Reason' is configured on mSupply central server, you can add 1 from the dropdown list.
+- [ ] On the left corner, click on 'Description' and type something.The information should be saved.
+- [ ] Click on the top button “Add item" and you can search by item name or code
+- [ ] Click ‘Add new’, the newly added item should be shown on the list.
+- [ ] Batch,  pack size, counted packs and expiry date are editable fields.
+- [ ] If 'Reason' is configured on mSupply central server, you can add 1 from the dropdown list.
 - [ ] If you press 'cancel' it takes you back to the main page and no new line will come up.
 - [ ] If you add item details and press 'OK' it takes you back to the main page and the new line if there.
 - [ ] If you add item details and press 'OK & next' a new window will come up for you to add another item to the stocktake. The previous item is saved and available on the main list.
-- [x] Try to select line , the checkbox should be active. Click on 'Actions' and 'Delete selected lines'. There should be a confirmation dialog, click ‘Yes’, the line should be deleted in the list
-- [x] Try to Delete line again, click ‘No’, the line should NOT be deleted in the list.
-- [x] Click on 'More' on the right corner of the screen
-- [x] Add a Comment. The information should be saved.
-- [x] If you click 'Delete', a message will come up asking if you would like to delete the stocktake. If you press 'cancel', it takes you back to editing details. If you press 'yes' the whole stocktake will be deleted,
-- [x] When you double click on any item line, a new window will cone up. All fields must be enterable except for ‘# packs’ 
-- [x] 'Add batch' button should be enabled
-- [x] When you add a batch, a new item line comes up
-- [x] Try changing the ‘Counted packs', the change should reflect on the listbox also.
-- [x] If you click on 'Expiry', a calendar window will come up. A month and year should be selected before the window closes
-- [x] 'Reason' has a drop down list of reasons configured for the store
-- [x] A 'Reason' must be provided before you click on 'Ok', otherwise a warning message comes up
-- [x] Check the Log tab, all your changes must show in the Log list.
-- [x] Test the ‘Order by’ button. It should sort properly depending on the option you selected.
+- [ ] Select a line , the checkbox should be active. Click on 'Actions' and 'Delete selected lines'. There should be a confirmation dialog, click ‘Yes’, the line should be deleted in the list
+- [ ] Try to Delete line again, click ‘No’, the line should NOT be deleted in the list.
+- [ ] Click on 'More' on the right corner of the screen
+- [ ] Add a Comment. The information should be saved.
+- [ ] If you click 'Delete', a message will come up asking if you would like to delete the stocktake. If you press 'cancel', it takes you back to editing details. If you press 'yes' the whole stocktake will be deleted,
+- [ ] When you double click on any item line, a new window will cone up. All fields must be enterable except for ‘# packs’ 
+- [ ] 'Add batch' button should be enabled
+- [ ] When you add a batch, a new item line comes up
+- [ ] If you click on 'Expiry', a calendar window will come up. A month and year should be selected before the window closes
+- [ ] 'Reason' has a drop down list of reasons configured for the store
+- [ ] If 'counted packs' is not equal to ''snapshot packs', a 'Reason' must be provided before you click on 'Ok', otherwise a warning message comes up
+- [ ] Try changing the ‘Counted packs', the change should reflect on the dropdown option also.
+- [ ] Check the Log tab, all your changes must show in the Log list.
+- [ ] Test the ‘Order by’ button. It should sort properly depending on the option you selected.
 - [ ] Test the ‘Print’ button. For ‘General’, the output should match depending on the option you chose.
-- [x] Finalised Stocktake
-- [x] Once the process is done, the Stocktake is Finalised. When status = Finalised, you should not be able to edit any details.
+- [ ] Finalised Stocktake
+- [ ] Once the process is done, the Stocktake is Finalised. When status = Finalised, you should not be able to edit any details.
 
 
 #  Stock
@@ -70,7 +70,7 @@ All options above should take you to the stocktake initial page with appropriate
 ![Screenshot 2024-03-22 at 5 17 50 PM](https://github.com/msupply-foundation/open-msupply/assets/132425096/a10f7ff2-7140-459e-bdbf-7ad8f794588e)
 - [ ] If you click 'cancel' the window should close and nothing changes.
 - [ ] If you click on 'Ok' the changes are saved.
-- [ ] At the very bottom of the screen you should eb able to change the number of rows per page.
+- [ ] At the very bottom of the screen you should be able to change the number of rows per page.
 
 # Repack
 
