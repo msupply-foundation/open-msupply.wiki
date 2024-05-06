@@ -1,4 +1,4 @@
-## Inbound Shipments
+# Inbound Shipments
 **Viewing Inbound Shipments**
 - [ ] Go to the Replenishment menu in the navigation panel
 - [ ] Click on Inbound Shipment
@@ -69,7 +69,7 @@
 - [ ] The `confirm` Button is the button to update the status of a shipment.
 - [ ] You don't need to update a shipment to next status in the sequence . You can skip some of them directly and `Confirm Verified` for example.
 
-## Internal Orders
+# Internal Orders
 **-Viewing Internal Orders-**
 - [ ] Navigate to the Replenishment menu > Internal Orders
 - [ ] You will see a list of all existing Internal Orders
