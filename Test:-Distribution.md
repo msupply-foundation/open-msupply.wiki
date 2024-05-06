@@ -11,7 +11,9 @@
 - [ ] Clicking the individual item will show you the details of particular item where supplying quantity can be adjusted
 - [ ] Another way to supply quantity is to click the button `Supply requested`
 - [ ] To create the outbound shipment, click on the `create shipment` button 
-- [ ] It will create shipment and all the items which are not supplied and open that shipment in a new tab
+- [ ] It will create shipment with all the items for which supply quantity were entered and open that shipment in a new tab
+- [ ] Note that the lines are in blue; meaning they're just placeholder lines
+- [ ] Either you can select the lines and click `Allocate placeholder lines` from `Actions` or you can open the lines individually and put in the quantity manually
 - [ ] After creating such a shipment, you will see the shipment number, along with a link to view it, in the `Related documents` section of the additional details panel on the right of the screen.
 
 ## Outbound Shipments
