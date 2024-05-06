@@ -117,9 +117,15 @@ When it comes to release time, the process is as follows:
    * Set as latest release
    * Click `Publish release`
 
+## Testing Cycle
+
 1. Move all completed issues that are in milestone `vX.Y.Z-RCx` into the version milestone.
 
 1. Update docs for current version by filtering out `docs: external` in the `Done` PR list, and re-label the PRs with `docs: done`.
+
+1. Do daily triage for critical bugs that may stop the user from using some functionality and add them to the RCx milestone.
+
+1. Evenly assign bug issues to each team.
 
 1. Merge the `release-vX.Y.Z` into `develop`.
 
