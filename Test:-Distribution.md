@@ -1,10 +1,10 @@
 
-## Customers
+# Customers
 - [ ] In this section simply the list of visible customer is given in the omSupply store.
 - [ ] The list is shown  according to the visibility.
 - [ ] The sync is working smoothly.
 
-## Requisitions
+# Requisitions
 - [ ] When customer create internal order in their store requisition will appear in the supplying store
 - [ ] To check the requisition goto Distribution> Requisition
 - [ ] You can view and export the requisition list to .csv file (**Note that exporting list is not allowed in apk's**)
@@ -16,7 +16,7 @@
 - [ ] Either you can select the lines and click `Allocate placeholder lines` from `Actions` or you can open the lines individually and put in the quantity manually
 - [ ] After creating such a shipment, you will see the shipment number, along with a link to view it, in the `Related documents` section of the additional details panel on the right of the screen.
 
-## Outbound Shipments
+# Outbound Shipments
 - [ ] Choose Distribution > Outbound Shipment in the navigation panel.
 - [ ] You will be presented with a list of Outbound Shipments (if you don't see any, you are probably just starting!).
 - [ ] View a list of Outbound Shipments
