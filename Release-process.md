@@ -58,7 +58,7 @@ When it comes to release time, the process is as follows:
    $ git push --set-upstream release-vX.Y.Z
    ```
 
-1. Create a new milestone `vX.Y.Z-RCx` and move all the uncompleted issues for version into this milestone so testers know which bugs have been fixed with what version in their tester board. From here, any bug fixes as a result of QA will go into the release branch
+1. Create a new milestone `vX.Y.Z-RCx` (Replace with next RC version for history) and move all the uncompleted issues for version into this milestone so testers know which bugs have been fixed with what version in their tester board. From here, any bug fixes as a result of QA will go into the release branch
 
 1. When the code is ready to release, navigate to the project on
    [Github](www.github.com) and open a pull request with the following branch
