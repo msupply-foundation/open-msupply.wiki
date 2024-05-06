@@ -7,7 +7,7 @@
 ## Requisitions
 - [ ] When customer create internal order in their store requisition will appear in the supplying store
 - [ ] To check the requisition goto Distribution> Requisition
-- [ ] You can view and export the requisition list to .csv file
+- [ ] You can view and export the requisition list to .csv file (**Note that exporting list is not allowed in apk's**)
 - [ ] Clicking the individual item will show you the details of particular item where supplying quantity can be adjusted
 - [ ] Another way to supply quantity is to click the button `Supply requested`
 - [ ] To create the outbound shipment, click on the `create shipment` button 
