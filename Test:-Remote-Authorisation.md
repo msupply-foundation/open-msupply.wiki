@@ -32,7 +32,7 @@ For a full description of this process refer to the mSupply[ Remote Authorisatio
 
 
 ## Creating Internal Order
-Creating IO is the usual as #3487; just a lil difference:  
+Creating IO is the usual as [Internal Orders](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Replenishment); just a lil difference:  
 - [ ] When configured as above, the requesting store will see an additional column in the Internal Order list, showing the approval status.
 
 ![Screenshot 2024-04-03 at 15 46 07](https://github.com/msupply-foundation/open-msupply/assets/117138852/17e52ccc-34f5-482b-b71d-71e2b6e1aa40)
@@ -64,7 +64,7 @@ The Lines and Authoriser Quantity is set as 0
 
 
 ## Supplier Requisition
-Requisition is also pretty much the same as usual as #3345 with some differences in authorisation status
+Requisition is also pretty much the same as usual as [Requisitions](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Distribution) with some differences in authorisation status
 - [ ] When configured as above, the supplying store will have an additional column in the requisition list view showing the approval status 
    - [ ] The status is `Pending` until the requisition is authorised
    - [ ] Depending on the authorisation, the status will change to either of following
