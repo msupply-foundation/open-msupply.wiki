@@ -31,7 +31,17 @@
 - [ ] Download button next to 'Download Database' should be enabled -> clicking the button will download the Database file. 
 - [ ] In the bottom right corner, omSupply version number should be displayed, alongside the Site's name and the server being used. Clicking on a pen icon next to the server will allow you to switch servers. 
 
-# Barcode Scanners
+# Devices
+
+## LABEL PRINTING
+
+- [ ] IP Address field should be editable
+- [ ] Port number field should be editable
+- [ ] Label height field should be editable
+- [ ] Label width field should be editable
+- [ ] You can then click 'Test' button to print out a test label, or click 'Save' to save the changes.
+
+## BARCODE SCANNERS (Desktop Only)
 
 - [ ] You can toggle the Scanner Type between USB Serial and USB Keyboard. If USB Serial mode is selected, you will see an option to Detect one, and connect one to omSupply. The 'Detect' button should be clickable, and a barcode should be visible for your scanner to scan. 
 - [ ] Note that if your Client is located on a cloud, and not locally, the barcode scanner will not be recognised - you can only connect it if both client and the barcode scanner connect locally. 
