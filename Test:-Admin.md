@@ -33,7 +33,7 @@
 
 # Devices
 
-## LABEL PRINTING
+## Label Printing
 
 - [ ] IP Address field should be editable. To test, enter the IP address of the label printer you are using - for example, in the NZ office, you can enter 192.168.178.69
 - [ ] Port number field should be editable
@@ -41,7 +41,7 @@
 - [ ] Label width field should be editable
 - [ ] You can then click 'Test' button to print out a test label, or click 'Save' to save the changes. If the test is successful, you will get a short message in the bottom left corner, saying the test/connection is successful.
 
-## BARCODE SCANNERS (Desktop/Web Only)
+## Barcode Scanners (Desktop/Web Only)
 
 - [ ] You can toggle the Scanner Type between USB Serial and USB Keyboard. If USB Serial mode is selected, you will see an option to Detect one, and connect one to omSupply. The 'Detect' button should be clickable, and a barcode should be visible for your scanner to scan. 
 - [ ] Note that if your Client is located on a cloud, and not locally, the barcode scanner will not be recognised - you can only connect it if both client and the barcode scanner connect locally. 
