@@ -1,3 +1,21 @@
+# Assets
+
+### General
+
+Assets under Catalogue are for viewing the Equipment that can be added under the Cold Chain module in Open mSupply. 
+
+- [ ] Choose Catalogue -> Assets in the Navigation Panel. 
+- [ ] You will be presented with a list of Assets (if you don't see any, you are probably just starting!). 
+### Filtering
+- [ ] Click on the arrow next to Sub Catalogue -> the catalogues should be sorted alphabetically from A-Z and vice versa. 
+- [ ] Click on the arrow next to Code -> the codes should be sorted from smallest number to largest, and vice versa. 
+- [ ] Type should not have sorting enabled. Click on the arrow next to Manufacturer -> the names should be sorted alphabetically from A-Z and vice versa.
+- [ ] Click on the arrow next to Model -> the models should be sorted from smallest number to largest, and vice versa. If you have any codes starting with letters, they will come after the largest number. 
+- [ ] Class and Category should not have sorting enabled. 
+- [ ] In the top left corner, you should see a 'Filters' dropdown box, which you can click on and select appropriate filters. 
+- [ ] Category should be a dropdown box, where you can select pre-set options and filter the items that way. Code, Manufacturer, Model and Sub catalogue are search boxes, where you can enter the values you are looking for. Type is also a dropdown box with pre-selected options. 
+- [ ] Clicking 'Remove all filters' should remove all boxes and reset the view on the main screen. 
+
 # Items
 
 ### General
