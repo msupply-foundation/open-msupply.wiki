@@ -35,11 +35,11 @@
 
 ## LABEL PRINTING
 
-- [ ] IP Address field should be editable
+- [ ] IP Address field should be editable. To test, enter the IP address of the label printer you are using - for example, in the NZ office, you can enter 192.168.178.69
 - [ ] Port number field should be editable
 - [ ] Label height field should be editable
 - [ ] Label width field should be editable
-- [ ] You can then click 'Test' button to print out a test label, or click 'Save' to save the changes.
+- [ ] You can then click 'Test' button to print out a test label, or click 'Save' to save the changes. If the test is successful, you will get a short message in the bottom left corner, saying the test/connection is successful.
 
 ## BARCODE SCANNERS (Desktop/Web Only)
 
