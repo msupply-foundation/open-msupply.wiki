@@ -1,5 +1,4 @@
-# Cold chain application integration
-## Setup
+### Setup
 - [ ] To begin, enable the store preference for mobile: Uses Vaccine Module (see the [store preferences](https://docs.msupply.org.nz/other_stuff:virtual_stores#preferences_tab) documentation for how to do this).
 - [ ] User permission:
   - [ ] In the Vaccines section turn on `view sensor details` and `edit sensor location` 
@@ -11,17 +10,7 @@
   - [ ] The store should be the part of the site that Open mSupply is synchronising with (The omSupply should include the correct store )
   - [ ] After these setup the oms store should be ready to get all the information of coldchain application if connection is made form the CCA app
 
-# Notifications
-## Breaches
-- [ ] If the following conditions have all been met, then a notification bar should appear on all pages
-  - [ ] The vaccine module has been enabled for the current store
-  - [ ] The currently logged in user has permission to view temperature logs
-  - [ ] One or more sensors have recorded a temperature breach
-  - [ ] Once the breach is acknowledged it won't be shown in the notification bar
-<img width="647" alt="Screenshot 2024-02-19 at 9 28 16 pm" src="https://github.com/msupply-foundation/open-msupply/assets/115983430/0d9fb0a5-bc6e-4d6b-85fc-b64655ad6f0a">
-
-
-# Monitoring: [ Chart, Breaches and Log ]
+# Monitoring: [Chart, Breaches and Log]
 - [ ] This section should have 3 views:
    - [ ] In chart view there should be summary of data from all sensors which are connected.
 <img width="814" alt="image" src="https://github.com/msupply-foundation/open-msupply/assets/59193490/78c70ae4-6123-48f7-b7c7-ab984af1d674">
@@ -62,6 +51,7 @@
   - [ ] The temperature logs should be shown in the Open mSupply
   - [ ] It should show the correct alert for the file which is being imported if the file is empty or contains not valid entry.
 https://docs.msupply.foundation/docs/coldchain/images/import_fridge_tag.gif
+
 # Sensors
 ## Viewing Sensors
 - [ ] Choose Cold chain > Sensors in the navigation panel.
@@ -90,6 +80,17 @@ https://docs.msupply.foundation/docs/coldchain/images/import_fridge_tag.gif
 ![Screenshot 2024-03-07 at 10 28 56 am](https://github.com/msupply-foundation/open-msupply/assets/115983430/270b241b-7d0a-4673-bb44-acc2bbf3ce51)
    - [ ] You can also select a different number of rows to show per page using the option at the bottom right of the page.
    <img width="308" alt="Screenshot 2024-03-07 at 10 29 39 am" src="https://github.com/msupply-foundation/open-msupply/assets/115983430/6064a672-b404-4550-9bf7-c3febfe4bdc4">
+
+#Equipment
+
+# Notifications
+## Breaches
+- [ ] If the following conditions have all been met, then a notification bar should appear on all pages
+  - [ ] The vaccine module has been enabled for the current store
+  - [ ] The currently logged in user has permission to view temperature logs
+  - [ ] One or more sensors have recorded a temperature breach
+  - [ ] Once the breach is acknowledged it won't be shown in the notification bar
+<img width="647" alt="Screenshot 2024-02-19 at 9 28 16 pm" src="https://github.com/msupply-foundation/open-msupply/assets/115983430/0d9fb0a5-bc6e-4d6b-85fc-b64655ad6f0a">
   
 # Upload of fridge tag data
 - [ ] Importing Fridge-tags
