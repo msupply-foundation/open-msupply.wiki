@@ -1,4 +1,4 @@
-### Setup
+# Setup
 - [ ] To begin, enable the store preference for mobile: Uses Vaccine Module (see the [store preferences](https://docs.msupply.org.nz/other_stuff:virtual_stores#preferences_tab) documentation for how to do this).
 - [ ] In the Vaccines section turn on `view sensor details` and `edit sensor location` 
 - [ ] The user should be default user to the store in which the temperature data will be saved
