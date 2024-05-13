@@ -9,14 +9,14 @@
 
 # Monitoring
 
-###Chart
+### Chart
 - [ ] When clicking on the 'Chart' tab, you should see a graph with a summary of temperature logs from all the sensors you have connected. 
 - [ ] The chart can be interacted with, e.g. if you click on any area of a graph, you should see a tooltip pop up with the information at that point of time. The tooltip will include date, time, sensor name and the temperature. 
 - [ ] If there is an ongoing breach, you will see a red triangle mark with an exclamation sign, which you can tap on -> a tooltip will pop up with the information about the breach. You should be able to see the sensor name, type of breach, location, start and end (if ended), and a button 'View all breaches' which you can click on. When clicked on, it will take you to another window where all the breaches will be shown.
 - [ ] In the top left corner, you should be able to filter the data display by Sensor name, Location, and Breach type. Sensor name and Location are search boxes, whereas Breach type is a dropdown -> all filter fields should work as expected. 
 - [ ] Date & Time picker should work as expected, you should be able to select Months, Years and Days as well as time in the second tab.
 
-###Breaches
+### Breaches
    - [ ] The Breaches tab shows the list of all recorded breaches
    - [ ] You should be able to filter the data display by the sensor name, location, Date/Time Range, Type and Unacknowledged  
    - [ ] The `Remove all filters` option should remove all the filters
