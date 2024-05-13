@@ -56,3 +56,39 @@
 
 # Equipment
 
+### General
+- [ ] To view the Equipment connected to your store, navigate to Cold chain -> Equipment - a list of all connected items will appear on the main screen. If you don't have any, don't worry - you are probably just starting! 
+
+### Filtering
+- [ ] Click on the arrow next to Serial Number -> the numbers should appear from smallest to largest and vice versa.
+- [ ] Click on the arrow next to Installation date -> the dates should appear from oldest to most recent, and vice versa. 
+- [ ] At the top, the essential filters appear by default - Category, Type and Asset Number. Category and Type are the dropdown menus where you can select an option, and Asset Number is a search box - make sure they function as intended. Extra filters can be added, such as Non-catalogue, Installation date, Notes, Replacement date and a Serial Number.
+- [ ] Pressing 'Remove all filters' clears the selections and removes the non-default filters. 
+- [ ] Show/hide columns should work as expected - removing/adding the columns depending on what you tick. 
+
+### Equipment Details
+- [ ] In the top right corner, you can press 'New Asset' to add an entry to your store. A new window will pop-up -> you should be able to select Category & Catalogue Item from a dropdown menu, and then enter Asset Number & any notes. 
+- [ ] Once entered, you will see the newly added item appear on the main screen. You should be able to click into any item to see a detailed view, and fill out more details. 
+- [ ] Once clicked, you will see 5 areas - Asset Identification, Cold Chain, Functional Status, Properties and Additional Info under Summary. 
+   - [ ] Category & Type should not be editable. 
+   - [ ] Serial Number, Installation Date and Replacement Date should be editable. 
+   - [ ] You should be able to assign Cold storage location from a pre-populated list. 
+   - [ ] You should be able to update the Current Status by clicking the 'Update Status' button in the top right corner -> choose the new status -> choose reason to the change -> add any observations -> click OK & Next -> upload any files or click 'OK' to skip the step. You should be able to see the new status, with a date when it was last updated and reason populated. You should not be able to change those fields without updating the status. 
+   - [ ] Energy Source & Storage Volume should not be editable.
+   - [ ] Additional Info section should be editable. 
+- [ ] Status Logs: you should see any updates to the current status displayed under this tab. 
+- [ ] Documents: under this tab, you should be able to download any existing documents as well as upload new ones. 
+- [ ] Log: Should display any updates to the asset.
+- [ ] To help identify assets, you can print a QR code label for your asset. This can then be scanned to easily identify an asset in your system. You should be able to click the 'Print QR code' button and a QR code will be printed, if you have a label printer configured. To configure a label printer, refer to the [Label Printing](https://docs-staging.msupply.foundation/docs/administration/devices/#label-printing) section of the administration pages. The label will show the code and serial number.
+- [ ] You should also be able to press the X or Delete button to cancel the action or remove the asset permanently.
+
+### QR Code Scanning
+- [ ] This feature should be visible only if Open mSupply is running on the Tablet or Desktop. You will get an extra 'Scan' button on the main screen at the top of the menu bar, which you should be able to click. 
+- [ ] If you DO NOT have a Barcode Scanner configured, you will see a 'Scanner is not connected' message. On the tablet, you can use your camera. 
+- [ ] If everything is configured properly, and a match is found when you scan, you'll be taken to the detail page for that Cold chain equipment item. If not, you'll see a notification telling that no match was found.
+
+### Other
+- [ ] Rows per page in the bottom right corner should be clickable - e.g. click between different options of how to display records per page. You should be able to change between pages as well.
+
+
+
