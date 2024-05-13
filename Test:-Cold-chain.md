@@ -17,26 +17,20 @@
 - [ ] Date & Time picker should work as expected, you should be able to select Months, Years and Days as well as time in the second tab.
 
 ### Breaches
-   - [ ] The Breaches tab shows the list of all recorded breaches
-   - [ ] You should be able to filter the data display by the sensor name, location, Date/Time Range, Type and Unacknowledged  
-   - [ ] The `Remove all filters` option should remove all the filters
-   - [ ] The list display a fixed number of breaches per page. On the left corner of the page limit number should be shown.
-   - [ ] If there's more log then the limit then the page number should be shown and you can navigate to the other page by tapping on the respective pages.
-   - [ ] You can also select a different number of rows per page using the option at the button right.
-     ![Screenshot 2024-03-06 at 3 34 12 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/fe75b7c8-2ccd-4d99-ae6e-2cc4076598d9)
-  ### Acknowledging breaches
-   - [ ] From the list you should be able to choose to acknowledge a breach which then will stop the breach showing as a notification at the top of the page.
-   - [ ] If a breach has been unacknowledged you must see a red alert icon on the left of the row, like this:
-![Screenshot 2024-02-19 at 1 22 51 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/ebc4086e-c3fd-4e66-8bae-c30bfc7d865e)
-   - [ ] Clicking the button will show a window, in this you can enter a comment to acknowledge the breach
-   - [ ] If the breach is ongoing i.e. it has not ended yet, then you are unable to acknowledge it yet, and the window is disabled
+- [ ] When clicking on the 'Breaches' tab, you should see a list of all breaches, acknowledged and unacknowledged. 
+- [ ] Click on the arrow next to Breach start -> the breaches should be sorted from most recent to the oldest and vice versa. 
+- [ ] Click on the arrow next to Breach end -> the breaches should be sorted from most recent to the oldest and vice versa. Note: if the breach is ongoing, the breach end will be blank :)
+- [ ] Next to the status, you will see either a red circle with an exclamation mark (that means the breach is unacknowledged), or a speech bubble icon (which means the breach has been acknowledged). 
+   - [ ] Clicking on a red circle when the breach is ongoing should show the following message: `this breach is ongoing and cannot be acknowledged until it has ended.` 
+   - [ ] Clicking on a red circle when the breach has ended should allow you to input a comment and click 'Ok' to acknowledge the breach. 
+   - [ ] Clicking on a speech bubble icon should show a small tooltip, displaying you have acknowledged the breach and the comment you left. 
+- [ ] Show/hide columns should work as expected - removing/adding the columns depending on what you tick. 
+- [ ] In the top left corner, you should be able to filter the data display by Sensor name, Location, Date/Rime Range and Breach type. Sensor name and Location are search boxes, whereas Breach type is a dropdown -> all filter fields should work as expected. Date & Time picker should work as expected, you should be able to select Months, Years and Days as well as time in the second tab.
+- [ ] Next to the filters, you can see a toggle option between 'Acknowledged' and 'Unacknowledged' breaches - toggling it will show you different entries.
+- [ ] Rows per page in the bottom right corner should be clickable - e.g. click between different options of how to display records per page. You should be able to change between pages as well.
 
-![Screenshot 2024-03-06 at 5 42 35 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/16efd9aa-df14-46a8-b10e-6bf01c7c2c49)
-   - [ ] Once a breach is acknowledged, the red alert icon is no longer shown for that breach row. Instead, a speech bubble icon should be shown and hovering over this (on the desktop / web version) or pressing it for a second (on tablets) will show the comment.
-   ![Screenshot 2024-03-06 at 5 44 03 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/ff030ca0-b3ea-488f-b83a-67f9c28fac4c)
-   - [ ] The acknowledgement details should be shown while hovering over the message icon
-   - [ ] The detail should include Username who acknowledged, date and time and the comment of acknowledgement.
-![Screenshot 2024-03-06 at 5 45 51 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/22391e47-ed5f-4b39-8f81-fc7339721c05)
+### Log
+
 - [ ] The log tab should records and view all the temperature logs
   - [ ] The list should display a fixed number of logs per page. On the bottom left corner, you can see how many logs are currently displayed on your screen. 
   - [ ] If there's more logs than the current limit, you can navigate to the other pages by tapping on the page number or using the right of left arrows (bottom right corner).
