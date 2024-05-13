@@ -31,18 +31,11 @@
 
 ### Log
 
-- [ ] The log tab should records and view all the temperature logs
-  - [ ] The list should display a fixed number of logs per page. On the bottom left corner, you can see how many logs are currently displayed on your screen. 
-  - [ ] If there's more logs than the current limit, you can navigate to the other pages by tapping on the page number or using the right of left arrows (bottom right corner).
-  - [ ] You can also select a different number of rows to show per page using the option at the bottom right of the page.
- 
-- [ ] Importing Fridge-tags
-  - [ ] You should be able to import the data from Berlinger Fridge-tags into Open mSupply
-  - [ ] Insert the USB of the Fridge-tag into computer and click `Import Fridge-tag` button 
-  - [ ] Click on the file and wait for the import to complete
-  - [ ] The temperature logs should be shown in the Open mSupply
-  - [ ] It should show the correct alert for the file which is being imported if the file is empty or contains not valid entry.
-https://docs.msupply.foundation/docs/coldchain/images/import_fridge_tag.gif
+- [ ] When clicking on the 'Log' tab, you should see a list of all logs for all sensors you have connected to the store. 
+- [ ] Click on the arrow next to Date time -> the logs should be sorted from most recent to the oldest and vice versa. 
+- [ ] Click on the arrow next to Temperature -> the logs should be sorted from coolest to warmest and vice versa. 
+- [ ] In the top left corner, you should be able to filter the data display by Sensor name, Location and Breach type. Sensor name and Location are search boxes, whereas Breach type is a dropdown -> all filter fields should work as expected. Date & Time picker should work as expected, you should be able to select Months, Years and Days as well as time in the second tab.
+- [ ] Rows per page in the bottom right corner should be clickable - e.g. click between different options of how to display records per page. You should be able to change between pages as well.
 
 # Sensors
 ## Viewing Sensors
