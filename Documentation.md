@@ -18,7 +18,17 @@ Example:
 1. Only screenshot the `App Nav` section when screenshotting `gotos`
 1. Use a table when listing out columns with descriptions
 1. Try not to get the App Nav in screenshots or have it collapsed so that screenshots don't have to be updated when App Nav is updated
-1. You can add a callout style section by adding a `div` with a class of `note`, `tip`, `omsupdate`, `warning` ( for Spanish and French translators, yes, you can use `nota / remarque`, `conseil / consejo`, `mise-a-jour / noticia`, `aviso / avertissement` )
+1. You can add a callout-style section by adding a `div` with a class of `note`, `tip`, `omsupdate`, `warning` ( for Spanish and French translators, yes, you can use `nota / remarque`, `conseil / consejo`, `mise-a-jour / noticia`, `aviso / avertissement` )
+
+![Screenshot 2024-05-15 at 9 19 30 AM](https://github.com/msupply-foundation/open-msupply/assets/9192912/ba4a3990-ef74-4e1e-87e1-af411a6db018)
+
+![Screenshot 2024-05-15 at 9 19 19 AM](https://github.com/msupply-foundation/open-msupply/assets/9192912/32d2ad80-e454-49a0-8a23-81b3cfe740b8)
+
+1. You can add an image title using a div with the `imagetitle` class
+
+![Screenshot 2024-05-15 at 9 22 10 AM](https://github.com/msupply-foundation/open-msupply/assets/9192912/25feb6d4-012a-4419-ac6b-f6e443635993)
+
+
 
 ## Internal Documentation
 Any part of the code base that needs internal documentation needs to be labelled with `docs: internal`. 
