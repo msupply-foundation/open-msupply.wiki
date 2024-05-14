@@ -3,7 +3,7 @@
 
 Any Pull Request (PR) that has changes to the functionality or User Interface (UI) needs to be labelled with `docs: external` and the `Documentation` part of the PR needs to be filled out. You do not have to write up the whole documentation here, just a couple of bullet points or screenshots to indicate what has been changed / how it should work.
 
-Any updates to the public docs should be done in a PR branched off the current staging branch in the [mSupply_docs](https://github.com/msupply-foundation/msupply_docs) repository and will be merged on release cycle's PR merged date.
+Any updates to the public docs should be done in a PR branched off the current `staging` branch in the [mSupply_docs](https://github.com/msupply-foundation/msupply_docs) repository and will be merged on release cycle's PR merged date.
 
 Example:
 
@@ -15,6 +15,7 @@ Example:
 ```
 
 ### Documentation Standards
+1. We use New Zealand English spelling conventions
 1. Only screenshot the `App Nav` section when screenshotting `gotos`
 1. Use a table when listing out columns with descriptions
 1. Try not to get the App Nav in screenshots or have it collapsed so that screenshots don't have to be updated when App Nav is updated
@@ -31,7 +32,6 @@ Example:
 6. When inserting images, we prefer the syntax `![Image description](/docs/catalogue/images/image_name.png)`. You may need to use the `<img/>` tag when adding images to `<div/>` elements, such as notes, don't use them elsewhere though.
 1. Use simple language, and think carefully about how ambiguous the wording can be. Check your assumptions and tend toward being more descriptive than you might otherwise when explaining things.
 1. When writing bullet lists, these should be terminated with full stop if the line consists of multiple sentences, and not have a full stop if consisting of a single sentence
-1. We use New Zealand English spelling conventions
 
 
 ## Internal Documentation
