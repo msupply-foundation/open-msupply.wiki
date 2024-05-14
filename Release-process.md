@@ -127,6 +127,15 @@ When it comes to release time, the process is as follows:
 
 1. Evenly assign bug issues to each team.
 
+### Testing Process
+
+**Note: Testers should always be using the latest RC build for their tests. This means that they should swap to the new RC version if it is available for the rest of their testing.**
+
+1. Write up/update test suites as required
+1. Test new features first
+1. Go through the rest of the other test suites
+1. Once the test suites have been completed, individual bug issues can be tested. QA team gets this from their tester board, so please correctly label every issue with the correct milestone.
+
 ## Release
 
 1. Merge the `release-vX.Y.Z` into `develop`.
