@@ -24,7 +24,7 @@ Example:
 
 ![Screenshot 2024-05-15 at 9 19 19 AM](https://github.com/msupply-foundation/open-msupply/assets/9192912/32d2ad80-e454-49a0-8a23-81b3cfe740b8)
 
-1. You can add an image title using a div with the `imagetitle` class
+5. You can also add an image title using a div with the `imagetitle` class
 
 ![Screenshot 2024-05-15 at 9 22 10 AM](https://github.com/msupply-foundation/open-msupply/assets/9192912/25feb6d4-012a-4419-ac6b-f6e443635993)
 
