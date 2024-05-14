@@ -18,6 +18,7 @@ Example:
 1. Only screenshot the `App Nav` section when screenshotting `gotos`
 1. Use a table when listing out columns with descriptions
 1. Try not to get the App Nav in screenshots or have it collapsed so that screenshots don't have to be updated when App Nav is updated
+1. `Note`, `Tip`, `Update` should be done in a div class
 
 ## Internal Documentation
 Any part of the code base that needs internal documentation needs to be labelled with `docs: internal`. 
