@@ -28,6 +28,10 @@ Example:
 
 ![Screenshot 2024-05-15 at 9 22 10 AM](https://github.com/msupply-foundation/open-msupply/assets/9192912/25feb6d4-012a-4419-ac6b-f6e443635993)
 
+6. When inserting images, we prefer the syntax `![Image description](/docs/catalogue/images/image_name.png)`. You may need to use the `<img/>` tag when adding images to `<div/>` elements, such as notes, don't use them elsewhere though.
+1. Use simple language, and think carefully about how ambiguous the wording can be. Check your assumptions and tend toward being more descriptive than you might otherwise when explaining things.
+1. When writing bullet lists, these should be terminated with full stop if the line consists of multiple sentences, and not have a full stop if consisting of a single sentence
+1. We use New Zealand English spelling conventions
 
 
 ## Internal Documentation
