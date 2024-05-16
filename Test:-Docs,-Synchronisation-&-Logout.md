@@ -4,8 +4,6 @@
 
 # Synchronisation
 
-# Synchronisation Tests
-
 ## Test environment
 Device: 
 OMS: 
