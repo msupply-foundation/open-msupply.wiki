@@ -15,7 +15,8 @@ mSupply Cloud:
 - [ ] Choose "Server"
 
 ## Installation Other
-- [ ] Distributed from meMDM
+- [ ] Sync before upgrade
+- [ ] Distribute via meMDM
 
 ## Initialisation
 - [ ] Enter "asdf" as url, site name and password and press enter. Get "Invalid url" error
@@ -23,6 +24,7 @@ mSupply Cloud:
 - [ ] Enter a valid site name. Incorrect password
 - [ ] Enter valid password. Starts initialising!
 - [ ] Pulls central... pulls remote... integration... Done. Note: The integration count would ideally be the sum of the first 2, but many records sent to OMS are not supported in OMS.
+- [ ] Upgrade should not generate large number of sync records
 - [ ] Login screen. Login!
 
 ## Synchronisation UI
