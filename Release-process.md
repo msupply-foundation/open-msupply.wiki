@@ -1,3 +1,28 @@
+# Release Team Responsibilities
+
+One Open mSupply team will be responsible for releasing. This will be rotated every two release cycles.
+
+On top of managing the milestone and creating the release, the release team will:
+
+- Triage incoming bugs
+- Liaise with testers
+- Update docs before the release
+
+## Daily bug triage
+
+Bugs are created with the `needs daily triage` and `needs triage` labels. Each day, someone from the release team should review all bugs with the `needs daily triage` label assigned.
+
+If the bug is critical and requires a hot fix:
+- The `Severity: Hotfix` label should be assigned
+- A team should be assigned to implement the fix immediately
+- Both the `needs daily triage` and `needs triage` labels should be removed
+
+For non-critical bugs:
+- Assign a preliminary severity label to help the triage team
+- Remove the `needs daily triage` label, keep `needs triage`
+- The bug will be properly triaged by the triage team at the next weekly meeting
+
+
 # Open mSupply Release Process
 
 This is the process followed when creating a release. It's written out here as a knowledge sharing process really, those of you who do the releases will know most of this, though perhaps a checklist or reference is helpful.
@@ -121,11 +146,17 @@ When it comes to release time, the process is as follows:
 
 1. Move all completed issues that are in milestone `vX.Y.Z-RCx` into the version milestone.
 
-1. Update docs for current version by filtering out `docs: external` in the `Done` PR list, and re-label the PRs with `docs: done`.
+1. Update docs for current version (see below)
 
 1. Do daily triage for critical bugs that may stop the user from using some functionality and add them to the RCx milestone.
 
 1. Evenly assign bug issues to each team.
+
+### Documentation updates
+
+Public documentation for new features should be written by the team that built the feature. However, PRs for bug fixes/small enhancements throughout the cycle which have UI changes will be assigned a `docs: external` label. 
+
+Once in the testing sprint, filter `Done` PRs by `docs: external`, and update any relevant screenshots/descriptions. The `docs: external` label can then be replaced with `docs: done`.
 
 ### Testing Process
 
