@@ -6,14 +6,37 @@ When the feature is complete, create a PR to merge the entire branch into develo
 
 ## Feature flags
 
+Rather than creating an entire feature branch, another approach is to create a feature flag and control the visibility of changes with that. A new API implementation can exist safely and UI components can be enabled and/or visible only when the flag is enabled. This allows development to continue without changing the user experience, all in the develop branch. 
+
+A limitation is that the flag is enabled only at compile time, so is not suitable for dynamically enabling or disabling a feature on a demo server. You could compile a feature-enabled version and deploy that to a feature server though.
+
+### Adding a feature flag
+
+Add the flag to the configuration:
+
 **packages/config/src/config.ts**
+At the top of the file, add a const:
 ```
-declare const FEATURE_PACK_VARIANTS: boolean;
+declare const FEATURE_COOL_NEW_THING: boolean;
+```
 
-...
+and then, just before the end of file, add to the `Environment` object:
 
-  FEATURE_PACK_VARIANTS:
-    typeof FEATURE_PACK_VARIANTS === 'undefined'
+```
+  FEATURE_COOL_NEW_THING:
+    typeof FEATURE_COOL_NEW_THING === 'undefined'
       ? false
-      : FEATURE_PACK_VARIANTS,
+      : FEATURE_COOL_NEW_THING,
+```
+
+In `packages/host/webpack.config.js` add to the `DefinePlugin` plugin:
+
+```
+    plugins: [
+      ...
+      new webpack.DefinePlugin({
+        FEATURE_COOL_NEW_THING: env.FEATURE_COOL_NEW_THING,
+        ...
+      }),
+      ...
 ```
