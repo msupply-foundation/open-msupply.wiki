@@ -40,3 +40,24 @@ In `packages/host/webpack.config.js` add to the `DefinePlugin` plugin:
       }),
       ...
 ```
+
+### Usage
+
+With this in place you can do the following in your page:
+
+```
+import { Environment } from '@openmsupply-client/config';
+
+...
+
+if (Environment.FEATURE_COOL_NEW_THING) {
+  // do something cool
+}
+
+```
+
+The flag can be set when running the script `start-local-features` e.g.
+
+```
+yarn start-local-features FEATURE_COOL_NEW_THING=true
+```
