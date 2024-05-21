@@ -12,10 +12,9 @@ A limitation is that the flag is enabled only at compile time, so is not suitabl
 
 ### Adding a feature flag
 
-Add the flag to the configuration:
 
-**packages/config/src/config.ts**
-At the top of the file, add a const:
+In `packages/config/src/config.ts`, at the top of the file, add a const:
+
 ```
 declare const FEATURE_COOL_NEW_THING: boolean;
 ```
@@ -29,8 +28,7 @@ and then, just before the end of file, add to the `Environment` object:
       : FEATURE_COOL_NEW_THING,
 ```
 
-**packages/host/webpack.config.js**
-add to the `DefinePlugin` plugin:
+In `packages/host/webpack.config.js` add to the `DefinePlugin` plugin:
 
 ```
     plugins: [
