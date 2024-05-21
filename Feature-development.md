@@ -29,7 +29,8 @@ and then, just before the end of file, add to the `Environment` object:
       : FEATURE_COOL_NEW_THING,
 ```
 
-In `packages/host/webpack.config.js` add to the `DefinePlugin` plugin:
+**packages/host/webpack.config.js**
+add to the `DefinePlugin` plugin:
 
 ```
     plugins: [
