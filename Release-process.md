@@ -14,6 +14,7 @@ Bugs are created with the `needs daily triage` and `needs triage` labels. Each d
 
 If the bug is critical and requires a hot fix:
 - The `Severity: Hotfix` label should be assigned
+- Milestone should be assigned (either patch or current RC)
 - A team should be assigned to implement the fix immediately
 - Both the `needs daily triage` and `needs triage` labels should be removed
 
@@ -163,10 +164,10 @@ Once in the testing sprint, filter `Done` PRs by `docs: external`, and update an
 **Note: Testers should always be using the latest RC build for their tests. This means that they should swap to the new RC version if it is available for the rest of their testing.**
 
 1. Write up/update test suites as required
-1. Create an epic issue that links to every test suite issue.
-1. Test new features first
-1. Go through the rest of the other test suites
-1. Once the test suites have been completed, individual bug issues can be tested. QA team gets this from their tester board, so please correctly label every issue with the correct milestone.
+2. Create an epic issue that links to every test suite issue.
+3. Test new features first
+4. Go through the rest of the other test suites
+5. Once the test suites have been completed, individual bug issues can be tested. QA team gets this from their tester board, so please correctly label every issue with the correct milestone.
 
 ## Release
 
@@ -178,6 +179,16 @@ Once in the testing sprint, filter `Done` PRs by `docs: external`, and update an
     $ git push
     ```
 
-1. Close the release PR.
+2. Close the release PR.
 
-1. Delete the release branch on Github.
+3. Delete the release branch on Github.
+
+## New Release
+
+At the start of every release:
+
+1. Create an issue describing what is in the release, and pin it to the issue board, this one as an example: https://github.com/msupply-foundation/open-msupply/issues/3840
+2. Arrange a meeting with testers and devs to talk about: 
+   1. Release dates
+   2. What each team is doing
+   3. What workflows might be affected and therefore what should be prioritised for testing
