@@ -1,6 +1,8 @@
 When migrating an implementation from mSupply to Open mSupply please be aware of the following:
 
-## Distribution 
+## Distribution
+#### Outbound Shipment 
+- Status: **Picked**. Goods are no longer part of inventory. This was done to match mSupply's `cn` status
 
 ## Replenishment
 
