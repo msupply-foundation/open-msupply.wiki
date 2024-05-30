@@ -49,6 +49,7 @@ Here's an outline of the steps to take when making a release. Think of this as y
 * [ ] Merge feature branch to main
 * [ ] Merge main to develop
 * [ ] Delete the release branch
+* [ ] Post in `omSupply Releases` in Telegram to announce the new release
 
 ## Branches overview
 This is the branching strategy that we're using ([ref](https://github.com/mobify/branching-strategy/tree/master))
@@ -142,6 +143,8 @@ When it comes to release time, the process is as follows:
       * All the assets from the jenkins build. Note that dropbox is much faster to download from!
    * Set as latest release
    * Click `Publish release`
+   * Post in `omSupply Releases` in Telegram to announce the new release
+
 
 ## Testing Cycle
 
