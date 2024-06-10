@@ -8,6 +8,12 @@
 
 # Outbound Shipments
 
+- [ ] Start off by creating a new Outbound Shipment.
+- [ ] When entering a new Outbound Shipment, you will select an item and quantity you want to issue -> for example, 20 packs of 1 tablet each. At this point, Outbound Shipment is still in 'New' and is not affecting any stock levels. 
+- [ ] When pressing 'Confirm Allocated', it will change the item quantity under Catalogue -> Items, but will not change it under Catalogue -> View Stock. Ledger will not have any updates at this stage either. 
+- [ ] 'Confirm Picked' -> the item quantity under Catalogue -> Items stays the same, and Catalogue -> View Stock quantity has now changed. Ledger will be updated with the Outbound Shipment's details and the quantity will be displayed as something like '-20'.
+- [ ] Confirm Shipped/Delivered/Verified do not have any further changes on the stock levels.
+
 # Inbound Returns
 
 # Outbound Returns
