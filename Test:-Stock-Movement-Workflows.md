@@ -2,7 +2,8 @@
 
 * This test suit is designed to test in a single store environment (e.g. not between Store A and Store B, but rather all actions are taken within a single store). In future, the test suit will be expanded to include more scenarios.
 * When testing, you will mostly be checking 3 areas of Admin: `Catalogue -> Items`, `Inventory -> View Stock` and `Ledger`. 
-* `Catalogue -> Items` can be found here: ![screenshot-1718071192949](https://github.com/msupply-foundation/open-msupply/assets/153777484/5f57efbd-3738-49b1-987e-1828c9201175)
+* `Catalogue -> Items` can be found here: 
+![screenshot-1718071192949](https://github.com/msupply-foundation/open-msupply/assets/153777484/5f57efbd-3738-49b1-987e-1828c9201175)
 * `Inventory -> View Stock` can be found here: 
 
 # Inbound Shipments
