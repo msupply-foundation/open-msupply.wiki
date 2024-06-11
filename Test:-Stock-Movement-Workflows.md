@@ -19,25 +19,25 @@
 
 # Outbound Shipments
 
-- [ ] Start off by creating a new Outbound Shipment.
-- [ ] When entering a new Outbound Shipment, you will select an item and quantity you want to issue -> for example, 20 packs of 1 tablet each. At this point, Outbound Shipment is still in 'New' and is not affecting any stock levels. 
-- [ ] When pressing 'Confirm Allocated', it will change the item quantity under Catalogue -> Items, but will not change it under Catalogue -> View Stock. Ledger will not have any updates at this stage either. 
-- [ ] 'Confirm Picked' -> the item quantity under Catalogue -> Items stays the same, and Catalogue -> View Stock quantity has now changed. Ledger will be updated with the Outbound Shipment's details and the quantity will be displayed as something like '-20'.
-- [ ] Confirm Shipped/Delivered/Verified do not have any further changes on the stock levels.
+- [ ] Start off by creating a new **Outbound Shipment**.
+- [ ] When entering a new `Outbound Shipment`, you will select an item and quantity you want to issue - for example, 20 packs of 1 tablet each. At this point, Outbound Shipment is still in `New` and is not affecting any stock levels. 
+- [ ] When pressing `Confirm Allocated`, it will change the item quantity under `Catalogue -> Items`, but will not change it under `Inventory -> View Stock`. `Ledger` will not have any updates at this stage either. 
+- [ ] `Confirm Picked` -> the item quantity under `Catalogue -> Items` stays the same, and `Inventory -> View Stock` quantity has now changed. `Ledger` will be updated with the Outbound Shipment's details and the quantity will be displayed as something like '-20'.
+- [ ] `Confirm Shipped/Delivered/Verified` do not have any further changes on the stock levels.
 
 # Inbound Returns
 
-- [ ] Start off by creating a new Inbound Return.
-- [ ] When selecting an item returning, enter the quantity that is being returned to the store -> Inbound Return is sitting as 'New'. At this stage, Catalogue -> Items quantity is unchanged and Inventory -> View Stock quantity is unchanged. Ledger does not have any updates. 
-- [ ] 'Confirm Delivered' -> Catalogue -> Items quantity is updated to include the returned quantity, and Catalogue -> View Stock will now have a new extra line for the returned quantity. Ledger for that entry is updated with the quantity being added and Type 'Inbound Return'.
-- [ ] Confirm Verified does not have any further changes on the stock levels.
+- [ ] Start off by creating a new **Inbound Return**.
+- [ ] When selecting an item returning, enter the quantity that is being returned to the store -> `Inbound Return` is sitting as `New`. At this stage, both `Catalogue -> Items` and `Inventory -> View Stock` quantities are unchanged. `Ledger` does not have any updates. 
+- [ ] `Confirm Delivered` -> `Catalogue -> Items` quantity is updated to include the returned quantity, and `Inventory -> View Stock` will now have a new extra line for the returned quantity. `Ledger` for that entry is updated with the quantity being added and `Type Inbound Return`.
+- [ ] `Confirm Verified` does not have any further changes on the stock levels.
 
 # Outbound Returns
 
-- [ ] Start off by creating a new Outbound Return.
-- [ ] When selecting an item to return, enter the quantity that is going to be returned -> Outbound Return is sitting as 'New'. At this stage, Catalogue -> Items quantity is unchanged and Inventory -> View Stock quantity is unchanged. Ledger does not have any updates. 
-- [ ] 'Confirm Picked': Catalogue -> Items quantity is updated to exclude the returning quantity, and and Catalogue -> View Stock quantity has also changed. Ledger will be updated with the Outbound Shipment's details and the quantity.
-- [ ] Confirm Shipped/Delivered/Verified do not have any further changes on the stock levels.
+- [ ] Start off by creating a new **Outbound Return**.
+- [ ] When selecting an item to return, enter the quantity that is going to be returned -> `Outbound Return` is sitting as `New`. At this stage, `Catalogue -> Items` quantity is unchanged and `Inventory -> View Stock` quantity is unchanged. `Ledger` does not have any updates. 
+- [ ] `Confirm Picked` -> `Catalogue -> Items` quantity is updated to exclude the returning quantity, and `Inventory -> View Stock` quantity has also changed. `Ledger` will be updated with the Outbound Shipment's details and the quantity.
+- [ ] `Confirm Shipped/Delivered/Verified` do not have any further changes on the stock levels.
 
 # Repacks
 
@@ -45,7 +45,7 @@
 
 # Inventory Adjustments/ Item ledger
 
-Change via stocktake
+**Change via stocktake**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Do a stocktake and increase the number of units of this specific item.
 - [ ] Finalise this stocktake.
