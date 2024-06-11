@@ -64,11 +64,11 @@ mSupply Cloud: mSupply 7.14?
 - [ ] OMS_B inbound shipment "Picked"
 - [ ] OMS_A outbound shipment press "Confirm Shipped"
 - [ ] OMS_B inbound shipment "Shipped"
-- [ ] OMS_B inbound shipment editable now!
 - [ ] OMS_B inbound shipment press "Confirm Delivered"
-- [ ] OMS_A inbound shipment "Delivered"
+- [ ] OMS_B inbound shipment editable now!
+- [ ] OMS_A outbound shipment "Delivered"
 - [ ] OMS_B inbound shipment press "Confirm Verified"
-- [ ] OMS_A inbound shipment "Verified"
+- [ ] OMS_A outbound shipment "Verified"
 - [ ] OMS_A requisition press "Confirm Finalise"
 - [ ] OMS_B internal order "Finalised
 
