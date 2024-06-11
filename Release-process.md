@@ -69,6 +69,8 @@ When it comes to release time, the process is as follows:
 
 ![image](https://github.com/msupply-foundation/open-msupply/assets/9192912/0ea2699b-fe7b-4e0b-86c5-b0c71ed2cbf4)
 
+We create the release candidate branch after PR merge deadline.
+
 1. Merge `main` into `develop` to ensure the new release will contain the
    latest production code. This reduces the chance of a merge conflict during
    the release.
