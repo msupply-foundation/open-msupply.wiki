@@ -17,11 +17,16 @@
 # Inbound Returns
 
 - [ ] Start off by creating a new Inbound Return.
-- [ ] When selecting an item to return, enter the quantity that is being returned to the store -> Inbound Return is sitting as 'New'. At this stage, Catalogue -> Items quantity is unchanged and Inventory -> View Stock quantity is unchanged. Ledger does not have any updates. 
+- [ ] When selecting an item returning, enter the quantity that is being returned to the store -> Inbound Return is sitting as 'New'. At this stage, Catalogue -> Items quantity is unchanged and Inventory -> View Stock quantity is unchanged. Ledger does not have any updates. 
 - [ ] 'Confirm Delivered' -> Catalogue -> Items quantity is updated to include the returned quantity, and Catalogue -> View Stock will now have a new extra line for the returned quantity. Ledger for that entry is updated with the quantity being added and Type 'Inbound Return'.
 - [ ] Confirm Verified does not have any further changes on the stock levels.
 
 # Outbound Returns
+
+- [ ] Start off by creating a new Outbound Return.
+- [ ] When selecting an item to return, enter the quantity that is going to be returned -> Outbound Return is sitting as 'New'. At this stage, Catalogue -> Items quantity is unchanged and Inventory -> View Stock quantity is unchanged. Ledger does not have any updates. 
+- [ ] 'Confirm Picked': Catalogue -> Items quantity is updated to exclude the returning quantity, and and Catalogue -> View Stock quantity has also changed. Ledger will be updated with the Outbound Shipment's details and the quantity.
+- [ ] Confirm Shipped/Delivered/Verified do not have any further changes on the stock levels.
 
 # Repacks
 
