@@ -14,4 +14,3 @@ Links to Open mSupply test scripts:
 - [Android](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Android)
 - [Desktop](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Desktop)
 - [Installers](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Installers)
-- [TEST: Internal Orders Flow](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Internal-Orders-Flow)
