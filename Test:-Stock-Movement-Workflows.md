@@ -22,7 +22,7 @@
 
 - [ ] Start off by creating a new **Outbound Shipment**.
 - [ ] When entering a new `Outbound Shipment`, you will select an item and quantity you want to issue - for example, 20 packs of 1 tablet each. At this point, Outbound Shipment is still in `New` and is not affecting any stock levels. Deleting a batch from `New` outbound shipment will not update the stock levels either.
-- [ ] When pressing `Confirm Allocated`, it will change the item quantity under `Catalogue -> Items`, but will not change it under `Inventory -> View Stock`. `Ledger` will not have any updates at this stage either. 
+- [ ] When pressing `Confirm Allocated`, it will change the item quantity under `Catalogue -> Items`, but will not change it under `Inventory -> View Stock`. `Ledger` will not have any updates at this stage either. Deleting an item/batch will reverse any changes done to `Catalogue -> Items` - e.g. the item should return back to the original quantity. 
 - [ ] `Confirm Picked` -> the item quantity under `Catalogue -> Items` stays the same, and `Inventory -> View Stock` quantity has now changed. `Ledger` will be updated with the Outbound Shipment's details and the quantity will be displayed as something like '-20'.
 - [ ] `Confirm Shipped/Delivered/Verified` do not have any further changes on the stock levels.
 
