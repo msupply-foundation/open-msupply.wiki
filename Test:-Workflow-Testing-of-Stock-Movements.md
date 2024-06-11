@@ -1,7 +1,7 @@
 # Inbound Shipments
 
 - [ ] Start off by creating a new Inbound Shipment. 
-- [ ] When status is 'New', the item quantity under Catalogue & Inventory is not updated. 
+- [ ] When status is `New`, the item quantity under `Catalogue -> Items` & `Inventory -> View Stock` is not updated. 
 - [ ] When status is updated to 'Delivered', the item quantity under Catalogue is updated. Inventory -> Stock will now show an extra line with the batch number you just added, and the 'Pack Qty' should match the quantity you entered previously. 
 - [ ] Ledger should update the quantity with 'Type' set to Inbound Shipment
 - [ ] Changing the status to 'Verified' should not have any impact on the stock levels.
