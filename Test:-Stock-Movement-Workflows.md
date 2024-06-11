@@ -12,9 +12,10 @@
 # Inbound Shipments
 
 - [ ] Start off by creating a new **Inbound Shipment**. 
-- [ ] When status is `New`, the item quantity under `Catalogue -> Items` & `Inventory -> View Stock` is not updated. 
-- [ ] When status is updated to `Delivered`, the item quantity under `Catalogue -> Items` is updated. `Inventory -> View Stock` will now show an extra line with the batch number you just added, and the `Pack Qty` should match the quantity you entered previously. 
-- [ ] Ledger should update the quantity with `Type` set to `Inbound Shipment`
+- [ ] When status is `New`, the item quantity under `Catalogue -> Items` & `Inventory -> View Stock` is not updated. Deleting a batch from `New` inbound shipment will not update the stock levels either.
+- [ ] When status is updated to `Delivered`, the item quantity under `Catalogue -> Items` is updated. `Inventory -> View Stock` will now show an extra line with the batch number you just added, and the `Pack Qty` should match the quantity you entered previously. If you are entering multiple batches of the same item, then 2 separate lines will show, now one with the combined quantity. 
+- [ ] Deleting a batch from `Delivered` inbound shipment should update the quantity under `Catalogue -> Items`. `Inventory -> View Stock` will be updated also - if one batch is deleted, when just that specific line will be removed.
+- [ ] Back to adding the items -> Ledger should update the quantity with `Type` set to `Inbound Shipment`
 - [ ] Changing the status to `Verified` should not have any impact on the stock levels.
 
 # Outbound Shipments
