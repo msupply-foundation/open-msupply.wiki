@@ -7,7 +7,7 @@
 * `Inventory -> View Stock` can be found here: 
 ![screenshot-1718071670611](https://github.com/msupply-foundation/open-msupply/assets/153777484/a2e0243f-ba97-4524-8242-783e29f392ea)
 * `Ledger` can be found by going to `Inventory -> View Stock` and clicking on a specific item, then navigating to the `Ledger` tab: 
-![screenshot-1718071933618](https://github.com/msupply-foundation/open-msupply/assets/153777484/98b6b1a3-0533-4a0b-a940-6c8f1cb33f1b)
+![338406838-98b6b1a3-0533-4a0b-a940-6c8f1cb33f1b](https://github.com/msupply-foundation/open-msupply/assets/153777484/4c69cab4-a13a-4621-be8b-d7ac8ae29b97)
 
 # Inbound Shipments
 
