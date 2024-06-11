@@ -1,3 +1,9 @@
+### Before you get started
+
+* This test suit is designed to test in a single store environment (e.g. not between Store A and Store B, but rather all actions are taken within a single store). In future, the test suit will be expanded to include more scenarios.
+* When testing, you will mostly be checking 3 areas of Admin: `Catalogue -> Items`, `Inventory -> View Stock` and `Ledger`. 
+* 
+
 # Inbound Shipments
 
 - [ ] Start off by creating a new Inbound Shipment. 
