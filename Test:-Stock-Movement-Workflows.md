@@ -9,46 +9,6 @@
 * `Ledger` can be found by going to `Inventory -> View Stock` and clicking on a specific item, then navigating to the `Ledger` tab: 
 ![338406838-98b6b1a3-0533-4a0b-a940-6c8f1cb33f1b](https://github.com/msupply-foundation/open-msupply/assets/153777484/4c69cab4-a13a-4621-be8b-d7ac8ae29b97)
 
-# Inbound Shipments
-
-- [ ] Start off by creating a new **Inbound Shipment**. 
-- [ ] When status is `New`, the item quantity under `Catalogue -> Items` & `Inventory -> View Stock` is not updated. Deleting a batch from `New` inbound shipment will not update the stock levels either.
-- [ ] When status is updated to `Delivered`, the item quantity under `Catalogue -> Items` is updated. `Inventory -> View Stock` will now show an extra line with the batch number you just added, and the `Pack Qty` should match the quantity you entered previously. If you are entering multiple batches of the same item, then 2 separate lines will show, now one with the combined quantity. 
-- [ ] Deleting a batch from `Delivered` inbound shipment should update the quantity under `Catalogue -> Items`. `Inventory -> View Stock` will be updated also - if one batch is deleted, then just that specific line will be removed.
-- [ ] Back to adding the items -> Ledger should update the quantity with `Type` set to `Inbound Shipment`
-- [ ] Changing the status to `Verified` should not have any impact on the stock levels.
-
-# Outbound Shipments
-
-- [ ] Start off by creating a new **Outbound Shipment**.
-- [ ] When entering a new `Outbound Shipment`, you will select an item and quantity you want to issue - for example, 20 packs of 1 tablet each. At this point, Outbound Shipment is still in `New` and is not affecting any stock levels. Deleting a batch from `New` outbound shipment will not update the stock levels either.
-- [ ] When pressing `Confirm Allocated`, it will change the item quantity under `Catalogue -> Items`, but will not change it under `Inventory -> View Stock`. `Ledger` will not have any updates at this stage either. Deleting an item/batch will reverse any changes done to `Catalogue -> Items` - e.g. the item should return back to the original quantity. 
-- [ ] `Confirm Picked` -> the item quantity under `Catalogue -> Items` stays the same, and `Inventory -> View Stock` quantity has now changed. `Ledger` will be updated with the Outbound Shipment's details and the quantity will be displayed as something like '-20'.
-- [ ] `Confirm Shipped/Delivered/Verified` do not have any further changes on the stock levels.
-
-# Inbound Returns
-
-- [ ] Start off by creating a new **Inbound Return**.
-- [ ] When selecting an item returning, enter the quantity that is being returned to the store -> `Inbound Return` is sitting as `New`. At this stage, both `Catalogue -> Items` and `Inventory -> View Stock` quantities are unchanged. `Ledger` does not have any updates. 
-- [ ] `Confirm Delivered` -> `Catalogue -> Items` quantity is updated to include the returned quantity, and `Inventory -> View Stock` will now have a new extra line for the returned quantity. `Ledger` for that entry is updated with the quantity being added and `Type Inbound Return`.
-- [ ] `Confirm Verified` does not have any further changes on the stock levels.
-
-# Outbound Returns
-
-- [ ] Start off by creating a new **Outbound Return**.
-- [ ] When selecting an item to return, enter the quantity that is going to be returned -> `Outbound Return` is sitting as `New`. At this stage, `Catalogue -> Items` quantity is unchanged and `Inventory -> View Stock` quantity is unchanged. `Ledger` does not have any updates. 
-- [ ] `Confirm Picked` -> `Catalogue -> Items` quantity is updated to exclude the returning quantity, and `Inventory -> View Stock` quantity has also changed. `Ledger` will be updated with the Outbound Shipment's details and the quantity.
-- [ ] `Confirm Shipped/Delivered/Verified` do not have any further changes on the stock levels.
-
-# Repacks
-
-# Stocktakes
-
-- [ ] Before testing Stocktakes, take note of an item you are testing and take down the quantity - for example, I am testing Ibuprofen Tablets 400mg.
-- [ ] When creating a new Stocktake, add the item you are testing to that Stocktake and enter the `Counted Packs` quantity. If the Stocktake is `New`, the quantity of the item will remain unchanged under `Catalogue -> Items` or under `Inventory -> View Stock`. 
-- [ ] When the Stocktake is `Finalised`, the quantity of the item will should change under `Catalogue -> Items` and under `Inventory -> View Stock`. Under `Inventory -> View Stock`, the batch you edited will reflect the updated quantity instead of it being shown as a new line. 
-- [ ] When testing, it is important to test both scenarios - Stocktakes that increase stock and Stocktakes that decrease stock. Also, change the quantity of several batches to make sure the updates are being shown correctly under `Inventory -> View Stock`.
-
 # Inventory Adjustments / Item ledger
 
 **Change via stocktake**
@@ -136,7 +96,6 @@ Change via Repack all packs from 1 specific item line
 - [ ] You should not be able to see any lines containing the old pack size.
 - [ ] Check the ledger tab. The changes via repacks should have created a new ledger line
 
-
 Change via Repack only a few packs from 1 specific item line
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to 'repack' and double the package size. If pack size =1, make it 2, and so on.
@@ -146,5 +105,45 @@ Change via Repack only a few packs from 1 specific item line
 - [ ] Check the ledger tab. The changes via repacks should have created a new ledger line
 - [ ] Go back to items view. The old pack size is still there, with the remaining packs.
 - [ ] Check the ledger tab. The changes via repacks should have created a new ledger line 
+
+# Inbound Shipments
+
+- [ ] Start off by creating a new **Inbound Shipment**. 
+- [ ] When status is `New`, the item quantity under `Catalogue -> Items` & `Inventory -> View Stock` is not updated. Deleting a batch from `New` inbound shipment will not update the stock levels either.
+- [ ] When status is updated to `Delivered`, the item quantity under `Catalogue -> Items` is updated. `Inventory -> View Stock` will now show an extra line with the batch number you just added, and the `Pack Qty` should match the quantity you entered previously. If you are entering multiple batches of the same item, then 2 separate lines will show, now one with the combined quantity. 
+- [ ] Deleting a batch from `Delivered` inbound shipment should update the quantity under `Catalogue -> Items`. `Inventory -> View Stock` will be updated also - if one batch is deleted, then just that specific line will be removed.
+- [ ] Back to adding the items -> Ledger should update the quantity with `Type` set to `Inbound Shipment`
+- [ ] Changing the status to `Verified` should not have any impact on the stock levels.
+
+# Outbound Shipments
+
+- [ ] Start off by creating a new **Outbound Shipment**.
+- [ ] When entering a new `Outbound Shipment`, you will select an item and quantity you want to issue - for example, 20 packs of 1 tablet each. At this point, Outbound Shipment is still in `New` and is not affecting any stock levels. Deleting a batch from `New` outbound shipment will not update the stock levels either.
+- [ ] When pressing `Confirm Allocated`, it will change the item quantity under `Catalogue -> Items`, but will not change it under `Inventory -> View Stock`. `Ledger` will not have any updates at this stage either. Deleting an item/batch will reverse any changes done to `Catalogue -> Items` - e.g. the item should return back to the original quantity. 
+- [ ] `Confirm Picked` -> the item quantity under `Catalogue -> Items` stays the same, and `Inventory -> View Stock` quantity has now changed. `Ledger` will be updated with the Outbound Shipment's details and the quantity will be displayed as something like '-20'.
+- [ ] `Confirm Shipped/Delivered/Verified` do not have any further changes on the stock levels.
+
+# Inbound Returns
+
+- [ ] Start off by creating a new **Inbound Return**.
+- [ ] When selecting an item returning, enter the quantity that is being returned to the store -> `Inbound Return` is sitting as `New`. At this stage, both `Catalogue -> Items` and `Inventory -> View Stock` quantities are unchanged. `Ledger` does not have any updates. 
+- [ ] `Confirm Delivered` -> `Catalogue -> Items` quantity is updated to include the returned quantity, and `Inventory -> View Stock` will now have a new extra line for the returned quantity. `Ledger` for that entry is updated with the quantity being added and `Type Inbound Return`.
+- [ ] `Confirm Verified` does not have any further changes on the stock levels.
+
+# Outbound Returns
+
+- [ ] Start off by creating a new **Outbound Return**.
+- [ ] When selecting an item to return, enter the quantity that is going to be returned -> `Outbound Return` is sitting as `New`. At this stage, `Catalogue -> Items` quantity is unchanged and `Inventory -> View Stock` quantity is unchanged. `Ledger` does not have any updates. 
+- [ ] `Confirm Picked` -> `Catalogue -> Items` quantity is updated to exclude the returning quantity, and `Inventory -> View Stock` quantity has also changed. `Ledger` will be updated with the Outbound Shipment's details and the quantity.
+- [ ] `Confirm Shipped/Delivered/Verified` do not have any further changes on the stock levels.
+
+# Repacks
+
+# Stocktakes
+
+- [ ] Before testing Stocktakes, take note of an item you are testing and take down the quantity - for example, I am testing Ibuprofen Tablets 400mg.
+- [ ] When creating a new Stocktake, add the item you are testing to that Stocktake and enter the `Counted Packs` quantity. If the Stocktake is `New`, the quantity of the item will remain unchanged under `Catalogue -> Items` or under `Inventory -> View Stock`. 
+- [ ] When the Stocktake is `Finalised`, the quantity of the item will should change under `Catalogue -> Items` and under `Inventory -> View Stock`. Under `Inventory -> View Stock`, the batch you edited will reflect the updated quantity instead of it being shown as a new line. 
+- [ ] When testing, it is important to test both scenarios - Stocktakes that increase stock and Stocktakes that decrease stock. Also, change the quantity of several batches to make sure the updates are being shown correctly under `Inventory -> View Stock`.
 
 # Prescriptions
