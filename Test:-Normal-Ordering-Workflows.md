@@ -1,7 +1,7 @@
 # Normal Ordering & Receiving Workflows
-**USER STORY**: <br>
-**As a customer**: I would place an order with list of items I'd want to restock for my store. Upon successful completion of the order, I'll receive those ordered stocks. <br>
-**As a supplier**: I would receive the order, which I'll process and then supply back to the customer.
+**USER STORY**:
+* **As a customer**: I would place an order with list of items I'd want to restock for my store. Upon successful completion of the order, I'll receive those ordered stocks.
+* **As a supplier**: I would receive the order, which I'll process and then supply back to the customer.
 
 ## Creating/Placing Internal Order
 - [ ] Navigate to Replenishment>Internal Orders
