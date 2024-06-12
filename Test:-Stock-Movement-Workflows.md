@@ -44,7 +44,7 @@
 
 # Stocktakes
 
-# Inventory Adjustments/ Item ledger
+# Inventory Adjustments / Item ledger
 
 **Change via stocktake**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
