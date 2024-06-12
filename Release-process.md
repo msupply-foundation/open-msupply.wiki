@@ -5,7 +5,7 @@ One Open mSupply team will be responsible for releasing. This will be rotated ev
 On top of managing the milestone and creating the release, the release team will:
 
 - Triage incoming bugs
-- Liaise with testers
+- Liaise with QA
 - Update docs before the release
 
 ## Daily bug triage
@@ -147,8 +147,7 @@ We create the release candidate branch after PR merge deadline.
    * Click `Publish release`
    * Post in `omSupply Releases` in Telegram to announce the new release
 
-
-## Testing Cycle
+## QA Cycle
 
 1. Move all completed issues that are in milestone `vX.Y.Z-RCx` into the version milestone.
 
@@ -164,9 +163,9 @@ Public documentation for new features should be written by the team that built t
 
 Once in the testing sprint, filter `Done` PRs by `docs: external`, and update any relevant screenshots/descriptions. The `docs: external` label can then be replaced with `docs: done`.
 
-### Testing Process
+### QA Process
 
-**Note: Testers should always be using the latest RC build for their tests. This means that they should swap to the new RC version if it is available for the rest of their testing.**
+**Note: QA should always be using the latest RC build for their tests. This means that they should swap to the new RC version if it is available for the rest of their testing.**
 
 1. Write up/update test suites as required
 2. Create an epic issue that links to every test suite issue.
