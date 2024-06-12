@@ -13,9 +13,12 @@ Links to Open mSupply test scripts:
 - [Inventory](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Inventory)
 - [Dispensary](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Dispensary)
 - [Settings](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Settings)
+- [Docs, Synchronisation & Logout](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Docs,-Synchronisation-&-Logout)
 - [Synchronisation](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Synchronisation)
 
 ## Customisations
 
 - [Cold Chain](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Cold-Chain)
 - [Patient Programs](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Patient-Programs)
+- [Program Requisitions](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Program-Requisitions)
+- [Remote Authorisation](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Remote-Authorisation)
