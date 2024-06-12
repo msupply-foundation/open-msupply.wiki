@@ -45,7 +45,7 @@ Creating IO is the usual as [Internal Orders](https://github.com/msupply-foundat
 
 
 
-## Approving internal orders
+## Approving Internal Order
 After the normal IO is created from the requested store
 - [ ] Remote approval process starts at `server-URL/authorisation` (This could be sth like http://localhost:1024/authorisation)
 - The authorisation process is [detailed here](https://docs.msupply.org.nz/other_stuff:remote_authorisation#authorising_using_the_web_app)!
