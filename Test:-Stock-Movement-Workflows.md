@@ -18,7 +18,7 @@
 - [ ] Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Check the ledger tab. The increase via stocktake should have created a new ledger line
  
-Change via positive inventory adjustment of an existing stock line
+**Change via positive inventory adjustment of an existing stock line**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Do an inventory adjustment and increase the number of units of this specific item.
 - [ ] 'increase/decrease' drop down should work, you can type the number of packs and adjust the reason, if any are enabled.
@@ -26,7 +26,7 @@ Change via positive inventory adjustment of an existing stock line
 - [ ] Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Check the ledger tab. The increase via stocktake should have created a new ledger line
 
-Change via positive inventory adjustment on a new stock line
+**Change via positive inventory adjustment on a new stock line**
 - [ ] Go to stock and click on the button on the top right 'New stock'
 - [ ] Choose an item from the catalogue and add details like batch, number of units and expiry date.
 - [ ] If 'Reason' is configured, choose an option form the drop down list
@@ -34,7 +34,7 @@ Change via positive inventory adjustment on a new stock line
 - [ ] Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Check the ledger tab. The increase via stocktake should have created a new ledger line
 
-Change via negative inventory adjustment
+**Change via negative inventory adjustment**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Do an inventory adjustment and decrease the number of units of this specific item.
 - [ ] 'increase/decrease' drop down should work, you can type the number of packs and adjust the reason, if any are enabled.
@@ -42,7 +42,7 @@ Change via negative inventory adjustment
 - [ ] Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Check the ledger tab. The decrease via stocktake should have created a new ledger line
 
-Change via Outbound Shipment
+**Change via Outbound Shipment**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to 'Outbound shipments' and create a new shipment.
 - [ ] Add 2 units of the item you chose to be tested 
@@ -50,7 +50,7 @@ Change via Outbound Shipment
 - [ ] Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Check the ledger tab. The increase via stocktake should have created a new ledger line
 
-Change via Inbound Shipment
+**Change via Inbound Shipment**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to 'Inbound shipments' and create a new shipment.
 - [ ] Add 2 units of the item you chose to be tested 
@@ -59,7 +59,7 @@ Change via Inbound Shipment
 - [ ] Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Check the ledger tab. The increase via stocktake should have created a new ledger line
 
-Change via Dispensing
+**Change via Dispensing**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to 'prescriptions' and create a new prescription
 - [ ] Add 2 units of the item you chose to be tested 
@@ -71,7 +71,7 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Check the ledger tab. Because the prescription was deleted, the ledger line is erased.
 - [ ] After deleting the 'picked' prescription, the quantity goes back to the initial point.
 
-Change via Inbound Return
+**Change via Inbound Return**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to Outbound shipments and create a new inbound return
 - [ ] Add 2 units of the item you chose to be tested 
@@ -79,7 +79,7 @@ Change via Inbound Return
 - [ ] Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Check the ledger tab. The decrease via Inbound Return should have created a new ledger line
 
-Change via Outbound Return
+**Change via Outbound Return**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to Inbound shipments and create a new outbound return
 - [ ] Add 2 units of the item you chose to be tested 
@@ -87,7 +87,7 @@ Change via Outbound Return
 - [ ] Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Check the ledger tab. The increase via Outbound Return should have created a new ledger line
 
-Change via Repack all packs from 1 specific item line
+**Change via Repack all packs from 1 specific item line**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to 'repack' and double the package size. If pack size =1, make it 2, and so on.
 - [ ] Confirm the repack 
@@ -96,7 +96,7 @@ Change via Repack all packs from 1 specific item line
 - [ ] You should not be able to see any lines containing the old pack size.
 - [ ] Check the ledger tab. The changes via repacks should have created a new ledger line
 
-Change via Repack only a few packs from 1 specific item line
+**Change via Repack only a few packs from 1 specific item line**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to 'repack' and double the package size. If pack size =1, make it 2, and so on.
 - [ ] Confirm the repack 
