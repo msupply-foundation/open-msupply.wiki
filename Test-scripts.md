@@ -1,16 +1,21 @@
 Links to Open mSupply test scripts:
 
+## Workflows
+
+- [Stock Movement Workflows](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Stock-Movement-Workflows)
+- [Normal Ordering Workflows](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Normal-Ordering-Workflows)
+
+## General Modules
+
 - [Distribution](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Distribution)
 - [Replenishment](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Replenishment)
-- [Inventory](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Inventory)
 - [Catalogue](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Catalogue)
-- [Synchronisation](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Synchronisation)
-- [Cold Chain](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Cold-Chain)
+- [Inventory](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Inventory)
 - [Dispensary](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Dispensary)
+- [Settings](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Settings)
+- [Synchronisation](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Synchronisation)
+
+## Customisations
+
+- [Cold Chain](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Cold-Chain)
 - [Patient Programs](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Patient-Programs)
-- [Program Requisition](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Program-Requisition)
-- [Remote Authorisation](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Remote-Authorisation)
-- [Administration](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Administration)
-- [Android](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Android)
-- [Desktop](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Desktop)
-- [Installers](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Installers)
