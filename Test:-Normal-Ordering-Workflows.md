@@ -3,7 +3,7 @@
 **As a customer**: I would place an order with list of items I'd want to restock for my store. Upon successful completion of the order, I'll receive those ordered stocks. <br>
 **As a supplier**: I would receive the order, which I'll process and then supply back to the customer.
 
-## A. Creating/Placing Internal Order
+## Creating/Placing Internal Order
 - [ ] Navigate to Replenishment>Internal Orders
 - [ ] On top right, click the `New Order` button
 - [ ] Select your supplier-store
@@ -39,8 +39,7 @@
 - [ ] Upon clicking Ok, the order status is now changed to `Sent`
 - [ ] The order is not editable anymore
 
-
-## B. Receiving Customer Requisitions
+## Receiving Customer Requisitions
 - [ ] After the customer has successfully synced their order, on the supplier-side we can start to process the order
 - [ ] Navigate to Distributions>Requisitions
 - [ ] List of all received order appear here
@@ -57,9 +56,9 @@
     - [ ] There is confirmation prompt to proceed
     - [ ] After clicking `Ok`, the `Supply` quantity is automatically updated with `Requested` quan for all item lines
 - [ ] After assigning supply quan, next step is to click `Create shipment` button
-- [ ] AFter clicking Ok on the confirmation prompt, a new Outbound Shipment window is created for the order
+- [ ] After clicking Ok on the confirmation prompt, a new Outbound Shipment window is created for the order
 
-## C. Supplying through Outbounds
+## Supplying through Outbounds
 - [ ] In the newly opened Outbound, only the items for for which valid(positive) quan was supplied in previous Requisition appear here
 - [ ] The supplied quantity from previous requisition is the **same value** as `Pack Qty` in this Outbound
 - [ ] By default, all the lines appeared are placeholder lines
@@ -77,7 +76,7 @@
 - [ ] After the status is `Picked`, the same quantity of the items is reduced from the stocklines
   - [ ] Under `Inventory>View Stock`, see that the quantity of the item (from the outbound) is reduced as per the outbound quan
 
-## D. Receving through Inbounds
+## Receiving through Inbounds
 - [ ] Now after the order has been fulfilled, in customer-side we receive the inbound
 - [ ] Navigate to `Replenishment>Inbound Shipment`
 - [ ] Open the received inbound.
