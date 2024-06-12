@@ -44,6 +44,11 @@
 
 # Stocktakes
 
+- [ ] Before testing Stocktakes, take note of an item you are testing and take down the quantity - for example, I am testing Ibuprofen Tablets 400mg.
+- [ ] When creating a new Stocktake, add the item you are testing to that Stocktake and enter the `Counted Packs` quantity. If the Stocktake is `New`, the quantity of the item will remain unchanged under `Catalogue -> Items` or under `Inventory -> View Stock`. 
+- [ ] When the Stocktake is `Finalised`, the quantity of the item will should change under `Catalogue -> Items` and under `Inventory -> View Stock`. Under `Inventory -> View Stock`, the batch you edited will reflect the updated quantity instead of it being shown as a new line. 
+- [ ] When testing, it is important to test both scenarios - Stocktakes that increase stock and Stocktakes that decrease stock. Also, change the quantity of several batches to make sure the updates are being shown correctly under `Inventory -> View Stock`.
+
 # Inventory Adjustments / Item ledger
 
 **Change via stocktake**
