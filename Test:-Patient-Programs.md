@@ -2,11 +2,12 @@
 
 ## Setups
 Make sure to have the below setup/configurations on CLoud Server as they're a must for the oms-programs to work
-### A. Document Registry Config:
+
+### Document Registry Config:
 Note: This is currently hidden in the "mSupply internal admin window" [to be moved to Special Menu in v7.13]
-- [ ] First, check that the oms-store should have the pref `omsupply: uses program module` ON
+- [ ] First, check that the oms-store should have the pref `omSupply: uses program module` ON
 - [ ] Also make sure there is proper master-list created and `it is a program` is checked
-- [ ] For PNG Hiv, master-list require the name to be exact. So make sure the name is exactly as in the config.json file mentioned below
+- [ ] For PNG HIV, master-list require the name to be exact. So make sure the name is exactly as in the config.json file mentioned below
 
 Currently, there are two ways for this: (choose one of the below)
 1. Through Footrunner code that will populate the om_document_registry table with proper schemas for program-enrolments & corresponding encounters
@@ -19,13 +20,12 @@ Currently, there are two ways for this: (choose one of the below)
 - [ ] To add/edit, user-permission `Access server administration` will be needed, so give that as well 
 - [ ] Start adding the program & encounters following the config.json in the schemas folder [here](https://github.com/msupply-foundation/programschemas/blob/main/png/schemas/config.json)
 
-### B. Central server config:
+### Central server config:
 After the om_document_registry is loaded to the datafile, now you can decide which users will have access to the chosen programs
 ### Permissions
 ![image](https://github.com/msupply-foundation/open-msupply/assets/88299195/f69f7246-4884-4b24-9613-cd3eeed5bb5c)
 - [ ] Shows current permissions for a user
 - [ ] Edited permissions are propagated to open mSupply, e.g. removing permissions causes a program to stop working
-
 
 ## Patient Registration
 - [ ] Go to the “Patients” menu and click the “New Patient” button in the right top corner.
@@ -53,7 +53,6 @@ After the om_document_registry is loaded to the datafile, now you can decide whi
 - [ ] In case of no any existing patients found, opt to `Ok&Next` to proceed
 - [ ] Only after mandatory fields (NID, NUIC, name, DoB) are entered, the `Create` button is enabled which lets us save the patient
 
-
 ## Patient List
 - [ ] Click on each column header to test the sorting
    - [ ] Sorting is ascendent or descendent.
@@ -66,7 +65,6 @@ After the om_document_registry is loaded to the datafile, now you can decide whi
      - [ ] You should see it's information
      - [ ] You are able to edit the patient details.
      - [ ] When clicking Ok the details are saved.
-
 
 ## Patient Details View
 - [ ] Selecting a patient from the patient list will open the patient details view
@@ -101,24 +99,23 @@ Note: The content of the encounter document is program specific and depends on t
 - “Visited” 
 - “Cancelled”
 - [ ] The “More” button in the right top of the encounter detail view opens a column with additional encounter information such as a summary of previous encounters and the option to add an encounter note
-- [ ] Beside the Status, there is delete ico to delete the encounter
-
+- [ ] Beside the Status, there is delete icon to delete the encounter
 
 ### Example: PNG HIV Program/Encounters
 In this test-suite, details for the PNG specific HIV programs and encounters are given: [the contents can vary for different programs/encounters]
 For this, there are currently two HIV programs available: 
+
 a. HIV Testing Program
 - [ ] When enrolling the patient to HIV Testing Program, it will opt you to enter Enrolment date as expected
 - [ ] Additionally, there's also option to add patient notes if wanted
 - [ ] After enrolling to program, you can now create an encounter for this through the drop-down menu in the right top corner
-- [ ] On creating new encounter, there is additional fied to add notes and save
+- [ ] On creating new encounter, there is additional field to add notes and save
 - [ ] The HIV Testing & Counselling encounter is divided into the following sections:
    - [ ] General
    - [ ] Risk Behaviour
    - [ ] Other Services Received
    - [ ] Informed Consent
    - [ ] HIV Testing
-
 
 b. HIV Care & Treatment
 - [ ] When enrolling the patient to HIV Care & Treatment, it will opt you to enter Enrolment date as expected
@@ -137,7 +134,7 @@ b. HIV Care & Treatment
    - [ ] Tuberculosis
    - [ ] Index Testing
    - [ ] HCV/CrAg
-   - [ ] Risk Behavior
+   - [ ] Risk Behaviour
    - [ ] Referrals
 
 ### Contact tracing
@@ -161,7 +158,6 @@ b. HIV Care & Treatment
 - [ ] If Viral Load is Done, the `Additional info` column can have two additional statuses:
     - [ ] “**Pending VL Results**”: The viral load test has been done, but no results have been entered yet
     - [ ] “**VL Results**”: VL results have been received, and the results have been entered in the viral load section
-
 
 ## Lost to Follow up (LTFU)
 - [ ] The current patient LTFU status will show up in the **program enrolment list** in the `Additional Info` column
