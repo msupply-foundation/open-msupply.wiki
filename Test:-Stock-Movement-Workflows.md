@@ -152,3 +152,8 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] When testing, it is important to test both scenarios - Stocktakes that increase stock and Stocktakes that decrease stock. Also, change the quantity of several batches to make sure the updates are being shown correctly under `Inventory -> View Stock`.
 
 # Prescriptions
+
+- [ ] Before testing Prescriptions, take note of an item you are testing and take down the quantity - for example, I am testing Mebendazole Chewable Tablets 100mg.
+- [ ] When creating a new Prescription, add an item you are testing -> as soon as you press 'OK', the status of the prescription is going to change from `New` to `Picked`. At this point, the item quantity is going to go down under `Catalogue -> Items` and `Inventory -> View Stock`. Under `Inventory -> View Stock`, you can click on a batch you prescribed and under `Ledger` you should be able to see the stock movement with Prescription set as Type.  
+- [ ] Changing the quantity prescribed, adding another batch or deleting a prescription should reverse the changes displayed under `Catalogue -> Items` and `Inventory -> View Stock`. 
+- [ ] Confirming prescription as `Verified` should not have any further changes on the item quantity and you should not be able to edit the prescription either. 
