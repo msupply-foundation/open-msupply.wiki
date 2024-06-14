@@ -32,11 +32,10 @@
 - [ ] By clicking on `Use Suggested Quantities` button, the requested value is updated to the `suggested quantity` automatically
 
 ### Printing Order
+Note: You'll need to add requisition reports on the cloud datafile for the reports to appear while you click Print
 - [ ] You can print the order by clicking on the `Print` button on top-right side
-- [ ] You'll need to add requisition reports on the cloud datafile for the reports to appear while you click Print
-- [ ] If there are multiple requisition reports added/configured, you can see list of reports to choose to Print
-- [ ] If by default there's just one, it'll preview the default report when you click `Print` button
-
+    - [ ] If there are multiple requisition reports added/configured, you can see list of reports to choose to print
+    - [ ] If by default there's just one, it'll preview the default report which you can proceed to print
 ### Sending Order
 - [ ] Click on the `Confirm` button on the bottom-right. You may need to provide correct user-permission for this in mSupply Cloud beforehand
 - [ ] There is confirmation alert
