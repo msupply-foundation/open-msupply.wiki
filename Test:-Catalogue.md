@@ -6,7 +6,8 @@ Assets under Catalogue are for viewing the Equipment that can be added under the
 
 - [ ] Choose Catalogue -> Assets in the Navigation Panel. 
 - [ ] You will be presented with a list of Assets (if you don't see any, you are probably just starting!). 
-- [ ] For viewing or using list of Assets user permission must be given to the default user ([For user permission](https://docs.msupply.org.nz/admin:managing_users?s[]=user&s[]=permission))
+- [ ] To view or use the list of Assets, User Permissions must be given to the default user. Instructions can be found [here](https://docs.msupply.org.nz/admin:managing_users?s[]=user&s[]=permission)
+
 ### Filtering
 - [ ] Click on the arrow next to Sub Catalogue -> the catalogues should be sorted alphabetically from A-Z and vice versa. 
 - [ ] Click on the arrow next to Code -> the codes should be sorted from smallest number to largest, and vice versa. 
