@@ -90,6 +90,3 @@
 ### Other
 - [ ] In the top right corner, you should click the 'Import' button. The expected behaviour is that a new window will pop up, where you are able to select a file and import it into Open mSupply. Then, you can review your file and add it to the application. 
 - [ ] Rows per page in the bottom right corner should be clickable - e.g. click between different options of how to display records per page. You should be able to change between pages as well.
-
-
-
