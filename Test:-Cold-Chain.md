@@ -5,7 +5,7 @@
 - [ ] The user must have the omSupply permission of `Cold chain API access`
 - [ ] The default store assigned to the user should be the store which the temperature data will be associated with
 - [ ] The store should be the part of the site that Open mSupply is synchronising with (The omSupply should include the correct store )
-- [ ] After the setup the Open mSupply store should be ready to get all the information of Cold chain application if connection is made fromm the CCA app
+- [ ] After the setup the Open mSupply store should be ready to get all the information of Cold chain application if connection is made from the CCA app
 
 # Monitoring
 
