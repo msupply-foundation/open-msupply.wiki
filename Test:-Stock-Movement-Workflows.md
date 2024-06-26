@@ -51,7 +51,7 @@
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to 'Outbound shipments' and create a new shipment.
 - [ ] Add 2 units of the item you chose to be tested 
-- [ ] Confirm the shipment as 'sent'
+- [ ] Confirm the shipment as 'Shipped'
 - [ ] Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Check the ledger tab. The increase via stocktake should have created a new ledger line
 
