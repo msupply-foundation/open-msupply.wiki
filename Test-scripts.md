@@ -13,7 +13,6 @@ Links to Open mSupply test scripts:
 - [Inventory](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Inventory)
 - [Dispensary](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Dispensary)
 - [Settings](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Settings)
-- [Docs, Synchronisation & Logout](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Docs,-Synchronisation-&-Logout)
 - [Synchronisation](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Synchronisation)
 
 ## Customisations
