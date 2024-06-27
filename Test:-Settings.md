@@ -47,7 +47,7 @@
 - [ ] Note that if your Client is located on a cloud, and not locally, the barcode scanner will not be recognised - you can only connect it if both client and the barcode scanner connect locally. 
 - [ ] If 'USB Keyboard' option is toggled, the option to detect a barcode scanner disappears. 
 
-# Configuration (Desktop/App Only)
+# Configuration (Desktop/Web Only)
 - [ ] Initialise store properties for GAPS button should be clickable. Once clicked, it will be greyed out. 
 - [ ] Edit button next to your store's name at the bottom should appear, allowing the user to enter the necessary GAPS details. 
 
