@@ -46,3 +46,20 @@
 - [ ] You can toggle the Scanner Type between USB Serial and USB Keyboard. If USB Serial mode is selected, you will see an option to Detect one, and connect one to omSupply. The 'Detect' button should be clickable, and a barcode should be visible for your scanner to scan. 
 - [ ] Note that if your Client is located on a cloud, and not locally, the barcode scanner will not be recognised - you can only connect it if both client and the barcode scanner connect locally. 
 - [ ] If 'USB Keyboard' option is toggled, the option to detect a barcode scanner disappears. 
+
+# Configuration (Desktop/App Only)
+- [ ] Initialise store properties for GAPS button should be clickable. Once clicked, it will be greyed out. 
+- [ ] Edit button next to your store's name at the bottom should appear, allowing the user to enter the necessary GAPS details. 
+
+# Docs
+
+- [ ] Clicking on 'Docs' should bring up a new window, where omSupply documentation is available for reading. 
+
+# Synchronisation
+
+- [ ] When pressing the 'Sync now' button, the 'Number of records to push' should go down to 0, 'Last Sync' and 'User last updated' should be updated to the current time, and Push should move to Pull Central, then Pull Remote, then Integrate.
+- [ ] In the top right corner, you should be able to click on the QR Code to enlarge it -> this is for an easier integration with Cold Chain, where you can scan the barcode with a camera.
+
+# Logout
+
+- [ ] Clicking on 'Logout' should show a window, asking to confirm your selection. You can either click 'Cancel' to return to the previous screen, or click 'OK' in which case it will bring you to a login screen, where you can enter your details. 
