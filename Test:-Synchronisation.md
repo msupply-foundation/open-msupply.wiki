@@ -6,12 +6,13 @@ OMS server mode: [server exe? standalone?]
 OMS client mode: [browser? desktop-client?]
 mSupply Cloud: mSupply 7.14?
 
-## Installation Android
+## Installations
+### Installation Android
 - [ ] Install app. Starts.
 - [ ] Welcome screen with buttons to choose either "Client" or "Server"
 - [ ] Choose "Server"
 
-## Installation Other
+### Installation Other
 - [ ] Just install! ;-)
 
 ## Initialisation
@@ -33,8 +34,7 @@ mSupply Cloud: mSupply 7.14?
 - [ ] On Primary make a CI with 3 lines to the OMS store. Should get "Pull remote" 4/4, and "Number of records to push" up to 4-5. This for the transfer/inbound shipment made on OMS needing to be sent back to the central server on the next sync cycle.
 - [ ] "Integrate" should also say 4/4. 
 
-## Open mSupply <-> Legacy mSupply Desktop
-
+## Sync Integration: Open mSupply <-> Legacy mSupply Desktop
 ### Ordering and Inbound Shipment
 - [ ] OMS Internal order -> Desktop requisition generated and all lines show correctly
 - [ ] Desktop enter some values into requisition and create customer invoice. Allocate lines, confirm invoice
@@ -54,7 +54,7 @@ mSupply Cloud: mSupply 7.14?
 - [ ] OMS shipment "Verified"
 - [ ] OMS requisition finalise
 
-## Open mSupply <-> Open mSupply
+## Sync Integration: Open mSupply <-> Open mSupply
 - [ ] OMS_B Internal Order -> OMS_A requisition generated with correct lines
 - [ ] OMS_A requisition enter in values and create outbound shipment
 - [ ] OMS_B nothing (outbound shipment "New")
@@ -72,7 +72,7 @@ mSupply Cloud: mSupply 7.14?
 - [ ] OMS_A requisition press "Confirm Finalise"
 - [ ] OMS_B internal order "Finalised
 
-## Open mSupply <-> Legacy mSupply Mobile
+## Sync Integration: Open mSupply <-> Legacy mSupply Mobile
 - [ ] OMS Internal order -> Desktop requisition generated and all lines show correctly
 - [ ] Desktop enter some values into requisition and create customer invoice. Allocate lines, confirm invoice
 - [ ] OMS generates inbound shipment with all lines and shows status is "Picked"
@@ -96,3 +96,13 @@ mSupply Cloud: mSupply 7.14?
 - [ ] Clear app data and restart app
 - [ ] Reinitialise the app
 - [ ] Is all the data from before reinitialising the app appear to still be there?
+
+## Version-updates
+- [ ] Set up a remote site in previous oms version
+- [ ] Sync
+- [ ] Now get the latest release-version for oms
+- [ ] Upgrade it
+- [ ] Login
+- [ ] Logins should be smooth. No errors after version-upgrade
+- [ ] All the previous data is all maintained well
+
