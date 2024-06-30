@@ -1,21 +1,3 @@
-
-# Customers
-- [ ] In this section simply the list of visible customer is given in the omSupply store.
-- [ ] The list is shown  according to the visibility.
-- [ ] The sync is working smoothly.
-
-# Requisitions
-- [ ] When customer create internal order in their store requisition will appear in the supplying store
-- [ ] To check the requisition goto Distribution> Requisition
-- [ ] You can view and export the requisition list to .csv file (**Note that exporting list is not allowed in apk's**)
-- [ ] Clicking the individual item will show you the details of particular item where supplying quantity can be adjusted
-- [ ] Another way to supply quantity is to click the button `Supply requested`
-- [ ] To create the outbound shipment, click on the `create shipment` button 
-- [ ] It will create shipment with all the items for which supply quantity were entered and open that shipment in a new tab
-- [ ] Note that the lines are in blue; meaning they're just placeholder lines
-- [ ] Either you can select the lines and click `Allocate placeholder lines` from `Actions` or you can open the lines individually and put in the quantity manually
-- [ ] After creating such a shipment, you will see the shipment number, along with a link to view it, in the `Related documents` section of the additional details panel on the right of the screen.
-
 # Outbound Shipments
 - [ ] Choose Distribution > Outbound Shipment in the navigation panel.
 - [ ] You will be presented with a list of Outbound Shipments (if you don't see any, you are probably just starting!).
@@ -194,35 +176,19 @@
 - [ ] If you do not have enough room on your screen, or simply aren't interested in some of the columns shown, you have the option of hiding which columns are shown in this view.
 - [ ] Click on the `Show / hide columns` button which is at the top right of the table. This gives a list of the columns available - you can check the columns you want to see. The options chosen are stored for the current browser, so next time you view an Outbound Shipment, you will see the selected columns only. If you have chosen which columns to show, then the button is shown in blue to remind you that there are more columns available.
 
+# Requisitions
+- [ ] When customer create internal order in their store requisition will appear in the supplying store
+- [ ] To check the requisition goto Distribution> Requisition
+- [ ] You can view and export the requisition list to .csv file (**Note that exporting list is not allowed in apk's**)
+- [ ] Clicking the individual item will show you the details of particular item where supplying quantity can be adjusted
+- [ ] Another way to supply quantity is to click the button `Supply requested`
+- [ ] To create the outbound shipment, click on the `create shipment` button 
+- [ ] It will create shipment with all the items for which supply quantity were entered and open that shipment in a new tab
+- [ ] Note that the lines are in blue; meaning they're just placeholder lines
+- [ ] Either you can select the lines and click `Allocate placeholder lines` from `Actions` or you can open the lines individually and put in the quantity manually
+- [ ] After creating such a shipment, you will see the shipment number, along with a link to view it, in the `Related documents` section of the additional details panel on the right of the screen.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# Customers
+- [ ] In this section simply the list of visible customer is given in the omSupply store.
+- [ ] The list is shown  according to the visibility.
+- [ ] The sync is working smoothly.
