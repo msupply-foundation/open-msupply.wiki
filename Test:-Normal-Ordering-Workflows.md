@@ -77,7 +77,7 @@ Note: You'll need to add requisition reports on the cloud datafile for the repor
 - [ ] The final status is `Shipped`
 - [ ] You can also directly proceed to `Shipped` by selecting the last, but note: you cannot move back
 - [ ] After the status is `Picked`, the same quantity of the items is reduced from the stocklines
-  - [ ] Under `Inventory>View Stock`, see that the quantity of the item (from the outbound) is reduced as per the outbound quan
+  - [ ] Under `Inventory>View Stock`, see that the quantity of the item (from the outbound) is reduced as per the outbound quantity
 
 ## Receiving through Inbounds
 - [ ] Now after the order has been fulfilled, in customer-side we receive the inbound
