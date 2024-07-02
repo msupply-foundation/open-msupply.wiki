@@ -1,5 +1,6 @@
-# Inbound-Shipments
-**Viewing Inbound Shipments**
+# Inbound Shipments
+
+### Viewing Inbound Shipments
 - [ ] Go to the Replenishment menu in the navigation panel
 - [ ] Click on Inbound Shipment
 - [ ] First thing you see is a list of existing Inbound Shipments.
@@ -11,22 +12,30 @@
 ![Screenshot 2023-11-16 at 3 27 29 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/7ce200a8-caee-4c9c-af4c-abbfcdaf7c34)
 - [ ] You can also select a different number of rows to show per page using the option at the bottom right of the page.
 ![Screenshot 2023-11-16 at 3 28 21 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/3e0b9d9b-7947-42ae-b94d-62cb3892a321)
-**Search by SUpplier Name**
+
+### Search by Supplier Name
+
 - [ ] You can filter the list of shipments by supplier name. This can be useful if you're looking for one particular shipment!
 - [ ] You should be able to type the name of a supplier in the Search by name field (on the left, just above the list headers). 
 - [ ] All the shipments for this supplier should appear in the list.
-**Exporting Inbound Shipments**
+
+### Exporting Inbound Shipments
+
 - [ ] The list of Inbound Shipments can be exported to a .csv file. Simply click the export button (on the right, at the top of the page)
 - [ ] The export function will download all Inbound Shipments, not just the current page, if you have more than 20 of them.
-**Delete an Inbound Shipment**
+
+### Delete an Inbound Shipment
+
 - [ ] Select the shipment that you want to delete by checking the box on the left end of the list. 
 - [ ] You can select more than one shipments to be deleted. 
 - [ ] You can even select them all using the master checkbox in the list headers.
 - [ ] Open the Select dropdown (top right corner, above the list) and select `Delete selected lines`
-- [ ] A notification confirms how many shipments were deleted(buttom left corner)
+- [ ] A notification confirms how many shipments were deleted (bottom left corner)
 - [ ] You can only delete Inbound Shipments with a status `NEW`
-**Creating a new manual Inbound Shipment**
-- [ ] Go to Replenishment> Inbound Shipment
+
+### Creating a new manual Inbound Shipment
+
+- [ ] Go to Replenishment -> Inbound Shipment
 - [ ] Press the New Shipment button, in the top right corner
 - [ ] A new window Suppliers opens, inviting you to select a supplier
 - [ ] Select a supplier
@@ -34,17 +43,19 @@
 - [ ] Once you have selected the supplier, your Inbound shipment is created.
 - [ ] You can edit the supplier if you've selected the wrong one by clicking on the dropdown in the `Supplier Name` field
 - [ ] After creating Inbound shipment you can capture a supplier reference in the `Supplier Ref` field, if they have one.
-**-View or edit the Inbound Shipment Information Panel-**
+
+### View or edit the Inbound Shipment Information Panel
+
 - [ ] You can open information panel by tapping on `More` button, located in the top right corner of the Inbound Shipment view.
 - [ ] You can close it by tapping on `X`
 - [ ] The information panel allows you to see or edit information about the inbound Shipment.
 - [ ] It is divided into multiple sections such as : Additional info, Related Documents, Invoice Details, Transport Details.
 - [ ] In **Additional Info** section you can:
 - [ ] See who created the Inbound Shipment (name of the user)
-- [ ] View and edit the Inbound Shipment color. To edit the color, tap on the colored circle and select a color from the pop-up
+- [ ] View and edit the Inbound Shipment color. To edit the color, tap on the coloured circle and select a color from the pop-up
 - [ ] Write or edit a comment
 - [ ] In the Related Documents section, you can see other related transaction document for the Inbound Shipment.
-- [ ] If your Inbound Shipment was created to fulfill a Internal Order, the reference number of your order would appear in this section.
+- [ ] If your Inbound Shipment was created to fulfil a Internal Order, the reference number of your order would appear in this section.
 - [ ] There may be included other documents in the future
 - [ ] Invoice Details
 - [ ] In this section, you will see by default the total cost price of the items listed in the Inbound Shipment.
@@ -52,7 +63,7 @@
 - [ ] Tap on the Edit Service Charges button. A new window opens.
 - [ ] Tap on the `Add charge` button on the new window. A new line appears in the list of charges. You tap on `Cancel` if you do not wish to add anything.
 - [ ] You can also edit the tax rate for the cost price in this section.
-- [ ] Tranport Details
+- [ ] Transport Details
 - [ ] In this section, you can see or edit a transport reference number (eg. booking or a tracking reference number)
 - [ ] Inbound Shipment Status Sequence
 - [ ] The status sequence is located at the bottom left corner of the Inbound Shipment screen.
@@ -69,15 +80,19 @@
 - [ ] The `confirm` Button is the button to update the status of a shipment.
 - [ ] You don't need to update a shipment to next status in the sequence . You can skip some of them directly and `Confirm Verified` for example.
 
-# Internal-Orders
-**-Viewing Internal Orders-**
-- [ ] Navigate to the Replenishment menu > Internal Orders
+# Internal Orders
+
+### Viewing Internal Orders
+
+- [ ] Navigate to the Replenishment menu -> Internal Orders
 - [ ] You will see a list of all existing Internal Orders
 - [ ] You can use the `Search by comment`  field to filter the list by the comments of the Internal Orders
 - [ ] You can sort the list using the column headers.
 - [ ] Tap the column header of the column that you want to sort. The column is sorted in ascending order.
 - [ ] Tap the column header again and column will be sorted in the opposite order.
-**-Creating a new Internal Order-**
+
+### Creating a new Internal Order
+
 - [ ] Click on the `New Order` button (top right corner).
 - [ ] A new window opens, inviting you to select a supplier
 - [ ] Select a Supplier by pressing on their name. 
@@ -85,13 +100,15 @@
 - [ ] Select a Supplier by pressing on their name and you will see a window like this:
 ![Screenshot 2023-11-16 at 11 39 09 am](https://github.com/msupply-foundation/open-msupply/assets/115983430/eb43be72-550e-4b27-8c4f-e7301185f517)
 
-**-Defining Maximum Month of Stock (Maximum MOS)-**
+### Defining Maximum Month of Stock (Maximum MOS)
+
 - [ ] Defining the Maximum MOS (Month of Stock) is critical to the calculation of the Suggested Quantity and you can change it
 - [ ] This can be done before or after adding items to your order
-**-Adding a single item-**
+
+### Adding a single item
+
 - [ ] Tap on `Add Item` to add a single item to your order. A new window opens
 <img width="1014" alt="Screenshot 2023-11-16 at 12 21 23 pm" src="https://github.com/msupply-foundation/open-msupply/assets/115983430/5b0acf2a-3e6f-4826-aa65-f6a038e9bb68">
-
 - [ ] First select the item you want to add to your order. You can also type some or all of the item name (or code) to look for the specific item.
 - [ ] Once item is selected you should see the following info:
 - Item Code and Item Name
@@ -109,38 +126,50 @@ Order quantity: the quantity of units that you request from your supplier
 ![Screenshot 2023-11-16 at 12 50 31 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/63e21bd8-ab24-4c46-9e9a-24f17429be45)
 - [ ] Stock Evolution: this chart shows you your stock level for the last 30 days and your projected inventory for the next 30 days. The projected stock will be updated based on your inputs in the Order quantity field
 ![Screenshot 2023-11-16 at 12 51 32 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/16d81c82-0bd6-4ce6-8a47-bab192e70b9b)
-**-Requesting a quantity in packs-**
+
+### Requesting a quantity in packs
+
 - [ ] If the item which you have selected has a default pack size configured then you can see the documentation on [editing units ](https://docs.msupply.org.nz/items:adding_a_new_item#general_tab) for details then you see a few additional elements on the` Add item` window
 - [ ] The new elements are:
-- The default pacasize 
+- The default packsize 
 - A switch to toggle between Units and Packs
 - An input field for Requested packs
 - [ ] When entering the requested quantity in the number of packs, you'll see the fields as above. The Requested packs input is enabled, and the Requested quantity is disabled, and automatically calculated for you.
 - [ ] The reverse happens when you are entering by units
 ![Screenshot 2023-11-16 at 2 15 30 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/6f292312-0e61-4404-8818-3d765742a83f)
-**- Adding using a master list -**
+
+### Adding using a master list
+
 - [ ] Tap on the Add from master list button
 - [ ] Select a master list
 - [ ] A dialog window opens asking you whether you want to add all of the items from this master list. Tap OK if you wish to proceed.
 - [ ] All the items of the master list are now listed and if you had previously added a single item, it must add items that are not already there.
 - [ ] You should be able to create orders from multiple master lists by repeating above actions with another master list
-**-Using Suggested quantities-**
+
+### Using Suggested quantities
+
 - [ ] If you tap on the Use Suggested Quantities on the requisition header, mSupply should automatically copy the values in the Suggested Quantity column into the Requested Quantity column.
 - [ ] You can always manually edit the order quantity for each by tapping on the order line.
-**-Printing an internal order-**
+
+### Printing an internal order
+
 - [ ] Simply click the `Print` button which is on the top right of the page.
 - [ ] PDF file is generated for you which will open in a new browser tab.
 - [ ] This can be printed by clicking print or `Control + P` or `cmd + P` keys on keyboard.
 - [ ] This will either show menu of possible reports for you to select from before creating a PDF. This will happen if there are more than one report defined for the `Requisition` report type.
 - [ ] Create a PDF immediately, if there is only one report to select from.
-**-Sending an internal order-**
+
+### Sending an internal order
+
 - [ ] To send the order to your supplier, tap on the Confirm Sent button (bottom right corner).
 - [ ] A dialog window opens asking you whether you are sure to want to send the order. Tap on `OK` to proceed
 - [ ] Status of your order should be now SENT and the order is no longer editable
-**-Approving internal orders-**
+
+### Approving Internal Orders
+
 - [ ] Remote approval process
 - [ ] it is possible to configure stores, so that requisitions require approval from specified users before they can be fulfilled. For a full description of this process refer to the mSupply[ Remote Authorisation](https://docs.msupply.org.nz/other_stuff:remote_authorisation) documentation.
-- [ ] In the requesting store, enable the store pref I`nclude requisitions from this store in supplier's remote authorisation process`
+- [ ] In the requesting store, enable the store pref `Include requisitions from this store in supplier's remote authorisation process`
 - [ ] In the supplying store, enable the store preference `Use remote authorisation for response requisitions`
 - [ ] When configured this way, the requesting store will see an additional column in the Internal Order list, showing the approval status.
 - [ ] And when viewing a specific Internal Order, there are columns showing the approved quantity, approved number of packs and a comment entered by the approver, if there is one.
