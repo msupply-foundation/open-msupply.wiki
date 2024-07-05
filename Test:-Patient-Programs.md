@@ -7,13 +7,13 @@ Make sure to have the below setup/configurations on CLoud Server as they're a mu
 Note: This is currently hidden in the "mSupply internal admin window" [to be moved to Special Menu in v7.13]
 - [ ] First, check that the oms-store should have the pref `omSupply: uses program module` ON
 - [ ] Also make sure there is proper master-list created and `it is a program` is checked
-- [ ] For PNG HIV, master-list require the name to be exact. So make sure the name is exactly as in the config.json file mentioned below
+- [ ] For HIV, master-list require the name to be exact. So make sure the name is exactly as in the config.json file mentioned below
 
 Currently, there are two ways for this: (choose one of the below)
 1. Through Footrunner code that will populate the om_document_registry table with proper schemas for program-enrolments & corresponding encounters
 - [ ] checkout https://github.com/openmsupply/programschemas
 - [ ] run `yarn && ./build_all.sh`. 
-- [ ] Execute the footrunner code: z_programs_config pointing to the png/schemas folder. Example could be sth like `z_programs_config(path/to/schemas/folder)`
+- [ ] Execute the footrunner code: z_programs_config pointing to the ../schemas folder. Example could be sth like `z_programs_config(path/to/schemas/folder)`
 
 2. Manually adding the schemas of the desired programs & encounters
 - [ ] Access the om document registry window.
@@ -101,8 +101,8 @@ Note: The content of the encounter document is program specific and depends on t
 - [ ] The “More” button in the right top of the encounter detail view opens a column with additional encounter information such as a summary of previous encounters and the option to add an encounter note
 - [ ] Beside the Status, there is delete icon to delete the encounter
 
-### Example: PNG HIV Program/Encounters
-In this test-suite, details for the PNG specific HIV programs and encounters are given: [the contents can vary for different programs/encounters]
+### Example: HIV Program/Encounters
+In this test-suite, details for the specific HIV programs and encounters are given: [the contents can vary for different programs/encounters]
 For this, there are currently two HIV programs available: 
 
 a. HIV Testing Program
