@@ -33,6 +33,7 @@ Here's an outline of the steps to take when making a release. Think of this as y
 
 ### RC
 
+* [ ] Check that [weblate](https://translate.msupply.org/projects/open-msupply/#repository) has pushed all changes to the repo before making the release branch! 
 * [ ] Git fetch 
 * [ ] Pull release branch & main
 * [ ] (maybe) Bump the version in the root `package.json`
