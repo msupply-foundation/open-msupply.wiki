@@ -7,7 +7,7 @@ To Implement this, we are using a pattern like this.
 https://github.com/msupply-foundation/open-msupply/blob/03f55909a39079cb994bb2a1cb6a4961343d51d9/server/repository/src/db_diesel/assets/asset_row.rs#L90
 
 Example from `asset_row.rs`
-```
+```rs
     pub fn upsert_one(&self, asset_row: &AssetRow) -> Result<i64, RepositoryError> {
         self._upsert_one(asset_row)?;
         self.insert_changelog(
