@@ -13,7 +13,7 @@ Currently, there are two ways for this: (choose one of the below)
 1. Through Footrunner code that will populate the om_document_registry table with proper schemas for program-enrolments & corresponding encounters
 - [ ] checkout https://github.com/openmsupply/programschemas
 - [ ] run `yarn && ./build_all.sh`. 
-- [ ] Execute the footrunner code: z_programs_config pointing to the ..\\schemas folder. Example could be sth like `z_programs_config("E:\\schemas")`
+- [ ] Now in mSupply Cloud, Execute the footrunner code: z_programs_config pointing to the ..\\schemas folder. Example could be sth like `z_programs_config("E:\\schemas")`
 
 2. Manually adding the schemas of the desired programs & encounters
 - [ ] Access the om document registry window.
