@@ -1,4 +1,4 @@
-# Manage Immunisations
+# Manage Immunizations
 ## Prerequisites
 - Ensure you have access to the mSupply Central Server.
 - User must have the `Can modify central data` permission.
