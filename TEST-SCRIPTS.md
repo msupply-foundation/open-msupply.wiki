@@ -19,6 +19,8 @@ Links to Open mSupply test scripts:
 ## Customisations
 
 - [Cold Chain](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Cold-Chain)
+- [Manage Immunizations](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Manage-Immunizations)
+- [Immunizations Feature](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Immunizations)
 - [Patient Programs](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Patient-Programs)
 - [Program Requisitions](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Program-Requisitions)
 - [Remote Authorisation](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Remote-Authorisation)
