@@ -4,6 +4,7 @@ Links to Open mSupply test scripts:
 
 - [Stock Movement Workflows](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Stock-Movement-Workflows)
 - [Normal Ordering Workflows](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Normal-Ordering-Workflows)
+- [Synchronisation: Central Data Sync & Sync Integration](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Central-Data-Sync-&-Sync-Integration)
 
 ## General Modules
 
