@@ -9,7 +9,7 @@ Note: This is currently hidden in the "mSupply internal admin window" [to be mov
 - [ ] Also make sure there is proper master-list created and `it is a program` is checked
 - [ ] For HIV, master-list require the name to be exact. So make sure the name is exactly as in the config.json file mentioned below
 
-Currently, there are two ways for this: (choose one of the below)
+Currently, there are two ways for this: (CHOOSE ONE of the below)
 1. Through Footrunner code that will populate the om_document_registry table with proper schemas for program-enrolments & corresponding encounters
 - [ ] checkout https://github.com/openmsupply/programschemas
 - [ ] run `yarn && ./build_all.sh`. 
