@@ -7,7 +7,7 @@
 - Ensure the `mobile: Uses vaccine module` store preference is enabled.
 
 
-## Immunizations Feature
+## Immunizations Programs
 
 ### 1. Navigate to Immunizations Section
 - [ ] Choose `Programs` > `Immunizations` from the navigation panel.
