@@ -18,7 +18,7 @@ Links to Open mSupply test scripts:
 
 ## Customisations
 
-- [Cold Chain](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Cold-Chain)
+- [Cold chain](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Cold-Chain)
 - [Configuring & Managing Immunizations](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Manage-Immunizations)
 - [Immunizations Programs](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Immunizations-Programs)
 - [Patient Programs](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Patient-Programs)
