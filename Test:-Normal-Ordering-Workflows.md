@@ -26,7 +26,7 @@
    - [ ] Select a line
    - [ ] Selected item's information appear where you can input the order details; same as above 
 
-### Setting Target MoS(Month Of Stock)
+### Setting Target MoS (Month Of Stock)
 - [ ] You can select the Target MoS
 - [ ] Depending on the Target MoS, `suggested quantity` values of the item lines can change depending on the usage
 - [ ] By clicking on `Use Suggested Quantities` button, the requested value is updated to the `suggested quantity` automatically
