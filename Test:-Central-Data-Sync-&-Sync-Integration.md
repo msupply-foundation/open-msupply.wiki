@@ -30,7 +30,7 @@
 
 ### Requisitions and Outbound Shipments (Ordering from mSupply Desktop to openmSupply)
 - [ ] Desktop Internal Order -> OMS requisition generated with correct lines
-- [ ] OMS requisition enter in values and create shipment
+- [ ] OMS requisition enter in values and create shipment and allocate lines properly
 - [ ] OMS shipment "Confirm Allocated"
 - [ ] OMS shipment "Confirm Picked"
 - [ ] OMS shipment "Confirm Shipped"
@@ -44,10 +44,8 @@
 ## Sync Integration: Open mSupply <-> Legacy mSupply Mobile
 ### Ordering and Inbound Shipment (Ordering from openmSupply to mSupply Mobile)
 - [ ] OMS Internal order -> Mobile requisition generated and all lines show correctly
-- [ ] Mobile enter some values into requisition and create customer invoice. Allocate lines, confirm invoice
-- [ ] OMS generates inbound shipment with all lines and shows status is "Picked"
-- [ ] Mobile finalise shipment
-- [ ] OMS shows status "Shipped"
+- [ ] Mobile enter some values into requisition and finalise: will create CI automatically in Mobile.
+- [ ] OMS generates inbound shipment with all lines and shows status is "Shipped"
 
 ### Requisitions and Outbound Shipments (Ordering from mSupply Mobile to openmSupply)
 - [ ] Mobile Internal Order -> OMS requisition generated with correct lines
@@ -55,8 +53,5 @@
 - [ ] OMS shipment "Confirm Allocated"
 - [ ] OMS shipment "Confirm Picked"
 - [ ] OMS shipment "Confirm Shipped"
-- [ ] Mobile supplier invoice confirm
-- [ ] OMS shipment "Delivered"
-- [ ] Mobile supplier invoice finalise
+- [ ] Mobile supplier invoice Finalise (there's no confirm option in Mobile)
 - [ ] OMS shipment "Verified"
-- [ ] OMS requisition finalise
