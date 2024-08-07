@@ -109,6 +109,7 @@
 
 - [ ] Tap on `Add Item` to add a single item to your order. A new window opens
 <img width="1014" alt="Screenshot 2023-11-16 at 12 21 23 pm" src="https://github.com/msupply-foundation/open-msupply/assets/115983430/5b0acf2a-3e6f-4826-aa65-f6a038e9bb68">
+
 - [ ] First select the item you want to add to your order. You can also type some or all of the item name (or code) to look for the specific item.
 - [ ] Once item is selected you should see the following info:
 - Item Code and Item Name
