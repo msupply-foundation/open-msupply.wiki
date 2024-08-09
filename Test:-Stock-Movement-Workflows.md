@@ -81,16 +81,16 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Go to Outbound shipments and create a new inbound return
 - [ ] Add 2 units of the item you chose to be tested 
 - [ ] Confirm the status as 'verified'
-- [ ] Go back to 'stock' and click on the stock line selected to be tested
-- [ ] Check the ledger tab. The decrease via Inbound Return should have created a new ledger line
+- [ ] Go back to 'stock' 
+- [ ] The increase via Inbound Return should have created a new stock line. If you check the ledger tab it should say 'inbound return'
 
 **Change via Outbound Return**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to Inbound shipments and create a new outbound return
 - [ ] Add 2 units of the item you chose to be tested 
 - [ ] Confirm the status as 'verified'
-- [ ] Go back to 'stock' and click on the stock line selected to be tested
-- [ ] Check the ledger tab. The increase via Outbound Return should have created a new ledger line
+- [ ] Go back to 'stock' 
+- [ ] The decrease via Outbound Return should have created a new stock line. If you check the ledger tab it should say 'outbound return'
 
 **Change via Repack all packs from 1 specific item line**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
