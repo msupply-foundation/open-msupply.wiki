@@ -148,13 +148,12 @@ Go back to 'stock' and click on the stock line selected to be tested
 **Repack all packs from 1 specific item line**
 - [ ] Go to 'stock' and choose a stock line to be tested. Take notes of the batch.
 - [ ] Click on the stock line and on the button 'repack'
-- [ ] Choose to repack all available packs
+- [ ] Choose to repack ALL available packs
 - [ ] Double the package size. If pack size =1, make it 2, for example.
 - [ ] Confirm the repack 
-- [ ] Automatically the ledger tab will have the total quantity repacked with a negative sign. If repacked 80 packs, it will show -80
-- [ ] Go back to item view and use the filter to find the item you chose to test. New stock lines should have been created with the correct pack size.
+- [ ] Go back to item view and use the filter to find the item you chose to test. The stock lines should have been updated with the correct pack size.
 - [ ] You should not be able to see any lines containing the old pack size.
-- [ ] Check the ledger tab. The changes via repacks should have created a new ledger line
+- [ ] Check the ledger tab. The changes via repacks should have created a new ledger line. If repacked 80 packs, it will show 80
 
 **Repack only a few packs from 1 specific item line**
 - [ ] Go to 'stock' and choose a stock line to be tested. Take notes of the batch.
@@ -164,8 +163,8 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Confirm the repack 
 - [ ] Automatically the ledger tab will have the total quantity repacked with a negative sign. If repacked 20 packs, it will show -20
 - [ ] Go back to item view and use the filter to find the item you chose to test. New stock lines should have been created with the correct pack size.
+   - [ ] Under ledger tab of these new line, the changes via repacks should have created a new ledger line. If repacked 20 packs, it will show 20
 - [ ] Go back to items view. The old pack size should be there, with the remaining packs you did not repack. 
-- [ ] Check the ledger tab. It should  have the total quantity repacked with a negative sign. If repacked 20 packs, it will show -20.
 
 # Stocktakes
 
