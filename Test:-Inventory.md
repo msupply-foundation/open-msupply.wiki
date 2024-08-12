@@ -18,6 +18,24 @@ Adding a location
 - [ ] Add a new location, fill up all the fields, click 'save'. The newly added item should be shown on the list.
 
 
+#  View Stock
+
+- [ ] Click on 'View stock' and a list of all stock available should come up.
+- [ ] Filter by Code or name, Location and expiry date by using the 'Filters' dropdown list on top. All options should work.
+- [ ] The 'Export' button on the right top corner should also be enabled. 
+- [ ] After clicking on 'Export' a new window opens up, in which we can choose where the file should be saved.
+- [ ] By clicking on 'cancel' the window closes and nothing happens
+- [ ] By clicking on 'Save' a .csv file is downloaded.
+- [ ] Click on any item line and a new window will prompt with more details like pack Qty, Cost Price, etc 
+* * ![Screenshot 2024-03-22 at 5 16 20 PM](https://github.com/msupply-foundation/open-msupply/assets/132425096/c3e8f39c-4b28-4b4f-a8a5-7f2712589276)
+- [ ] You should be able to edit the details if you have the correct permissions
+- [ ] If you click on 'On hold' no stock can be issued from that specific batch.
+![Screenshot 2024-03-22 at 5 17 50 PM](https://github.com/msupply-foundation/open-msupply/assets/132425096/a10f7ff2-7140-459e-bdbf-7ad8f794588e)
+- [ ] If you click 'cancel' the window should close and nothing changes.
+- [ ] If you click on 'Ok' the changes are saved.
+- [ ] At the very bottom of the screen you should be able to change the number of rows per page.
+
+
 ## Stocktakes
 
 - [ ] Make sure your user account has permission to do Stocktake processes like New, Edit, Delete, etc.
@@ -55,22 +73,6 @@ All options above should take you to the stocktake initial page with appropriate
 - [ ] Once the process is done, the Stocktake is Finalised. When status = Finalised, you should not be able to edit any details.
 
 
-#  Stock
-
-- [ ] Click on 'View stock' and a list of all stock available should come up.
-- [ ] Filter by Code or name, Location and expiry date by using the 'Filters' dropdown list on top. All options should work.
-- [ ] The 'Export' button on the right top corner should also be enabled. 
-- [ ] After clicking on 'Export' a new window opens up, in which we can choose where the file should be saved.
-- [ ] By clicking on 'cancel' the window closes and nothing happens
-- [ ] By clicking on 'Save' a .csv file is downloaded.
-- [ ] Click on any item line and a new window will prompt with more details like pack Qty, Cost Price, etc 
-* * ![Screenshot 2024-03-22 at 5 16 20 PM](https://github.com/msupply-foundation/open-msupply/assets/132425096/c3e8f39c-4b28-4b4f-a8a5-7f2712589276)
-- [ ] You should be able to edit the details if you have the correct permissions
-- [ ] If you click on 'On hold' no stock can be issued from that specific batch.
-![Screenshot 2024-03-22 at 5 17 50 PM](https://github.com/msupply-foundation/open-msupply/assets/132425096/a10f7ff2-7140-459e-bdbf-7ad8f794588e)
-- [ ] If you click 'cancel' the window should close and nothing changes.
-- [ ] If you click on 'Ok' the changes are saved.
-- [ ] At the very bottom of the screen you should be able to change the number of rows per page.
 
 <!-- # Repack
 
