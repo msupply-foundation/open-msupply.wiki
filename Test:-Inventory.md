@@ -36,7 +36,7 @@ Adding a location
 - [ ] At the very bottom of the screen you should be able to change the number of rows per page.
 
 
-## Stocktakes
+# Stocktakes
 
 - [ ] Make sure your user account has permission to do Stocktake processes like New, Edit, Delete, etc.
 - [ ] Open Stocktakes, a list of existing Stocktakes should come up.
