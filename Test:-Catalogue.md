@@ -31,7 +31,6 @@ Assets under Catalogue are for viewing the Equipment that can be added under the
 - [ ] Clicking 'Export' will download a CSV file onto your device. 
 - [ ] Rows per page in the bottom right corner should be clickable - e.g. click between different options of how to display records per page. You should be able to change between pages as well. 
 
-
 # Items
 
 ### General
