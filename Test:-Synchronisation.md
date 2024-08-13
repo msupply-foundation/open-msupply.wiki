@@ -13,7 +13,8 @@ mSupply Cloud: mSupply 7.14?
 - [ ] Choose "Server"
 
 ### Installation Other
-- [ ] Just install! ;-)
+- [ ] Just install and run! ;-)
+   - [ ] No crash whatsoever
 
 ## Initialisation
 - [ ] Enter "asdf" as url, site name and password and press enter. Get "Invalid url" error
@@ -30,9 +31,8 @@ mSupply Cloud: mSupply 7.14?
 - [ ] If OMS hasn't already synced your logs, it should say however many to push. Otherwise the progress will likely show about "2/2" under "Push" if already synced.
 - [ ] Create an outbound shipment with 1 line. The badge on "Sync" should update promptly. 
 - [ ] On Primary Server make a new master list and add 3 items. On omSupply sync. Should get "Pull Central" 4/4. (Should be at least 4, don't fret if something extra snuck, but not 50 extra.).
-- [ ] "Integrate" should also say 4/4. 
 - [ ] On Primary make a CI with 3 lines to the OMS store. Should get "Pull remote" 4/4, and "Number of records to push" up to 4-5. This for the transfer/inbound shipment made on OMS needing to be sent back to the central server on the next sync cycle.
-- [ ] "Integrate" should also say 4/4. 
+ 
 
 ## Reinitialise
 - [ ] Get an idea in your head of what data you had, perhaps from all your testing above
