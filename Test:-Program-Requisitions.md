@@ -37,6 +37,6 @@ Make sure to have the below setup/configurations on CLoud Server as they're a mu
 - [ ] After confirming the IO is sent to the supplier store
 
 ## Requisitions
-The customer requisition flow is the same as usual as [#3345](https://github.com/msupply-foundation/open-msupply/issues/3345), except that the additional columns: Program, order type and period will have the program values.
+The customer requisition flow is the same as usual as [#Requisitions](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Distribution#requisitions), except that the additional columns: Program, order type and period will have the program values.
 <img width="822" alt="image" src="https://github.com/msupply-foundation/open-msupply/assets/59193490/b6b8271e-2fb3-48de-9c75-2b5d1706b5cf">
 
