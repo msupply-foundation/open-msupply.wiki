@@ -188,6 +188,8 @@ Once in the testing sprint, filter `Done` PRs by `docs: external`, and update an
 
 3. Delete the release branch on Github.
 
+4. Delete git tags for previous release (keep tags for this release for reference)
+
 ## New Release
 
 At the start of every release:
