@@ -14,7 +14,7 @@ Links to Open mSupply test scripts:
 - [Inventory](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Inventory)
 - [Dispensary](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Dispensary)
 - [Settings](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Settings)
-- [Synchronisation](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Synchronisation)
+- [Synchronization](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Synchronisation)
 
 ## Customisations
 
