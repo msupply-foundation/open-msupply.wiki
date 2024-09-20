@@ -23,7 +23,6 @@
 - [ ] In case of no any existing patients found, opt to `Ok&Next` to proceed
 - [ ] Only after mandatory fields (NID, NUIC, name, DoB) are entered, the `Create` button is enabled which lets us save the patient
 
-
 ## Patient List
 - [ ] Click on each column header to test the sorting
    - [ ] Sorting is ascendent or descendent.
@@ -37,7 +36,7 @@
      - [ ] You are able to edit the patient details.
      - [ ] When clicking Ok the details are saved.
 
-# Supplying to a patient - Prescriptions 
+# Prescriptions 
 
 Create a new prescription:
  - [ ] Go to dispensary, 'Prescriptions'  and  click ‘+ New Prescription’ to create a new prescription. Input form for Prescription will show
@@ -52,6 +51,4 @@ Create a new prescription:
  - [ ] As soon as you add at least 1 item the status should change to 'picked', instead of 'New'. You can edit the prescription.
  - [ ] Click on 'Confirm as Verified'. The status should change to 'Verified' and you cannot edit the prescription.
 
-
-
-
+# Encounters
