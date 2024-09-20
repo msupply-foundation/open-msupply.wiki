@@ -8,6 +8,7 @@ Links to Open mSupply test scripts:
 
 ## General Modules
 
+- [Reports](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Reports)
 - [Distribution](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Distribution)
 - [Replenishment](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Replenishment)
 - [Catalogue](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Catalogue)
