@@ -186,6 +186,10 @@ Order quantity: the quantity of units that you request from your supplier
 - [ ]  This can be used to receive stock from suppliers(Supplier Invoice)
 - [ ] All received goods should be recorded in mSupply either by manually creating an Inbound Shipment or working with an Inbound Shipment that has been created automatically as a result of a stock transfer from another store in your mSupply
 
+# Outbound Returns
+
+# R&R Forms
+
 # Suppliers
 
 ## DESKTOP TESTING
