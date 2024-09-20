@@ -12,7 +12,7 @@
 - [ ] Interval seconds text field should be editable. 
 - [ ] For the time being, none of the changes can be saved unless the password is entered. If the password is not entered, the Save button is greyed out and not clickable. 
 
-# Support/Android Settings  
+# Support  
 
 ## DESKTOP TESTING
 
