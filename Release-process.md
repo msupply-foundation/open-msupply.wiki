@@ -41,7 +41,7 @@ Here's an outline of the steps to take when making a release. Think of this as y
 * [ ] Add tag `git tag vX.Y.Z`
 * [ ] Push tag `git push origin vX.Y.Z`
 * [ ] Create android build
-* [ ] Draft a new pre-release on GitHub
+* [ ] Draft a new pre-release on GitHub (make sure to link the to the issues instead of PR and remove author)
 * [ ] Edit details
 * [ ] Upload assets
 
