@@ -186,7 +186,39 @@ Order quantity: the quantity of units that you request from your supplier
 - [ ]  This can be used to receive stock from suppliers(Supplier Invoice)
 - [ ] All received goods should be recorded in mSupply either by manually creating an Inbound Shipment or working with an Inbound Shipment that has been created automatically as a result of a stock transfer from another store in your mSupply
 
-# Outbound Returns
+# Supplier Returns
+**New Supplier Return from a Shipment**
+- [ ] Go to 'Inbound shipment' and choose a shipment
+- [ ] Select a stock line from this shipment to be tested. Take notes of the batch.
+- [ ] Click on the checkbox on the right side and after selection, click on the drop down menu and select 'Return selected lines'
+- [ ] A new window will come up for you to add the 'quantity to return' 
+- [ ] Click in the button 'Next step' and a new screen will come up for you to add a Reason (if you have this set up) and a Comment.
+- [ ] Reason is a drop down field, while Comment is free text 
+- [ ] Click in the button 'OK'
+- [ ] A new Supplier Return window will come up
+- [ ] The item and quantity should match what you selected in the Outbound shipment 
+- [ ] You can add an item by clicking in the button 'Add Item'
+- [ ] The button 'More' will show you the user who created the shipment and in the related comment the reference of the Inbound shipment this return came from
+- [ ] You can change the colour of this return and add a new comment
+- [ ] The 'Delete button' is available and if you click it will ask if you want to delete this return
+- [ ] You can select the box 'Hold' to prevent the status of this return from being updated
+- [ ] You can delete item lines by selecting the checkbox on the right side and choosing the option 'Delete selected lines' in the drop down menu
+- [ ] Click 'Confirm Picked' and status should change to 'Picked'
+- [ ] Click 'Confirm Shipped' and the items will be moved to your stock
+- [ ] Go back to 'stock' 
+- [ ] The stock Quantity should be decreased via Supplier Return and new stockline should be created on by stating that and Type should have 'Supplier Return' in the ledger tab
+- [ ] Quantity should be correct as stated by the 
+
+**Create new Supplier Return manually.**
+- [ ] Go to 'Replenishment' > 'Supplier Returns'
+- [ ] Click on button `New Return` and select Supplier
+- [ ] New supplier Return will be created
+- [ ] You can add item and it will show all the available batches of that item
+- [ ] Select one of the batch and Enter the quantity to return and press `Next Step`
+- [ ] Enter Reason (If available) and comment and press `OK`
+- [ ] Update the status Confirm Picked and Shipped
+- [ ] Go back to 'stock' 
+- [ ] The increase via Inbound Return should have created a new stock line. If you check the ledger tab it should say 'inbound return'
 
 # R&R Forms
 SETUP: 
