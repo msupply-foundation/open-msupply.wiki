@@ -188,9 +188,9 @@
 - [ ] Either you can select the lines and click `Allocate placeholder lines` from `Actions` or you can open the lines individually and put in the quantity manually
 - [ ] After creating such a shipment, you will see the shipment number, along with a link to view it, in the `Related documents` section of the additional details panel on the right of the screen.
 
-# Inbound Returns
+# Customer Returns
 
-**New Inbound Return from a Shipment**
+**New Customer Return from a Shipment**
 - [ ] Go to 'Outbound shipment' and choose a shipment
 - [ ] Select a stock line from this shipment to be tested. Take notes of the batch.
 - [ ] Click on the checkbox on the right side and after selection, click on the drop down menu and select 'Process return of selected items'
@@ -198,7 +198,7 @@
 - [ ] Click in the button 'Next step' and a new screen will come up for you to add a Reason (if you have this set up) and a Comment.
 - [ ] Reason is a drop down field, while Comment is free text 
 - [ ] Click in the button 'OK'
-- [ ] A new Inbound Return window will come up
+- [ ] A new Customer Return window will come up
 - [ ] There is a warning message in the screen saying a new return was created manually
 - [ ] The item and quantity should match what you selected in the Outbound shipment 
 - [ ] You can add an item by clicking in the button 'Add Item'
@@ -210,16 +210,16 @@
 - [ ] Click 'Confirm Delivered' and status should change to 'Delivered'
 - [ ] Click 'Confirm Verified' and the items will be moved to your stock
 - [ ] Go back to 'stock' 
-- [ ] The increase via Inbound Return should have created a new stock line. If you check the ledger tab it should say 'inbound return'
+- [ ] The increase via Customer Return should have created a new stock line. If you check the ledger tab it should say 'customer return'
 
-**Create new Inbound Return **
+**Create new Customer Return **
 - [ ] Go to 'Inventory' > 'Stock'
 - [ ] Select a stock line from to be tested. Take notes of the batch.
-- [ ] Go to 'Outbound shipments' > 'Inbound Return' create a new inbound return
+- [ ] Go to 'Outbound shipments' > 'Customer Return' create a new customer return
 - [ ] Add 2 units of the item you chose to be tested 
 - [ ] Confirm the status as 'verified'
 - [ ] Go back to 'stock' 
-- [ ] The increase via Inbound Return should have created a new stock line. If you check the ledger tab it should say 'inbound return'
+- [ ] The increase via Customer Return should have created a new stock line. If you check the ledger tab it should say 'customer return'
 
 # Customers
 - [ ] In this section simply the list of visible customer is given in the omSupply store.
