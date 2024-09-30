@@ -1,40 +1,53 @@
 # Patients
-## Patient Registration
-- [ ] Go to the “Patients” menu and click the “New Patient” button in the right top corner.
 
-### Entering of basic patient information such as name or date of birth
-- [ ] A patient window open with the following fields
-   - [ ] Code - 'Generate' button works
-   - [ ] First Name
-   - [ ] Last Name
-   - [ ] DoB
-   - [ ] Gender
-   - [ ] Address
-   - [ ] Phone
+## Creating a New Patient
 
-### Search for existing similar patients to avoid duplicated patient entries
-- [ ] The `Ok&Next` button gets enabled only after you enter values in either First or Last name
-- [ ] If any existing patient matches the info as entered while creating, it should up in the `Search results` 
-- [ ] For patients found that belong to homestore(logged-in store), see the home icon
-- [ ] For patients found that belong to other store(other than logged-in store), see the download icon
-   - [ ] On downloading the patient, it'll download/fetch patient details from the server
+- [ ] Navigate to `Dispensary -> Patients` and click `New Patient` to create a new patient in your system.
+- [ ] A new window will pop up, allowing you to enter basic information
+- [ ] `First Name` and `Last Name` are compulsory - ensure the form cannot be saved unless those details are entered. The rest of the fields are optional.
+- [ ] The second step is search results: if there is already a patient in the system with similar/same details, they will be shown and available for selection.
+- [ ] If the matching patient is found and belongs to the home store (logged-in store), you will see a Home icon
+- [ ] If the matching patient is found and belongs to another store, you will see a Download icon
+- [ ] If you choose to download a patient, it'll download/fetch patient details from the server
+- [ ] In no matching patients are found, click `Ok & Next` to add a new patient to your store
+- [ ] Fill out the mandatory fields (Code, First Name and Last Name), afterwards `Create` button will be enabled and you will be able to save the patient. `Add Program`, `History` & `Print buttons` are disabled at this stage.
 
-### Entering full patient information and finalising the patient
-- [ ] In case of no any existing patients found, opt to `Ok&Next` to proceed
-- [ ] Only after mandatory fields (NID, NUIC, name, DoB) are entered, the `Create` button is enabled which lets us save the patient
+## Detailed Patient View
+
+- [ ] When clicking into a specific patient, you will see a page where you can see further details and also edit existing ones. Currently, there are 5 tabs you will be able to edit: `Details, Programs, Encounters, Contact Tracing and Vaccination Cards`.
+
+### Details
+
+- [ ] All of the fields are editable, and the `Generate` button next to the code is enabled. If you enter `Age` instead of `Date of Birth`, the field defaults to the first day of first month of the year before (e.g. if the age is 25, the D.O.B. will be defaulted to 01/01/1999). 
+
+### Programs
+
+- [ ] If you have Programs enabled in your store, you will be able to enrol patients into a program. The Add Program at the top right corner should be enabled. Click the button -> a list of available programs will pop up in a new window. If you don't see any programs available, they might not be configured for your store in mSupply -> please follow [this guide](https://docs.msupply.org.nz/items:programs) on how to get one setup.
+- [ ] Once the program is chosen, you will see a screen where you can enter the rest of the enrolment details. `Enrolment Date` and `Enrolment ID` fields should be editable.
+- [ ] Click on a `+` sign next to Patient Status History to enter new information. `Status` and `Datetime` fields are compulsory, and Comment is an optional field. Click on a `-` sign to remote the entry. 
+- [ ] Click on a `+` sign next to Patient Notes to enter a new note. Click on a `-` sign to remove the note. 
+- [ ] Once all the information is entered, you will see the program enrolment details under the tab.
+
+### Encounters
+
+- [ ] Encounters are connected to Programs, so at the moment only the enrolled patients in a store with enabled programs can have an Encounter. To add an `Encounter`, switch over to the tab and click the button in the right top corner. 
+- [ ] A new window pops up, where in the dropdown menu you need to select a program against which you want to record an Encounter. Once selected, you are able to populate `Visit Date`, `Clinician` and `Notes` fields. Only the `Visit Date` field is compulsory. 
+- [ ] Once entered and Saved, you are able to see the encounter under the tab. You are able to click on it and add some extra details and continue testing, however this will be covered in the `Encounters` testing suite. 
+
+### Contact Tracing
+
+- [ ] You are able to add `Contact Tracing` to track possible exposure of a patient. At the moment, it is only available on HIV Partner Testing, so make sure you have this program added to the store before testing. 
+- [ ] Click the `Add Contact` button on the top right corner of the screen to add a new one. In the `Type of Contact` dropdown field, select HIV Partner Testing. 
+- [ ] You will see 4 sections in front of you - Index Client Information, Family/Partner Information, Tracking Outcome and Post PNS IPV Screening. Click on each one and ensure all the fields are clickable, editable and work as expected. 
+- [ ] Once a contact has been added to mSupply, they can then be linked to patient who came into contact with them. Click `Link to Patient` to search up a patient -> you can then search up that patient by their `ID, First Name or Last Name`. Click `Unlink Patient` to choose another one or undo the action all together. 
+
+### Vaccination Cards
+
+- [ ] You are able to see a read-only view of a patient's vaccination status. Click on the tab and then on the program you want to see vaccination status of. A new window will pop up, showing a read-only view. Ensure the status and the rest of the details match the details for the same patient/program under encounters. Any changes you make to the vaccination details should be shown on this screen.
 
 ## Patient List
-- [ ] Click on each column header to test the sorting
-   - [ ] Sorting is ascendent or descendent.
-- [ ] Test the filter fields
-   - [ ] Search by First name - Find patients that have the string combination you put in their first name
-   - [ ] Search by Last name - Find patients that have the string combination you put in their last name
-   - [ ] Search by id - Find patients that have the string combination you put in the National ID or NUIC 
-   - [ ] Try multiple fields search, each value you put in a field should combine to reduce your selection     
- - [ ] Double click on a patient to see it's information
-     - [ ] You should see it's information
-     - [ ] You are able to edit the patient details.
-     - [ ] When clicking Ok the details are saved.
+- [ ] Make sure sorting works on each column, it should be either ascending or descending.
+- [ ] Make sure the Filtering works, e.g. try and search by First Name, Last Name, Program Enrolments etc. Use multiple filters, make sure the filter fields are aligned nicely even when selecting multiple ones.
 
 # Prescriptions 
 
