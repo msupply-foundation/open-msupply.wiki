@@ -44,6 +44,7 @@ Here's an outline of the steps to take when making a release. Think of this as y
 * [ ] Draft a new pre-release on GitHub (make sure to link the to the issues instead of PR and remove author. Features should link to `epics` and have a small description next to them describing what the feature is)
 * [ ] Edit details
 * [ ] Upload assets
+* [ ] Create a new milestone for the next RC
 
 ### Release
 
@@ -88,7 +89,10 @@ We create the release candidate branch after PR merge deadline.
    $ git push --set-upstream release-vX.Y.Z
    ```
 
+
 1. Create a new milestone `vX.Y.Z-RCx` (Replace with next RC version for history) and move all the uncompleted issues for version into this milestone so testers know which bugs have been fixed with what version in their tester board. From here, any bug fixes as a result of QA will go into the release branch
+
+1. Move any incomplete issues (that aren't to be fixed in the RCs) into the Carryover milestone to be re-triaged
 
 1. When the code is ready to release, navigate to the project on
    [Github](www.github.com) and open a pull request with the following branch
