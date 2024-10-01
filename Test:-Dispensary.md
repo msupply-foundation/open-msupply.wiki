@@ -36,9 +36,9 @@
 
 ### Contact Tracing
 
-- [ ] You are able to add `Contact Tracing` to track possible exposure of a patient. At the moment, it is only available on HIV Partner Testing, so make sure you have this program added to the store before testing. 
+- [ ] You are able to add `Contact Tracing` to track possible exposure of a patient. You will need to have an additional setup: `hiv_index_partner_testing.json` and `hiv_index_partner_testing_ui_schema.json`. Contact tracing needs to be linked to the same Master List as you are using to test Programs and Encounters, and the patient needs to be enrolled into that program. 
 - [ ] Click the `Add Contact` button on the top right corner of the screen to add a new one. In the `Type of Contact` dropdown field, select HIV Partner Testing. 
-- [ ] You will see 4 sections in front of you - Index Client Information, Family/Partner Information, Tracking Outcome and Post PNS IPV Screening. Click on each one and ensure all the fields are clickable, editable and work as expected. 
+- [ ] You will see 4 sections in front of you - `Index Client Information, Family/Partner Information, Tracking Outcome` and `Post PNS IPV Screening`. Click on each one and ensure all the fields are clickable, editable and work as expected. 
 - [ ] Once a contact has been added to mSupply, they can then be linked to patient who came into contact with them. Click `Link to Patient` to search up a patient -> you can then search up that patient by their `ID, First Name or Last Name`. Click `Unlink Patient` to choose another one or undo the action all together. 
 
 ### Vaccination Cards
