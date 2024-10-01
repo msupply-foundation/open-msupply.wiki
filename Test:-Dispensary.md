@@ -40,7 +40,7 @@
 - [ ] Click the `Add Contact` button on the top right corner of the screen to add a new one. In the `Type of Contact` dropdown field, select your Program. This will bring you to a new window, designed for HIV Contact Tracing.
 - [ ] You will see 4 sections in front of you - `Index Client Information, Family/Partner Information, Tracking Outcome` and `Post PNS IPV Screening`. Click on each one and ensure all the fields are clickable, editable and work as expected. 
 - [ ] Once a contact has been added to mSupply, they can then be linked to patient who came into contact with them. Click `Link to Patient` to search up a patient -> you can then search up that patient by their `ID, First Name or Last Name`. Click `Unlink Patient` to choose another one or undo the action all together. 
-- [ ] When you navigate back to Dispensary -> Patient -> the patient you were testing on just now, then under the Contact Tracing tab you will be able to see the changes. Ensure all the details match the ones you entered, e.g. contact's gender, relationship, age etc.
+- [ ] When you navigate back to `Dispensary -> Patient -> the patient` you were testing on just now, then under the `Contact Tracing` tab you will be able to see the changes. Ensure all the details match the ones you entered, e.g. contact's gender, relationship, age etc.
 
 ### Vaccination Cards
 
