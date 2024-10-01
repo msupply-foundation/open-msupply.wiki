@@ -76,21 +76,21 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Check the ledger tab. Because the prescription was deleted, the ledger line is erased.
 - [ ] After deleting the 'picked' prescription, the quantity goes back to the initial point.
 
-**Change via Inbound Return**
+**Change via Customer Return**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
-- [ ] Go to Outbound shipments and create a new inbound return
+- [ ] Go to Outbound shipments and create a new Customer return
 - [ ] Add 2 units of the item you chose to be tested 
 - [ ] Confirm the status as 'verified'
 - [ ] Go back to 'stock' 
-- [ ] The increase via Inbound Return should have created a new stock line. If you check the ledger tab it should say 'inbound return'
+- [ ] The increase via Customer Return should have created a new stock line. If you check the ledger tab it should say 'inbound return'
 
-**Change via Outbound Return**
+**Change via Supplier Return**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
-- [ ] Go to Inbound shipments and create a new outbound return
+- [ ] Go to Inbound shipments and create a new Supplier return
 - [ ] Add 2 units of the item you chose to be tested 
 - [ ] Confirm the status as 'verified'
 - [ ] Go back to 'stock' 
-- [ ] The decrease via Outbound Return should have created a new stock line. If you check the ledger tab it should say 'outbound return'
+- [ ] The decrease via Supplier Return should have created a new stock line. If you check the ledger tab it should say 'outbound return'
 
 **Change via Repack all packs from 1 specific item line**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
