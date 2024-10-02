@@ -82,7 +82,7 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Add 2 units of the item you chose to be tested 
 - [ ] Confirm the status as 'verified'
 - [ ] Go back to 'stock' 
-- [ ] The increase via Customer Return should have created a new stock line. If you check the ledger tab it should say 'inbound return'
+- [ ] The increase via Customer Return should have created a new stock line. If you check the ledger tab it should say 'Customer return'
 
 **Change via Supplier Return**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
@@ -90,7 +90,7 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Add 2 units of the item you chose to be tested 
 - [ ] Confirm the status as 'verified'
 - [ ] Go back to 'stock' 
-- [ ] The decrease via Supplier Return should have created a new stock line. If you check the ledger tab it should say 'outbound return'
+- [ ] The decrease via Supplier Return should have created a new stock line. If you check the ledger tab it should say 'Supplier return'
 
 **Change via Repack all packs from 1 specific item line**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
