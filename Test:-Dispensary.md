@@ -66,3 +66,29 @@ Create a new prescription:
  - [ ] Click on 'Confirm as Verified'. The status should change to 'Verified' and you cannot edit the prescription.
 
 # Encounters
+
+### Adding an Encounter
+
+- [ ] To add an encounter, navigate to `Dispensary -> Patients` and select a patient you would like to add an encounter for
+- [ ] At the moment, `Encounters` are related to `Programs`, so to add an Encounter, your patient needs to be enrolled into any programs configured for your store. 
+- [ ] If the patient is not enrolled, the button to add an encounter should be disabled and the `Encounters` tab should be blank.
+- [ ] A window will appear, allowing you to add basic information about the encounter - the dropdown fields should be clickable, allowing you to choose an encounter and a clinician. Visit date is a compulsory field, and notes are optional. Once entered, click `Save`. 
+- [ ] This will create a new entry under `Encounters` tab. Click on a newly created entry to edit further details.
+
+### Detailed View
+
+- [ ] In a more detailed view, you can edit more fields and see the Vaccination course as well as set the Encounter type. Working from the top of the page, you are able to edit the `Visit Date, Clinician, Status, Start and End times`. Patient's Names, Program and Date of Birth are uneditable.
+- [ ] In the top right corner, you will see different statuses of the Encounter
+     - [ ] `Encounter Scheduled`: Status = Pending and the time of the encounter is in the past
+     - [ ] `Encounter Missed: Status` = Pending and the time of the encounter is in the past
+- [ ] You are able to delete an Encounter, and by clicking `More` you can see extra details. 
+- [ ] If you update `Visit Date`, make sure it is updated in the side menu too. Under `Previous Encounters`, you are able to view patient's previous visits. Create a new one or delete a previous one and make sure it is reflected in the side menu. 
+
+### Vaccinations
+
+- [ ] You should see a Vaccine course in front of you, with different doses that need to be administered to the patient. 
+- [ ] Click on any of them to see the detailed view and fill out the rest of the information. 
+- [ ] Under Facility, you can choose either the store you logged into or you can choose `Other`. If Other selected, you will see a message _'Stock Transactions are not recorded for vaccinations given in other facilities'_.
+- [ ] You are able to select Clinician and choose a Date. If Vaccine is given, you are able to select Vaccine item, Batch and leave a comment. If Vaccine is not given, you are able to leave a reason and a comment. 
+- [ ] You then should see the details updated on the main screen - make sure the information showing is the one you entered eg. the status is correct, the facility showing is correct, etc.
+- [ ] If you allocate a vaccine, the stock for it should go down - make sure to check the stock level and the item's Ledger.
