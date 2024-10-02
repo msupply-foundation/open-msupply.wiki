@@ -53,7 +53,8 @@
 
 # Docs
 
-- [ ] Clicking on 'Docs' should bring up a new window, where omSupply documentation is available for reading. 
+- [ ] Clicking on 'Docs' should bring up a new window, where omSupply documentation is available for reading.
+- [ ] Docs should be for the specific area where you are in omSupply, for example if you are in 'Patients' and then click on Docs from that module, it will bring you to documentation for Patients and not the general landing page.
 
 # Synchronisation
 
