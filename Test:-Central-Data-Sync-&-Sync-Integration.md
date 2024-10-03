@@ -42,13 +42,13 @@
 
 
 ## Sync Integration: Open mSupply <-> Legacy mSupply Mobile
-### Ordering and Inbound Shipment (Ordering from openmSupply to mSupply Mobile)
-- [ ] OMS Internal order -> Mobile requisition generated and all lines show correctly
+### Ordering and Inbound Shipment (Ordering stock from a mobile store using Open-mSupply)
+- [ ] On OMS create Internal order -> Mobile requisition generated and all lines show correctly
 - [ ] Mobile enter some values into requisition and finalise: will create CI automatically in Mobile.
 - [ ] OMS generates inbound shipment with all lines and shows status is "Shipped"
 
-### Requisitions and Outbound Shipments (Ordering stock from an openmSupply store using mobile)
-- [ ] Mobile Supplier Requistion -> OMS requisition generated with correct lines
+### Requisitions and Outbound Shipments (Ordering stock from an Open-mSupply store using mobile)
+- [ ] On Mobile create Supplier Requisition -> OMS requisition generated with correct lines
 - [ ] OMS requisition enter in values and create shipment
 - [ ] OMS shipment "Confirm Allocated"
 - [ ] OMS shipment "Confirm Picked"
