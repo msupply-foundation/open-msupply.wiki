@@ -47,8 +47,8 @@
 - [ ] Mobile enter some values into requisition and finalise: will create CI automatically in Mobile.
 - [ ] OMS generates inbound shipment with all lines and shows status is "Shipped"
 
-### Requisitions and Outbound Shipments (Ordering from mSupply Mobile to openmSupply)
-- [ ] Mobile Internal Order -> OMS requisition generated with correct lines
+### Requisitions and Outbound Shipments (Ordering stock from an openmSupply store using mobile)
+- [ ] Mobile Supplier Requistion -> OMS requisition generated with correct lines
 - [ ] OMS requisition enter in values and create shipment
 - [ ] OMS shipment "Confirm Allocated"
 - [ ] OMS shipment "Confirm Picked"
