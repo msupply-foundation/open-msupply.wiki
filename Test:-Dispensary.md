@@ -64,6 +64,31 @@ Create a new prescription:
  - [ ] Delete the whole prescription. The record should be erased.
  - [ ] As soon as you add at least 1 item the status should change to 'picked', instead of 'New'. You can edit the prescription.
  - [ ] Click on 'Confirm as Verified'. The status should change to 'Verified' and you cannot edit the prescription.
+- [ ] You will see a field next to Patient and Clinician, which says **Date** -> this is functionality to backdate prescriptions. Add one or more items to the prescription -> at this point we are going to start playing around with the field and making sure the changes are reflected in the Ledger. 
+- [ ] When clicked on the field, you should be able to choose the date in the past, but not in the future. Choose the date and click `Ok` -> you just backdated the prescription. 
+- [ ] To make QA easier, find an item which has a few stock movements on different dates. Here is a hypothetical product to make scenarios easier: 
+
+> Injection
+> 22/02/2024: **50**
+> 07/03/2024: **-10**
+> 15/03/2024: **-20**
+> 21/03/2024: **-10**
+> 22/03/2024: **+50**
+> Total on hand (at the moment): **60**
+
+The logic is to allow the users to backdate prescriptions without messing up the actions that were done afterwards. For example, let's say on 23d of February you had 60 items in stock. But 50 items were dispensed through time up until today, so actually you only have 10 items available to dispense. So if you were backdate the prescription to 23d of February, the system should only allow you to dispense 10 items and not 60.
+
+- [ ] Issuing 60 today should be allowed by the system ✅ 
+- [ ] Issuing 60 on 23d of February should not be allowed by the system 🚫 (because 50 items get dispensed through time until today's date, so in reality you only have 10 items to dispense). The system should give you an error and reset the date to today.
+- [ ] Issuing 10 on 23d of February should be allowed by the system ✅ 
+- [ ] Issuing 60 on 23d of March should be allowed by the system ✅ 
+- [ ] Issuing 61+ packs should not be allowed, in the past or now 🚫 (because it's more than you ever have in stock)
+- [ ] If you try and add another item to the prescription, and the stock for it is not available on the date you set previously, the system should give you an error and not allow to add 🚫
+
+### Ledger
+
+- [ ] Prescription is **New/Picked**: creating a Prescription and adding an item to it will be reflected in the Ledger as `Type: Prescription`
+- [ ] Prescription is **Verified**: stays the same as above - reflected in the Ledger as `Type: Prescription`
 
 # Encounters
 
