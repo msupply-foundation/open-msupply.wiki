@@ -117,3 +117,14 @@ The logic is to allow the users to backdate prescriptions without messing up the
 - [ ] You are able to select Clinician and choose a Date. If Vaccine is given, you are able to select Vaccine item, Batch and leave a comment. If Vaccine is not given, you are able to leave a reason and a comment. 
 - [ ] You then should see the details updated on the main screen - make sure the information showing is the one you entered eg. the status is correct, the facility showing is correct, etc.
 - [ ] If you allocate a vaccine, the stock for it should go down - make sure to check the stock level and the item's Ledger.
+- [ ] You can create new vaccinations for an "other" facility. In this case, if you select `Given`, you **cannot** select a batch
+- [ ] You can also create for a date in the past. In this case, if you select `Given`, you are asked whether or not to create a stock transaction. If you leave the toggle **OFF**, no prescription is created when you press save.
+- [ ] You can edit existing vaccinations
+    - [ ] You will be asked if you want to update/revert existing transactions 
+      - [ ] `Given -> Not Given` (if you toggle ON revert transaction) should create customer return
+      - [ ] `Given (but changing batch)` should create customer return for old batch and new prescription
+      - [ ] `Not Given -> Given` should create prescription
+      - [ ] If you leave the toggle off, no invoices should be created!
+- [ ] Suggested date in the card should match the LATTER of
+  - Last dose date + min interval (defined one the vaccine course dose)
+  - The date at which the patient reaches the min age (defined on the vaccine course dose)
