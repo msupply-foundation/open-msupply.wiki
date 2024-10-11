@@ -34,8 +34,7 @@
 - [ ] OMS shipment "Confirm Allocated"
 - [ ] OMS shipment "Confirm Picked"
 - [ ] OMS shipment "Confirm Shipped"
-- [ ] Desktop supplier invoice confirm
-- [ ] OMS shipment "Delivered"
+- [ ] Desktop supplier invoice status is nw
 - [ ] Desktop supplier invoice finalise
 - [ ] OMS shipment "Verified"
 - [ ] OMS requisition finalise
