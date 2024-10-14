@@ -227,7 +227,7 @@ Order quantity: the quantity of units that you request from your supplier
 - [ ] Enter Reason (If available) and comment and press `OK`
 - [ ] Update the status Confirm Picked and Shipped
 - [ ] Go back to 'stock' 
-- [ ] The increase via Inbound Return should have created a new stock line. If you check the ledger tab it should say 'inbound return'
+- [ ] The decrease via Supplier Return should have an effect in the stock line. If you check the ledger tab it should say 'supplier return'. If you returned all the quantity for that stock line, the line will disappear.
 
 # R&R Forms
 SETUP: 
