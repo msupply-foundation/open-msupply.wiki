@@ -95,7 +95,7 @@
 
 - [ ] Navigate to the Replenishment menu -> Internal Orders
 - [ ] You will see a list of all existing Internal Orders
-- [ ] You can use the `Search by comment`  field to filter the list by the comments of the Internal Orders
+- [ ] You can use the filters to search by 'name'  or 'status'
 - [ ] You can sort the list using the column headers.
 - [ ] Tap the column header of the column that you want to sort. The column is sorted in ascending order.
 - [ ] Tap the column header again and column will be sorted in the opposite order.
