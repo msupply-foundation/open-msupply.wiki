@@ -4,8 +4,17 @@
 - [ ] Go to the Replenishment menu in the navigation panel
 - [ ] Click on Inbound Shipment
 - [ ] First thing you see is a list of existing Inbound Shipments.
-- [ ] The Inbound Shipments list is divided into these 7 columns
-![Screenshot 2023-11-16 at 3 09 11 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/fdc50d6d-76f0-4dd5-a757-72056fa41b4b)
+- [ ] The Inbound Shipments list is divided into 8 columns:
+
+*  Name
+* Status
+* Number
+* Created
+* Delivered
+* Comment
+* Reference
+* Total
+
 - [ ] The list can display a fixed number of shipments per page. On the bottom left corner, you can see how many shipments are currently displayed on your screen.
 ![Screenshot 2023-11-16 at 3 21 46 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/36b3e9db-1cb4-438f-887e-4d07d76b93a2)
 - [ ] If you have more shipments than the current limit, you can navigate to the other pages by clicking on the page number or using the right of left arrows (bottom right corner).
