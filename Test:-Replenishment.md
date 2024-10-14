@@ -106,8 +106,8 @@
 - [ ] A new window opens, inviting you to select a supplier
 - [ ] Select a Supplier by pressing on their name. 
 ![Screenshot 2023-11-16 at 11 28 26 am](https://github.com/msupply-foundation/open-msupply/assets/115983430/1dddf5b5-f4e9-480c-a0c7-5665cb0216c2)
-- [ ] Select a Supplier by pressing on their name and you will see a window like this:
-![Screenshot 2023-11-16 at 11 39 09 am](https://github.com/msupply-foundation/open-msupply/assets/115983430/eb43be72-550e-4b27-8c4f-e7301185f517)
+- [ ] Select a Supplier by pressing on their name and a new window will show up with Supplier Name, Reference, and buttons to add items/Print/More
+
 
 ### Defining Maximum Month of Stock (Maximum MOS)
 
