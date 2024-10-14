@@ -109,7 +109,7 @@
 - [ ] Select a Supplier by pressing on their name and a new window will show up with Supplier Name, Reference, and buttons to add items/Print/More
 
 
- Defining Maximum Month of Stock (Maximum MOS) IF this is not Set up by Store Preferences
+ Defining Maximum Month of Stock (Maximum MOS) IF this is not a Program Requisition
 
 - [ ] Defining the Maximum MOS (Month of Stock) is critical to the calculation of the Suggested Quantity and you can change it
 - [ ] This can be done before or after adding items to your order
