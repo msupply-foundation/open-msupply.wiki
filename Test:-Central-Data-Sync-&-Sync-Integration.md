@@ -35,14 +35,14 @@
 - [ ] Open mSupply shipment is now `Verified`.
 - [ ] Open mSupply requisition is now `Finalised`.
 
-## Sync Integration: Open mSupply <-> Legacy mSupply Mobile
+# Sync Integration: Open mSupply <-> Legacy mSupply Mobile
 
-### Ordering and Inbound Shipment (Ordering stock from an mSupply Mobile store using Open mSupply)
+## Ordering and Inbound Shipment (Ordering stock from an mSupply Mobile store using Open mSupply)
 - [ ] In Open mSupply create an `Internal order` -> mSupply Mobile requisition generated and all lines show correctly
 - [ ] mSupply Mobile enter some values into requisition and finalise: will create CI automatically in Mobile.
 - [ ] Open mSupply generates inbound shipment with all lines and shows status is "Shipped"
 
-### Requisitions and Outbound Shipments (Ordering stock from an Open mSupply store using mSupply Mobile)
+## Requisitions and Outbound Shipments (Ordering stock from an Open mSupply store using mSupply Mobile)
 - [ ] In mSupply Mobile create `Supplier Requisition` -> OMS requisition generated with correct lines
 - [ ] Open mSupply requisition enter in values and create shipment
 - [ ] Open mSupply shipment "Confirm Allocated"
