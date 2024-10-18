@@ -13,9 +13,9 @@
 - [ ] Remove visibility of that facility from your current store. That facility should no longer be visible to your current store.
 - [ ] Modify that facility name, for example change its name. The modified details must appear updated in your current store.
 
-# Sync Integration with Legacy mSupply
+# Sync Integration: Open mSupply <-> Legacy mSupply Desktop
 
-## Sync Integration: Open mSupply <-> Legacy mSupply Desktop
+## Open mSupply -> mSupply Desktop
 
 ### Ordering and Inbound Shipment (Ordering from Open mSupply to mSupply Desktop)
 - [ ] OMS: plcaes an Internal order. This appears in Desktop as a requisition. Check all information appears correctly.
@@ -23,6 +23,8 @@
 - [ ] This generates an inbound shipment in Open mSupply with all lines and status is now showing as "Picked".
 - [ ] Desktop can now finalise the shipment.
 - [ ] Open mSupply now shows status as "Shipped".
+
+## mSupply Desktop -> Open mSupply
 
 ### Requisitions and Outbound Shipments (Ordering from mSupply Desktop to Open mSupply)
 - [ ] Desktop: places an `Internal Order` -> Open mSupply receives a requisition. Check all lines are shown correctly.
@@ -37,12 +39,16 @@
 
 # Sync Integration: Open mSupply <-> Legacy mSupply Mobile
 
-## Ordering and Inbound Shipment (Ordering stock from an mSupply Mobile store using Open mSupply)
+## Open mSupply -> mSupply Mobile
+
+### Ordering and Inbound Shipment (Ordering stock from an mSupply Mobile store using Open mSupply)
 - [ ] In Open mSupply create an `Internal order` -> mSupply Mobile requisition generated and all lines show correctly
 - [ ] mSupply Mobile enter some values into requisition and finalise: will create CI automatically in Mobile.
 - [ ] Open mSupply generates inbound shipment with all lines and shows status is "Shipped"
 
-## Requisitions and Outbound Shipments (Ordering stock from an Open mSupply store using mSupply Mobile)
+## mSupply Mobile -> Open mSupply
+
+### Requisitions and Outbound Shipments (Ordering stock from an Open mSupply store using mSupply Mobile)
 - [ ] In mSupply Mobile create `Supplier Requisition` -> OMS requisition generated with correct lines
 - [ ] Open mSupply requisition enter in values and create shipment
 - [ ] Open mSupply shipment "Confirm Allocated"
