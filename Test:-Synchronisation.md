@@ -1,12 +1,7 @@
 # Synchronisation Tests
 
-## Test environment
-Device: [Android Lenovo-X505X>]. 
-OMS server mode: [server exe? standalone?]
-OMS client mode: [browser? desktop-client?]
-mSupply Cloud: mSupply 7.14?
-
 ## Installations
+
 ### Installation Android
 - [ ] Install app. Starts.
 - [ ] Welcome screen with buttons to choose either "Client" or "Server"
@@ -33,7 +28,6 @@ mSupply Cloud: mSupply 7.14?
 - [ ] On Primary Server make a new master list and add 3 items. On omSupply sync. Should get "Pull Central" 4/4. (Should be at least 4, don't fret if something extra snuck, but not 50 extra.).
 - [ ] On Primary make a CI with 3 lines to the OMS store. Should get "Pull remote" 4/4, and "Number of records to push" up to 4-5. This for the transfer/inbound shipment made on OMS needing to be sent back to the central server on the next sync cycle.
  
-
 ## Reinitialise
 - [ ] Get an idea in your head of what data you had, perhaps from all your testing above
 - [ ] Clear app data and restart app
@@ -48,4 +42,3 @@ mSupply Cloud: mSupply 7.14?
 - [ ] Login
 - [ ] Logins should be smooth. No errors after version-upgrade
 - [ ] All the previous data is all maintained well
-
