@@ -114,3 +114,46 @@ impl From<RecordRow> for RecordNode {
 
 ```
 
+## Prefer using Diesel table modules over DSL
+
+Diesel's [getting started page](https://diesel.rs/guides/getting-started) has this to say:
+
+>The use self::schema::posts::dsl::* line imports a bunch of aliases so that we can say `posts` instead of `posts::table`, and `published` instead of `posts::published`. It’s useful when we’re only dealing with a single table, but that’s not always what we want. It’s always important to keep imports to `schema::table::dsl::*` inside of the current function to prevent polluting the module namespace.
+
+TL;DR: Use DSL for convenience if just working with one table in a function. Import the DSL local to functions rather than pollute the namespace of the whole module file.
+
+Our experience has been that polluting the namespace is more trouble than it's worth, and it frequently conflicts as field names are often close to our variable naming. For instance when working near something like `requisition_line::stock_on_hand` it is appealing to have a local variable named `stock_on_hand`. If you've imported the DSL, it'll include `requisition_line::stock_on_hand` as just `stock_on_hand`, there will be a name space conflict when you make a variable called `stock_on_hand` with cryptic messaging. The pollution is hidden behind the `*` wildcard so it's not always intuitive what's happening.
+
+## Don't alias Diesel DSLs
+
+An early pattern in the codebase was to alias DSLs to get access to table definitions. The table modules already give access to all the fields in a more concise way, so we should prefer just using them directly:
+
+```rust
+db_diesel::{
+  master_list_name_join::master_list_name_join::dsl as master_list_name_join_dsl,
+  name_link_row::name_link::dsl as name_link_dsl,
+  //...
+}  
+//...
+NameRepository::create_filtered_query(store_id.to_string(), Some(name_filter))
+  .inner_join(
+    master_list_name_join_dsl::master_list_name_join
+      .on(master_list_name_join_dsl::name_link_id.eq(name_link_dsl::id)),
+```
+
+Can be:
+
+```rust
+db_diesel::{
+  master_list_name_join::master_list_name_join,
+  name_link_row::name_link,
+  //...
+}  
+//...
+NameRepository::create_filtered_query(store_id.to_string(), Some(name_filter))
+  .inner_join(
+    master_list_name_join::table
+      .on(master_list_name_join::name_link_id.eq(name_link::id)),
+```
+
+
