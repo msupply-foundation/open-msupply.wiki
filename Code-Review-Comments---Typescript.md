@@ -3,7 +3,7 @@
 Translations are now being translated in the `common` translation file.
 
 We're using [react-i18next](https://react.i18next.com/) for localisations. 
-Collections of translatable items are grouped into namespaces so that we can reduce bundle sizes and keep files contained to specific areas. The namespace files are json files - kept separate from the main bundles and downloaded on demand. These are also cached locally in the browser.
+Collections of translatable items are grouped into namespaces so that we can reduce bundle sizes and keep files contained to specific areas. 
 
 ## useTranslation() with plurals
 When translating strings, it's common to need a singular and plural option.
