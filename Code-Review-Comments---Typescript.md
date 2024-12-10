@@ -1,30 +1,9 @@
-## useTranslation() doesn't need to include common
+## useTranslation()
 
-When using the useTranslation() webhook, you don't need to include the `common` translation file as it is included by default.
-
-Prefer
-
-`const t = useTranslation('distribution');`
-
-Rather than
-
-`const t = useTranslation(['distribution','common']);`
-
-## useTranslation() with multiple translation files (namespaces)
+Translations are now being translated in the `common` translation file.
 
 We're using [react-i18next](https://react.i18next.com/) for localisations. 
 Collections of translatable items are grouped into namespaces so that we can reduce bundle sizes and keep files contained to specific areas. The namespace files are json files - kept separate from the main bundles and downloaded on demand. These are also cached locally in the browser.
-
-When using translations in your code, if you specify multiple name spaces, only first one will to be used by default.
-```
-const t = useTranslation(['distribution', 'app']);
-t('button.add-item'); // This will use the distribution.json translation
-t('button.open-the-menu', { ns: 'app' }); // This will use the app.json translation
-```
-
-the `common` namespace is always included as a fallback option, so you do not need to specify it as a namespace
-`const t = useTranslation();`
-
 
 ## useTranslation() with plurals
 When translating strings, it's common to need a singular and plural option.
