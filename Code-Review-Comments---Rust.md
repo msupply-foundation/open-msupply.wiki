@@ -157,7 +157,7 @@ NameRepository::create_filtered_query(store_id.to_string(), Some(name_filter))
 ```
 
 ## Diesel Field Orders
-The field order in your struct must match the column order in your database table when using `#[derive(Queryable)]`. If the order is inconsistent, it can result in data being assigned to the wrong fields, causing unexpected behavior such as swapped or incorrect values.
+The field order in your struct must match the column order in your database table when using [#[derive(Queryable)]](https://diesel.rs/guides/getting-started.html#:~:text=A%20Note%20on%20Field%20Order). If the order is inconsistent, it can result in data being assigned to the wrong fields, causing unexpected behavior such as swapped or incorrect values.
 
 To prevent this, ensure that the fields in your struct are defined in the exact same order as the columns in your table. Maintaining this alignment is crucial for reliable data mapping and consistent query results.
 
