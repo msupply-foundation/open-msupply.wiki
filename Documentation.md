@@ -29,9 +29,22 @@ Example:
 
 ![Screenshot 2024-05-15 at 9 22 10 AM](https://github.com/msupply-foundation/open-msupply/assets/9192912/25feb6d4-012a-4419-ac6b-f6e443635993)
 
+e.g.
+
+```
+<div class="imagetitle">
+In the below example, there is the picture of a cat
+</div>
+
+![Random cat picture](/docs/catalogue/images/cat.png)
+```
+
 6. When inserting images, we prefer the syntax `![Image description](/docs/catalogue/images/image_name.png)`. You may need to use the `<img/>` tag when adding images to `<div/>` elements, such as notes, don't use them elsewhere though.
-1. Use simple language, and think carefully about how ambiguous the wording can be. Check your assumptions and tend toward being more descriptive than you might otherwise when explaining things.
-1. When writing bullet lists, these should be terminated with full stop if the line consists of multiple sentences, and not have a full stop if consisting of a single sentence
+7. Use simple language, and think carefully about how ambiguous the wording can be. Check your assumptions and tend toward being more descriptive than you might otherwise when explaining things.
+8. When writing bullet lists, these should be terminated with full stop if the line consists of multiple sentences, and not have a full stop if consisting of a single sentence
+9. Don't use gifs! The documentation is currently littered with gifs which have a huge file size, making the overall bundle of docs too big to include as offline docs. We would like to reduce the bundle size. We are also trying to produce a PDF version of the documentation and gifs are not supported.
+10. Please take screenshots of a remote site, and not the Open mSupply central server - unless explicitly describing central server functionality of course! Most users are using the remote site, and it is confusing having the screen appear differently to your screen in the documentation imagery.
+11. When annotating images with arrows or circle highlights, use the orange colour (#F09837) (side note: I see a lot of different variations here.. this is the most common) and a thick line (3rd from bottom in the preview markup tool)
 
 
 ## Internal Documentation
