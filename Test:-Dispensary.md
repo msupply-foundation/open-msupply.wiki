@@ -87,6 +87,8 @@ The logic is to allow the users to backdate prescriptions without messing up the
 
 Make sure to test not only recently created prescriptions (e.g. if you create one on the day you are testing), but also repeat the actions for prescriptions that have been created previously and have been in the system for a few days/weeks. 
 
+- [ ] Should not be able to edit a finalised prescription
+
 ### Ledger
 
 - [ ] Prescription is **New/Picked**: creating a Prescription and adding an item to it will be reflected in the Ledger as `Type: Prescription`
