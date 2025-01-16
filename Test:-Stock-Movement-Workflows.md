@@ -14,7 +14,7 @@
 
 <img width="1360" alt="Screenshot 2024-06-13 at 11 45 12 AM" src="https://github.com/msupply-foundation/open-msupply/assets/153777484/2defc132-c74c-4a3f-8499-8cfe2152fd95">
 
-# Inventory Adjustments / Item ledger
+# Inventory Adjustments / Item Ledger
 
 **Change via stocktake**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
@@ -51,18 +51,17 @@
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to 'Outbound shipments' and create a new shipment.
 - [ ] Add 2 units of the item you chose to be tested 
-- [ ] Confirm the shipment as 'Shipped'
+- [ ] Confirm the shipment as `Picked`
 - [ ] Go back to 'stock' and click on the stock line selected to be tested
-- [ ] Check the ledger tab. The increase via stocktake should have created a new ledger line
+- [ ] Check the ledger tab. The decrease via outbound shipment should have created a new ledger line. Check the details to make sure they match.
 
 **Change via Inbound Shipment**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to 'Inbound shipments' and create a new shipment.
 - [ ] Add 2 units of the item you chose to be tested 
-- [ ] Confirm the shipment as 'delivered'
-- [ ] Confirm the shipment as 'verified'
+- [ ] Confirm the shipment as `Delivered`
 - [ ] Go back to 'stock' and click on the stock line selected to be tested
-- [ ] Check the ledger tab. The increase via stocktake should have created a new ledger line
+- [ ] Check the ledger tab. The increase via Inbound Shipment should have created a new ledger line. Check the details to make sure they match.
 
 **Change via Dispensing**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
@@ -80,7 +79,7 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to Outbound shipments and create a new Customer return
 - [ ] Add 2 units of the item you chose to be tested 
-- [ ] Confirm the status as 'verified'
+- [ ] Confirm the status as `Verified`
 - [ ] Go back to 'stock' 
 - [ ] The increase via Customer Return should have created a new stock line. If you check the ledger tab it should say 'Customer return'
 
@@ -88,7 +87,7 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to Inbound shipments and create a new Supplier return
 - [ ] Add 2 units of the item you chose to be tested 
-- [ ] Confirm the status as 'verified'
+- [ ] Confirm the status as `Picked`
 - [ ] Go back to 'stock' 
 - [ ] The decrease via Supplier Return should have created a new stock line. If you check the ledger tab it should say 'Supplier return'
 
