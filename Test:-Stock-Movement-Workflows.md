@@ -126,19 +126,19 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] `Confirm Picked` -> the item quantity under `Catalogue -> Items` stays the same, and `Inventory -> View Stock` quantity has now changed. `Ledger` will be updated with the Outbound Shipment's details and the quantity will be displayed as something like '-20'.
 - [ ] `Confirm Shipped/Delivered/Verified` do not have any further changes on the stock levels.
 
-# Inbound Returns
+# Customer Returns
 
-- [ ] Start off by creating a new **Inbound Return**.
-- [ ] When selecting an item returning, enter the quantity that is being returned to the store -> `Inbound Return` is sitting as `New`. At this stage, both `Catalogue -> Items` and `Inventory -> View Stock` quantities are unchanged. `Ledger` does not have any updates. 
-- [ ] `Confirm Delivered` -> `Catalogue -> Items` quantity is updated to include the returned quantity, and `Inventory -> View Stock` will now have a new extra line for the returned quantity. `Ledger` for that entry is updated with the quantity being added and `Type Inbound Return`.
-- [ ] `Confirm Verified` does not have any further changes on the stock levels.
+- [x] Start off by creating a new **Customer Return**.
+- [x] When selecting an item returning, enter the quantity that is being returned to the store -> `Customer Return` is sitting as `New`. At this stage, both `Catalogue -> Items` and `Inventory -> View Stock` quantities are unchanged. `Ledger` does not have any updates. 
+- [x] `Confirm Delivered` -> `Catalogue -> Items` quantity is updated to include the returned quantity, and `Inventory -> View Stock` will now have a new extra line for the returned quantity. `Ledger` for that entry is updated with the quantity being added and `Type Customer Return`.
+- [x] `Confirm Verified` does not have any further changes on the stock levels.
 
-# Outbound Returns
+# Supplier Returns
 
-- [ ] Start off by creating a new **Outbound Return**.
-- [ ] When selecting an item to return, enter the quantity that is going to be returned -> `Outbound Return` is sitting as `New`. At this stage, `Catalogue -> Items` quantity is unchanged and `Inventory -> View Stock` quantity is unchanged. `Ledger` does not have any updates. 
-- [ ] `Confirm Picked` -> `Catalogue -> Items` quantity is updated to exclude the returning quantity, and `Inventory -> View Stock` quantity has also changed. `Ledger` will be updated with the Outbound Shipment's details and the quantity.
-- [ ] `Confirm Shipped/Delivered/Verified` do not have any further changes on the stock levels.
+- [x] Start off by creating a new **Supplier Return**.
+- [x] When selecting an item to return, enter the quantity that is going to be returned -> `Supplier Return` is sitting as `New`. At this stage, `Catalogue -> Items` quantity is unchanged and `Inventory -> View Stock` quantity is unchanged. `Ledger` does not have any updates. 
+- [x] `Confirm Picked` -> `Catalogue -> Items` quantity is updated to exclude the returning quantity, and `Inventory -> View Stock` quantity has also changed. `Ledger` will be updated with the Outbound Shipment's details and the quantity.
+- [x] `Confirm Shipped/Delivered/Verified` do not have any further changes on the stock levels.
 
 # Repacks
 
