@@ -16,12 +16,11 @@
 
 # Inventory Adjustments / Item Ledger
 
-**Change via stocktake**
-- [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
-- [ ] Do a stocktake and increase the number of units of this specific item.
-- [ ] Finalise this stocktake.
-- [ ] Go back to 'stock' and click on the stock line selected to be tested
-- [ ] Check the ledger tab. The increase via stocktake should have created a new ledger line
+**Changes via Stocktake**
+- [ ] Go to Inventory -> View Stock and choose a stock line to be tested. Note the batch you will be testing.
+- [ ] Go to Inventory -> Stocktakes and create a new Stocktake. Add the batch you are testing.
+- [ ] Finalise the Stocktake.
+- [ ] Go back to Inventory -> View Stock and click on the stock line you just tested -> Go to Ledger. The increase/decrease via Stocktake should have created a new ledger line. Check the numbers and the details are correct.
  
 **Change via positive inventory adjustment of an existing stock line**
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
