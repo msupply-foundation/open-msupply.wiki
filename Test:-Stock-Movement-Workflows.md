@@ -142,7 +142,6 @@ Go back to 'stock' and click on the stock line selected to be tested
 
 # Repacks
 
-
 **Repack all packs from 1 specific item line**
 - [ ] Go to 'stock' and choose a stock line to be tested. Take notes of the batch.
 - [ ] Click on the stock line and on the button 'repack'
