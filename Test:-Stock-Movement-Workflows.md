@@ -178,12 +178,12 @@ Go back to 'stock' and click on the stock line selected to be tested
 
 ### When backdating
 
-> Injection
-> 22/02/2024: **50**
-> 07/03/2024: **-10**
-> 15/03/2024: **-20**
-> 21/03/2024: **-10**
-> 22/03/2024: **+50**
+> Injection\
+> 22/02/2024: **50**\
+> 07/03/2024: **-10**\
+> 15/03/2024: **-20**\
+> 21/03/2024: **-10**\
+> 22/03/2024: **+50**\
 > Total on hand (at the moment): **60**
 
 The logic is to allow the users to backdate prescriptions without messing up the actions that were done afterwards. For example, let's say on 23d of February you had 60 items in stock. But 50 items were dispensed through time up until today, so actually you only have 10 items available to dispense. So if you were backdate the prescription to 23d of February, the system should only allow you to dispense 10 items and not 60.
