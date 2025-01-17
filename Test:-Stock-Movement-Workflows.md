@@ -143,20 +143,19 @@ Go back to 'stock' and click on the stock line selected to be tested
 # Repacks
 
 **Repack all packs from 1 specific item line**
-- [ ] Go to 'stock' and choose a stock line to be tested. Take notes of the batch.
-- [ ] Click on the stock line and on the button 'repack'
+- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Take note of the batch.
+- [ ] Click on the stock line -> `Repack`
 - [ ] Choose to repack ALL available packs
-- [ ] Double the package size. If pack size =1, make it 2, for example.
-- [ ] Confirm the repack 
-- [ ] Go back to item view and use the filter to find the item you chose to test. The stock lines should have been updated with the correct pack size.
+- [ ] Double the package size. If pack size = 1, make it 2, for example.
+- [ ] Confirm the repack -> you will see a confirmation modal pop-up, warning the existing line will be removed. You will be taken to the newly created stock line.
 - [ ] You should not be able to see any lines containing the old pack size.
-- [ ] Check the ledger tab. The changes via repacks should have created a new ledger line. If repacked 80 packs, it will show 80
+- [ ] Go to Catalogue -> Items -> the item you were testing -> Ledger. The repack should have created a new line, showing the quantity and the details. Confirm everything is shown correctly.
 
 **Repack only a few packs from 1 specific item line**
-- [ ] Go to 'stock' and choose a stock line to be tested. Take notes of the batch.
-- [ ] Click on the stock line and on the button 'repack'
+- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Take note of the batch.
+- [ ] Click on the stock line -> `Repack`
 - [ ] Choose to repack only half of the available packs
-- [ ] Double the package size. If pack size =1, make it 2, for example.
+- [ ] Double the package size. If pack size = 1, make it 2, for example.
 - [ ] Confirm the repack 
 - [ ] Automatically the ledger tab will have the total quantity repacked with a negative sign. If repacked 20 packs, it will show -20
 - [ ] Go back to item view and use the filter to find the item you chose to test. New stock lines should have been created with the correct pack size.
