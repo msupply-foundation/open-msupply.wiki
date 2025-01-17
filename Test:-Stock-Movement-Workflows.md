@@ -175,3 +175,31 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] When creating a new Prescription, add an item you are testing -> as soon as you press 'OK', the status of the prescription is going to change from `New` to `Picked`. At this point, the item quantity is going to go down under `Catalogue -> Items` and `Inventory -> View Stock`. Under `Inventory -> View Stock`, you can click on a batch you prescribed and under `Ledger` you should be able to see the stock movement with Prescription set as Type.  
 - [ ] Changing the quantity prescribed, adding another batch or deleting a prescription should reverse the changes displayed under `Catalogue -> Items` and `Inventory -> View Stock`. 
 - [ ] Confirming prescription as `Verified` should not have any further changes on the item quantity and you should not be able to edit the prescription either. 
+
+### When backdating
+
+> Injection
+> 22/02/2024: **50**
+> 07/03/2024: **-10**
+> 15/03/2024: **-20**
+> 21/03/2024: **-10**
+> 22/03/2024: **+50**
+> Total on hand (at the moment): **60**
+
+The logic is to allow the users to backdate prescriptions without messing up the actions that were done afterwards. For example, let's say on 23d of February you had 60 items in stock. But 50 items were dispensed through time up until today, so actually you only have 10 items available to dispense. So if you were backdate the prescription to 23d of February, the system should only allow you to dispense 10 items and not 60.
+
+- [ ] Issuing 60 today should be allowed by the system ✅ 
+- [ ] Issuing 60 on 23d of February should not be allowed by the system 🚫 (because 50 items get dispensed through time until today's date, so in reality you only have 10 items to dispense). The system should give you an error and reset the date to today.
+- [ ] Issuing 10 on 23d of February should be allowed by the system ✅ 
+- [ ] Issuing 60 on 23d of March should be allowed by the system ✅ 
+- [ ] Issuing 61+ packs should not be allowed, in the past or now 🚫 (because it's more than you ever have in stock)
+- [ ] If you try and add another item to the prescription, and the stock for it is not available on the date you set previously, the system should give you an error and not allow to add 🚫
+
+Make sure to test not only recently created prescriptions (e.g. if you create one on the day you are testing), but also repeat the actions for prescriptions that have been created previously and have been in the system for a few days/weeks. 
+
+- [ ] Should not be able to edit a finalised prescription
+
+### Ledger
+
+- [ ] Prescription is **New/Picked**: creating a Prescription and adding an item to it will be reflected in the Ledger as `Type: Prescription`
+- [ ] Prescription is **Verified**: stays the same as above - reflected in the Ledger as `Type: Prescription`
