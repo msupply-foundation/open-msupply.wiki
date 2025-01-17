@@ -5,7 +5,7 @@
 - [ ] Modify the Master List details, for example you can change its name. The update should appear under Master List catalogue.
 - [ ] Add some new items to the Master List - the new items must appear in the store's item catalogue.
 - [ ] Delete some items from the Master List - the deleted items must disappear in the store's item catalogue.
-- [ ] Modify some item details:  change the item's name or modify some default pack sizes etc. The modified details must appear updated in the store's `Catologue -> Items -> particular item details window`.
+- [ ] Modify some item details:  change the item's name or modify some default pack sizes etc. The modified details must appear updated in the store's `Catalogue -> Items -> particular item details window`.
 
 ### Names Synchronisation
 - [ ] Create an extra facility.
