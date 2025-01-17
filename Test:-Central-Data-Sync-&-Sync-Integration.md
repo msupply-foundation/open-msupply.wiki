@@ -16,11 +16,13 @@
 # Sync Integration: Open mSupply <-> Legacy mSupply Desktop
 
 ### Open mSupply -> mSupply Desktop
-- [ ] OMS: plcaes an Internal order. This appears in Desktop as a requisition. Check all information appears correctly.
-- [ ] Desktop: enters some values into requisition and then creates a customer invoice. Next, allocate lines and confirm the invoice.
+- [ ] OMS: places an Internal order, status "Sent". This appears in Desktop as a requisition. Check all information appears correctly.
+- [ ] Desktop: enters some values into requisition and then create a customer invoice. Next, allocate lines and confirm the invoice.
 - [ ] This generates an inbound shipment in Open mSupply with all lines and status is now showing as "Picked".
 - [ ] Desktop can now finalise the shipment.
-- [ ] Open mSupply now shows status as "Shipped".
+- [ ] OMS now sees the inbound shipment in status "Shipped"
+- [ ] On Desktop finalise the customer requisition
+- [ ] OMS now sees the internal order status "Finalised"
 
 ### mSupply Desktop -> Open mSupply
 - [ ] Desktop: places an `Internal Order` -> Open mSupply receives a requisition. Check all lines are shown correctly.
