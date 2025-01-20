@@ -1,4 +1,5 @@
 # Outbound Shipments
+
 - [ ] Choose Distribution > Outbound Shipment in the navigation panel.
 - [ ] You will be presented with a list of Outbound Shipments (if you don't see any, you are probably just starting!).
 - [ ] View a list of Outbound Shipments
@@ -8,21 +9,29 @@
 - [ ] The list can display a fixed number of shipments per page. On the bottom left corner, you can see how many shipments are currently displayed on your screen.
 - [ ] If you have more shipments than the current limit, you can navigate to the other pages by tapping on the page number or using the right of left arrows (bottom right corner).
 - [ ] You can also select a different number of rows to show per page using the option at the bottom right of the page.
+
 ###   Search by Customer Name
+
 - [ ] You can filter the list of shipments by customer name. The filter should work properly.
 - [ ] Type the name of customer in the `search by name` field (on the left, just above the headers). All the shipments for this customer will appear in the list.
+
 ###  Exporting Outbound Shipments
+
 - [ ] The list of Outbound Shipments can be exported to a comma separated file (csv). Simply click the export button (on the right, at the top of the page)
 - [ ] The file will be downloaded right after that
 - [ ] This should download all the Outbound shipments, not just the current page
 - [ ] Shipments are exported using selected table in the table.
+
 ### Delete an Outbound Shipment
+
 - [ ] Select the shipment that you want to delete by checking the box on the left end of the list. You can select more than one shipment to be deleted. You can even select them all using the master checkbox in the list headers.
 - [ ] Open the Select dropdown (top right corner, above the list) and select Delete selected lines.
 - [ ] A notification confirms how many shipments were deleted (bottom left corner).
 - [ ] A notification confirms how many shipments were deleted(bottom left corner).
-- [ ] You can only delete outbound shipments with s status `NEW`
+- [ ] You can only delete outbound shipments with statuses `New`, `Allocated` or `Picked` 
+
 ### Creating an Outbound Shipment
+
 - [ ] Press the `New Shipment` button, in the top right corner
 - [ ] A new window `Customers` opens, inviting you to select a customer.
 - [ ] There you will be presented with a list of available customers(which are visible in the list of customer of current store)
@@ -30,14 +39,20 @@
 - [ ] Once you press` Enter`, your Outbound Shipment is automatically created
 - [ ] If you have selected the wrong customer, you can change the customer name in the Customer Name field or select one the dropdown list.
 - [ ] Once your Outbound Shipment has been created, you can enter a customer reference in the Customer Ref field, if they have one (eg. PO#1234567)
-   ### Additional Info
+
+### Additional Info
+
 - [ ] In the additional info section, you can see who created the Outbound Shipment (name of the user)
 - [ ] View and edit the Outbound Shipment color. Tap on the coloured circle and select a color from the pop-up
 - [ ] Write or edit a comment
-   ### Related Documents
+
+### Related Documents
+
 - [ ] In the Related Documents section, you can see other related transaction document for the Outbound Shipment.
 - [ ] If your Outbound Shipment was created to fulfil a Requisition, the reference number of the requisition would appear in this section. In the future, other documents such as temperature records, transportation documents or pick slips will also be included.
+
 ### Invoice Details
+
 - [ ] In this section, you will see by default the total selling price of the items listed in the Outbound Shipment.
 - [ ] You can also add service charges by the following ways
 - [ ] Tap on the Edit Service Charges button. A new window opens.
@@ -48,21 +63,31 @@
 - [ ] Tax: Enter a % of tax for the charge
 - [ ] Total: The total field is automatically calculated based on the Amount and the Tax percentage
 - [ ] Delete: You can tap on the Delete icon to delete the charge
+
 ### Transport Details
+
 - [ ] In this section, you can see or edit a transport reference number (eg. a booking or a tracking reference number)
-- [ ] Outbound Shipment Status Sequence
+
+### Outbound Shipment Status Sequence
+
 - [ ] The status sequence is located at the bottom left corner of the Outbound Shipment screen.
-- [ ] Passed statuses are hightlighted in blue, next statuses appear in grey.
+- [ ] Passed statuses are highlighted in blue, next statuses appear in grey.
 - [ ] If you hover over the status sequence, a shipment history window appears. You can see the date when a shipment was updated from one status to another.
+
 ### Hold Checkbox
-- [ ] Located on the buttom left corner, on the left of the status sequence
+
+- [ ] Located on the bottom left corner, on the left of the status sequence
 - [ ] Checking the `Hold` checkbox prevents the Outbound Shipment from being updated to the next status.
+
 ### Cancel and Confirm button
+
 - [ ] Tap on the Cancel button to quit the Outbound Shipment view and return to the Outbound Shipments list. (Click on the "X"  on the tablet)
 - [ ] The Confirm button updates the status of a shipment. The status which you can confirm depends on the current status of the shipment and follows the sequence shown below.
 ![Screenshot 2023-11-09 at 3 54 32 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/f84b845a-a333-4c4b-8aa4-6d1f00b0d0e9)
 - [ ] You don't have to update a shipment to the next status in the sequence. You can choose to skip some of them to go directly to `Confirm Shipped` for example.
-- [ ] Adding lines to an Outbound Shipment
+
+### Adding lines to an Outbound Shipment
+
 - [ ] Tap on the Add Item button (top right corner).
 - [ ] A new Add Item window opens.
 - [ ] Adding using a barcode scanner
@@ -88,6 +113,7 @@
 - [ ] There is also final row in the table which is a placeholder line, if the status of the Outbound Shipment is `NEW`. The pleceholder line is used when the quantity you are issuing higher then your available stock.
 
 ![Screenshot 2023-11-10 at 2 33 52 pm](https://github.com/msupply-foundation/open-msupply/assets/115983430/3b590a0c-b642-4e97-90ab-161b99225b7e)
+
 - [ ] Issue a quantity of units
 - [ ] By default, you are invited to issue a quantity of units, regardless of the pack size (number of units in a pack).
 - [ ] When entering a number in the Issue field, the system automatically chooses the batch number(s) with the closest expiry date
@@ -129,6 +155,7 @@
 - [ ] Select the action `Delete selected lines`
 
 #### Processing an Outbound Shipment
+
 - [ ] Allocating an Outbound Shipment
 - [ ] There are 2 main ways to allocate a shipment line:
 - [ ] When adding items, the system will automatically assign stock to the new shipment line when you enter a quantity. If you don't have enough stock, the system will add placeholder lines (unallocated lines).
@@ -175,53 +202,3 @@
 - [ ] When grouped by item, you can expand the item to see individual batches, or use the expand in the table header to expand all grouped rows. If you click on an item you will also see all selected batches.
 - [ ] If you do not have enough room on your screen, or simply aren't interested in some of the columns shown, you have the option of hiding which columns are shown in this view.
 - [ ] Click on the `Show / hide columns` button which is at the top right of the table. This gives a list of the columns available - you can check the columns you want to see. The options chosen are stored for the current browser, so next time you view an Outbound Shipment, you will see the selected columns only. If you have chosen which columns to show, then the button is shown in blue to remind you that there are more columns available.
-
-# Requisitions
-- [ ] When customer create internal order in their store requisition will appear in the supplying store
-- [ ] To check the requisition goto Distribution> Requisition
-- [ ] You can view and export the requisition list to .csv file (**Note that exporting list is not allowed in apk's**)
-- [ ] Clicking the individual item will show you the details of particular item where supplying quantity can be adjusted
-- [ ] Another way to supply quantity is to click the button `Supply requested`
-- [ ] To create the outbound shipment, click on the `create shipment` button 
-- [ ] It will create shipment with all the items for which supply quantity were entered and open that shipment in a new tab
-- [ ] Note that the lines are in blue; meaning they're just placeholder lines
-- [ ] Either you can select the lines and click `Allocate placeholder lines` from `Actions` or you can open the lines individually and put in the quantity manually
-- [ ] After creating such a shipment, you will see the shipment number, along with a link to view it, in the `Related documents` section of the additional details panel on the right of the screen.
-
-# Customer Returns
-
-**New Customer Return from a Shipment**
-- [ ] Go to 'Outbound shipment' and choose a shipment
-- [ ] Select a stock line from this shipment to be tested. Take notes of the batch.
-- [ ] Click on the checkbox on the right side and after selection, click on the drop down menu and select 'Process return of selected items'
-- [ ] A new window will come up for you to add the 'quantity returned' 
-- [ ] Click in the button 'Next step' and a new screen will come up for you to add a Reason (if you have this set up) and a Comment.
-- [ ] Reason is a drop down field, while Comment is free text 
-- [ ] Click in the button 'OK'
-- [ ] A new Customer Return window will come up
-- [ ] There is a warning message in the screen saying a new return was created manually
-- [ ] The item and quantity should match what you selected in the Outbound shipment 
-- [ ] You can add an item by clicking in the button 'Add Item'
-- [ ] The button 'More' will show you the user who created the shipment and in the related comment the reference of the Outbound shipment this return came from
-- [ ] You can change the colour of this return and add a new comment
-- [ ] The 'Delete button' is available and if you click it will ask if you want to delete this return
-- [ ] You can select the box 'Hold' to prevent this return from being edited
-- [ ] You can delete item lines by selecting the checkbox on the right side and choosing the option 'Delete selected lines' in the drop down menu
-- [ ] Click 'Confirm Delivered' and status should change to 'Delivered'
-- [ ] Click 'Confirm Verified' and the items will be moved to your stock
-- [ ] Go back to 'stock' 
-- [ ] The increase via Customer Return should have created a new stock line. If you check the ledger tab it should say 'customer return'
-
-**Create new Customer Return **
-- [ ] Go to 'Inventory' > 'Stock'
-- [ ] Select a stock line from to be tested. Take notes of the batch.
-- [ ] Go to 'Outbound shipments' > 'Customer Return' create a new customer return
-- [ ] Add 2 units of the item you chose to be tested 
-- [ ] Confirm the status as 'verified'
-- [ ] Go back to 'stock' 
-- [ ] The increase via Customer Return should have created a new stock line. If you check the ledger tab it should say 'customer return'
-
-# Customers
-- [ ] In this section simply the list of visible customer is given in the omSupply store.
-- [ ] The list is shown  according to the visibility.
-- [ ] The sync is working smoothly.
