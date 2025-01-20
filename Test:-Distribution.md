@@ -202,3 +202,25 @@
 - [ ] When grouped by item, you can expand the item to see individual batches, or use the expand in the table header to expand all grouped rows. If you click on an item you will also see all selected batches.
 - [ ] If you do not have enough room on your screen, or simply aren't interested in some of the columns shown, you have the option of hiding which columns are shown in this view.
 - [ ] Click on the `Show / hide columns` button which is at the top right of the table. This gives a list of the columns available - you can check the columns you want to see. The options chosen are stored for the current browser, so next time you view an Outbound Shipment, you will see the selected columns only. If you have chosen which columns to show, then the button is shown in blue to remind you that there are more columns available.
+
+# Requisitions
+
+## Receiving Customer Requisitions
+
+- [ ] Currently, in omSupply you can create a manual requisition or receive an auto-generated Customer Requisition after an Internal Order has been created in another store. 
+- [ ] After an Internal Order has been created in another store, or if you want to create a Manual Requisition, go to Distribution -> Requisitions - this is where you see a list of all Customer Requisitions ever received by your store. If there aren't many, it means you're just starting! :)
+
+### General UX/UI
+
+- [ ] Filter field at the very top will give you an option of filtering by name, status or whether or not shipment for that customer requisition has been created. 
+- [ ] Rows per page should be clickable and switchable between 20, 50, 100 and 500. Similarly, you should be able to click on a specific page.
+- [ ] Actions checklists are located on the left - selecting one or more will bring an action footer at the bottom, where you can see the Delete button. You can only delete requisitions with a status `New` - if it is 'Finalised', you will get a prompt saying cannot delete one or more lines.
+- [ ] In the top right corner, you will see an Export button. Clicking it will generate a file that will be downloaded to your device - make sure the details in the export file match what you are seeing on the page. For example, Status, References and Comments should all match the Requisitions you are seeing.
+- [ ] In the top right corner, you can also see the button New Requisition. 
+
+### Viewing an existing (auto-generated) Requisition
+
+- [ ] After you click on a line, you will see a detailed view of a requisition and will be able to view the items requested and add the new ones. Let's go through the page one by one.
+- [ ]
+
+### Creating a New Requisition
