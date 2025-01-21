@@ -43,23 +43,22 @@ Note: You'll need to add requisition reports on the cloud datafile for the repor
 - [ ] The order is not editable anymore
 
 ## Receiving Customer Requisitions
-- [ ] After the customer has successfully synced their order, on the supplier-side we can start to process the order
-- [ ] Navigate to Distributions>Requisitions
-- [ ] List of all received order appear here
-- [ ] Open the received order
-- [ ] You can see the order quantity under `Requested` column
-- [ ] You can start assigning supplying quantities to the items individually
-    - [ ] Select the line
-    - [ ] It'll show the details of the particular item
-    - [ ] Under `Quantity to supply` you can enter the quantity you want to supply
-    - [ ] `My Store` tab shows the graph of requested quan and SoH available 
-    - [ ] `Customer` tab shows the customer's stock situation for that item
-    - [ ] Clicking `Ok` will populate the entered quan under the `Supply` column
-- [ ] You can also assign supply quan for all items at once by clicking the `Supply requested` button
-    - [ ] There is confirmation prompt to proceed
-    - [ ] After clicking `Ok`, the `Supply` quantity is automatically updated with `Requested` quan for all item lines
-- [ ] After assigning supply quan, next step is to click `Create shipment` button
-- [ ] After clicking Ok on the confirmation prompt, a new Outbound Shipment window is created for the order
+
+- [ ] To test the customer requisitions as a part of a workflow, you will need to test both auto-generated customer requisitions (meaning it came from an internal order from another store), and manual requisitions.
+
+### Auto-generated Customer Requisition
+
+- [ ] You will need to create an internal order from another store, addressed to your testing store. Once generated for a few items, sync both stores and navigate to Distribution -> Requisitions to view your new customer requisition.
+- [ ] Click on it -> you will see the items added to it and some fields you can edit when issuing quantity. You will see `Stock on Hand` and `AMC` fields - they are the requesting store's numbers, make sure they match with the store that created the internal order. 
+- [ ] Changing the Issued cells do not have any effect on ledger or item quantity - creating and shipping the actual outbound shipment from the customer requisition will. But this is tested in another testing suite :)
+- [ ] Finalising the requisition will prevent you from creating an outbound shipment, so to continue testing create an outbound shipment and move onto the next testing suite. 
+
+### Manual Customer Requisition
+
+- [ ] The main difference is that you are now able to add items to the requisition. `Stock on Hand`, `AMC`, `Requested Quantity`, `Quantity to Supply` and `Comment` are now all editable. 
+- [ ] Changing the `Stock on Hand` or `AMC` fields will not have effect on the requesting store's details as those are manually entered. 
+- [ ] Similarly, changing the Issued cells do not have any effect on ledger or item quantity - creating and shipping the actual outbound shipment from the customer requisition will. But this is tested in another testing suite :)
+- [ ] Finalising the requisition will prevent you from creating an outbound shipment, so to continue testing create an outbound shipment and move onto the next testing suite. 
 
 ## Supplying through Outbounds
 - [ ] In the newly opened Outbound, only the items for for which valid(positive) quan was supplied in previous Requisition appear here
