@@ -207,8 +207,8 @@
 
 ## Receiving Customer Requisitions
 
-- [ ] Currently, in omSupply you can create a manual requisition or receive an auto-generated Customer Requisition after an Internal Order has been created in another store. 
-- [ ] After an Internal Order has been created in another store, or if you want to create a Manual Requisition, go to Distribution -> Requisitions - this is where you see a list of all Customer Requisitions ever received by your store. If there aren't many, it means you're just starting! :)
+- [ ] Currently, in omSupply you can create a manual requisition or receive an auto-generated Customer Requisition after an Internal Order has been created in another store. This testing suite will only concentrate on the auto-generated Customer Requisition to make sure the stock workflow is working as expected. 
+- [ ] After an Internal Order has been created in another store, go to Distribution -> Requisitions - this is where you see a list of all Customer Requisitions ever received by your store. If there aren't many, it means you're just starting! :)
 
 ### General UX/UI
 
@@ -216,11 +216,28 @@
 - [ ] Rows per page should be clickable and switchable between 20, 50, 100 and 500. Similarly, you should be able to click on a specific page.
 - [ ] Actions checklists are located on the left - selecting one or more will bring an action footer at the bottom, where you can see the Delete button. You can only delete requisitions with a status `New` - if it is 'Finalised', you will get a prompt saying cannot delete one or more lines.
 - [ ] In the top right corner, you will see an Export button. Clicking it will generate a file that will be downloaded to your device - make sure the details in the export file match what you are seeing on the page. For example, Status, References and Comments should all match the Requisitions you are seeing.
-- [ ] In the top right corner, you can also see the button New Requisition. 
+- [ ] In the top right corner, you will see an Export button. Clicking it will generate a file that will be downloaded to your device - make sure the details in the export file match what you are seeing on the page. For example, Status, References and Comments should all match the Requisitions you are seeing.
+- [ ] In the top right corner, you can also see the button New Requisition.
 
 ### Viewing an existing (auto-generated) Requisition
 
 - [ ] After you click on a line, you will see a detailed view of a requisition and will be able to view the items requested and add the new ones. Let's go through the page one by one.
-- [ ]
+- [ ] In the top left corner, you will see customer (should not be able to change) and customer reference (should be able to change). 
+- [ ] In the top right corner, you will see Add Item (disabled in auto-generated requisitions), Supply Requested (clicking on it will populate the supply column and override anything you put there manually), Print (this will generate a PDF file of the page you are viewing with all the details), and More.
+- [ ] When clicking on More, you will be able to change the colour of the requisition, leave a comment and see related documents (those will appear if any outbound shipments have been created from your requisition). 
+- [ ] Clicking on an item will bring another page where you can edit the items' details. On the left, you will see a list of items added to the requisitions. You should NOT be able to add a new item to an auto-generated requisition. 
+- [ ] Stock on Hand and AMC are the requesting store's numbers, not your store. Cross-check to make sure accurate numbers show up. 
+- [ ] Quantity to Supply and Comment section on the right-hand side should be editable. Click on graphs and make sure the numbers are accurate.
+- [ ] Clicking Next will bring you to the next item. Clicking Previous will bring you to an item before (if you are on the first item, Previous is disabled, same goes for the last item and the Next button). Once the details are added, you can exit the Requisition. 
+- [ ] Columns should update with the values you have entered. 
+- [ ] Finalising the requisition will prevent you from creating an outbound shipment. So for testing purposes, make sure to create an outbound shipment first and only then finalise the requisition. Both buttons should be working as expected. 
+- [ ] If you try and finalise the requisition without creating an outbound shipment first, you will see a prompt warning you the shipment has not been created yet. 
+- [ ] Once finalised, no details can be changed in a requisition.
 
-### Creating a New Requisition
+### Creating a new (Manual) Requisition
+
+- [ ] The only difference now is that when you create a manual requisition, you are able to add items to it instead of them being pre-populated and uneditable from a generated internal order in another store. Now the buttons 'Add Item' are enabled. 
+- [ ] When adding a new item, you will see a modal allowing you to select items. Go through the selection and add a few items to the requisition -> on the left-hand side, you can also add more items by clicking New Item. 
+- [ ] Now, Stock on Hand, AMC, Requested Quantity, Quantity to Supply and Comment sections are editable. SOH and AMC should be the numbers of the requesting store (not your own), and the rest should correspond to how much you are supplying.
+- [ ] You will notice Customer Reference and the Comment section in More are now empty instead of having 'Created from x Internal Order' populated as the requisition was created manually. 
+- [ ] The rest of the steps should be tested the same way as above (auto-generated requisition), so just repeat the steps above!
