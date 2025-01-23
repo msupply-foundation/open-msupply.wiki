@@ -27,3 +27,4 @@ In this case it often makes sense to set a pattern on how to do the refactor, th
 
 - Ongoing: keep dependencies up to date
 - Abstracted API hooks -> all-in-one hook
+- Github Actions: check for any depreciated actions or commands and create an issue to upgrade
