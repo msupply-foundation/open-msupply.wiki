@@ -54,21 +54,13 @@
 - [ ] Initialise store properties for GAPS button should be clickable. Once clicked, it will be greyed out. 
 - [ ] Edit button next to your store's name at the bottom should appear, allowing the user to enter the necessary GAPS details. 
 
-# Synchronisation Tests
+# Synchronisation
 
 ## Installations
 
-### Installation
-
-- [ ] Just install and run! There should be no crash.
-
-### Installation Android (apk)
-
-- [ ] Install the app - it should run after installation. You should see welcome screen with choices of 'Client' or 'Server'.
+- [ ] For Desktop, just install and run! There should be no crash.
+- [ ] For Android (apk), install the app - it should run after installation. You should see welcome screen with choices of 'Client' or 'Server'.
 - [ ] Choose 'Server' as this is our setup for testing :)
-
-## Initialisation
-
 - [ ] Enter something random as the URL, for example 'abcd', random site name and random password and press Enter. Get 'Invalid URL' error.
 - [ ] Enter valid URL and press Enter -> get 'Site name not found' error.
 - [ ] Enter a valid site name -> get 'Incorrect password' error.
