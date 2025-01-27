@@ -30,7 +30,8 @@
 - [ ] On Primary Server make a new master list and add 3 items -> sync Open mSupply -> you should get "Pull Central" 4/4. (Should be at least 4, don't be concerned if something extra snuck, but not 50 extra).
 - [ ] On Primary make a Customer Invoice with 3 lines to the OMS store. Should get "Pull remote" 4/4, and "Number of records to push" up to 4-5. This for the transfer/inbound shipment made on OMS needing to be sent back to the central server on the next sync cycle.
  
-## Reinitialise
+## Reinitialising
+
 - [ ] Get an idea in your head of what data you had, perhaps from all your testing above
 - [ ] Clear app data and restart app
 - [ ] Reinitialise the app -> you will have to go through the steps above to successfully initialise the site and login again.
