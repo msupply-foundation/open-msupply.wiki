@@ -14,7 +14,7 @@
 
 <img width="1360" alt="Screenshot 2024-06-13 at 11 45 12 AM" src="https://github.com/msupply-foundation/open-msupply/assets/153777484/2defc132-c74c-4a3f-8499-8cfe2152fd95">
 
-# Inventory Adjustments / Item Ledger
+# Item Ledger
 
 **Changes via Stocktake**
 - [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
