@@ -207,7 +207,7 @@
 
 ## Receiving Customer Requisitions
 
-- [ ] Currently, in omSupply you can create a manual requisition or receive an auto-generated Customer Requisition after an Internal Order has been created in another store. This testing suite will only concentrate on the auto-generated Customer Requisition to make sure the stock workflow is working as expected. 
+- [ ] Currently, in omSupply you can create a manual requisition or receive an auto-generated Customer Requisition after an Internal Order has been created in another store.
 - [ ] After an Internal Order has been created in another store, go to Distribution -> Requisitions - this is where you see a list of all Customer Requisitions ever received by your store. If there aren't many, it means you're just starting! :)
 
 ### General UX/UI
@@ -244,7 +244,7 @@
 
 # Customer Returns
 
-**New Customer Return from a Shipment**
+### New Customer Return from a Shipment
 
 - [ ] Go to 'Outbound shipment' and choose a shipment
 - [ ] Select a stock line from this shipment to be tested. Take notes of the batch.
@@ -267,7 +267,7 @@
 - [ ] Go back to 'stock' 
 - [ ] The increase via Customer Return should have created a new stock line. If you check the ledger tab it should say 'customer return'
 
-**Create new Customer Return**
+### Create new Customer Return
 
 - [ ] Go to 'Inventory' > 'Stock'
 - [ ] Select a stock line from to be tested. Take notes of the batch.
