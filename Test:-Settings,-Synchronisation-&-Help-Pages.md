@@ -1,3 +1,42 @@
+# Synchronisation
+
+## Installations
+
+- [ ] For Desktop, just install and run! There should be no crash.
+- [ ] For Android (apk), install the app - it should run after installation. You should see welcome screen with choices of 'Client' or 'Server'.
+- [ ] Choose 'Server' as this is our setup for testing :)
+- [ ] Enter something random as the URL, for example 'abcd', random site name and random password and press Enter. Get 'Invalid URL' error.
+- [ ] Enter valid URL and press Enter -> get 'Site name not found' error.
+- [ ] Enter a valid site name -> get 'Incorrect password' error.
+- [ ] Enter valid password. Starts initialising!
+- [ ] You now see the login screen. Enter your user details and log into the store.
+
+## Synchronisation UI
+
+- [ ] After login there are usually 1 or 2 pending logs to sync. These should show on the sync icon badge at the bottom left of navigation drawer.
+- [ ] Badge shows correctly whether or not the drawer is expanded to full width.
+- [ ] When the Sync icon is pressed, a modal appears.
+- [ ] When pressing the 'Sync now' button, the 'Number of records to push' should go down to 0, 'Last Sync' and 'User last updated' should be updated to the current time, and Push should move to Pull Central, then Pull Remote, then Integrate. If you are on Remote Site, then it should be `Push V6 -> Push -> Pull Central -> Pull Remote -> Pull V6 -> Integrate`. 
+- [ ] The modal can be closed with the `x` in the corner
+- [ ] Create an outbound shipment with 1 line. The badge on "Sync" should update promptly. 
+- [ ] On Primary Server make a new master list and add 3 items -> sync Open mSupply -> you should get "Pull Central" 4/4. (Should be at least 4, don't be concerned if something extra snuck, but not 50 extra).
+- [ ] On Primary make a Customer Invoice with 3 lines to the OMS store. Should get "Pull remote" 4/4, and "Number of records to push" up to 4-5. This for the transfer/inbound shipment made on OMS needing to be sent back to the central server on the next sync cycle.
+ 
+## Reinitialising
+
+- [ ] Get an idea in your head of what data you had, perhaps from all your testing above
+- [ ] Clear app data and restart app
+- [ ] Reinitialise the app -> you will have to go through the steps above to successfully initialise the site and login again.
+- [ ] All your data from previous testing should still be there.
+
+## Version Updates
+
+- [ ] Set up a remote site in previous Open mSupply version. Login and sync -> everything should be working.
+- [ ] Now get the latest release version for Open mSupply (usually Vx.x.x-RC5 or something similar).
+- [ ] Upgrade your setup and log into your store.
+- [ ] Logins should be smooth. No errors after the version upgrade.
+- [ ] All the previous data from your testing should still be there. Sync a few times to make sure you don't get sync errors.
+
 # Settings Page
 
 ## Display Settings
@@ -53,45 +92,6 @@
 ## Configuration (Desktop/Web Only)
 - [ ] Initialise store properties for GAPS button should be clickable. Once clicked, it will be greyed out. 
 - [ ] Edit button next to your store's name at the bottom should appear, allowing the user to enter the necessary GAPS details. 
-
-# Synchronisation
-
-## Installations
-
-- [ ] For Desktop, just install and run! There should be no crash.
-- [ ] For Android (apk), install the app - it should run after installation. You should see welcome screen with choices of 'Client' or 'Server'.
-- [ ] Choose 'Server' as this is our setup for testing :)
-- [ ] Enter something random as the URL, for example 'abcd', random site name and random password and press Enter. Get 'Invalid URL' error.
-- [ ] Enter valid URL and press Enter -> get 'Site name not found' error.
-- [ ] Enter a valid site name -> get 'Incorrect password' error.
-- [ ] Enter valid password. Starts initialising!
-- [ ] You now see the login screen. Enter your user details and log into the store.
-
-## Synchronisation UI
-
-- [ ] After login there are usually 1 or 2 pending logs to sync. These should show on the sync icon badge at the bottom left of navigation drawer.
-- [ ] Badge shows correctly whether or not the drawer is expanded to full width.
-- [ ] When the Sync icon is pressed, a modal appears.
-- [ ] When pressing the 'Sync now' button, the 'Number of records to push' should go down to 0, 'Last Sync' and 'User last updated' should be updated to the current time, and Push should move to Pull Central, then Pull Remote, then Integrate. If you are on Remote Site, then it should be `Push V6 -> Push -> Pull Central -> Pull Remote -> Pull V6 -> Integrate`. 
-- [ ] The modal can be closed with the `x` in the corner
-- [ ] Create an outbound shipment with 1 line. The badge on "Sync" should update promptly. 
-- [ ] On Primary Server make a new master list and add 3 items -> sync Open mSupply -> you should get "Pull Central" 4/4. (Should be at least 4, don't be concerned if something extra snuck, but not 50 extra).
-- [ ] On Primary make a Customer Invoice with 3 lines to the OMS store. Should get "Pull remote" 4/4, and "Number of records to push" up to 4-5. This for the transfer/inbound shipment made on OMS needing to be sent back to the central server on the next sync cycle.
- 
-## Reinitialising
-
-- [ ] Get an idea in your head of what data you had, perhaps from all your testing above
-- [ ] Clear app data and restart app
-- [ ] Reinitialise the app -> you will have to go through the steps above to successfully initialise the site and login again.
-- [ ] All your data from previous testing should still be there.
-
-## Version Updates
-
-- [ ] Set up a remote site in previous Open mSupply version. Login and sync -> everything should be working.
-- [ ] Now get the latest release version for Open mSupply (usually Vx.x.x-RC5 or something similar).
-- [ ] Upgrade your setup and log into your store.
-- [ ] Logins should be smooth. No errors after the version upgrade.
-- [ ] All the previous data from your testing should still be there. Sync a few times to make sure you don't get sync errors.
 
 # Help Page
 
