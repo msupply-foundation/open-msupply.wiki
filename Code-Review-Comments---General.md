@@ -16,6 +16,16 @@ However when creating a PR it's important to think about the code reviewer's tim
 When writing code keep in mind how the code will be reviewed and try to make sure the PR is focussed and easy to understand.
 This might mean including screenshots of any UI changes to add context, breaking a PR up into smaller PRs to make reviewing easier, pulling unrelated changes into a separate PR, adding good test cases, and pointing out tricky edge cases in comments.
 
+## Self review
+
+Before submitting the PR, do a self review:
+- Run the tests
+- Run through the workflow + testing steps
+- Review your code
+  - Remove any commented code
+  - Ensure naming is all up to date
+  - Add review comments if more context is required for a certain change (or perhaps a code comment, if the context might not be apparent when someone comes back to this code in future!)
+
 ## Prefer a simple solution over a complex one
 Experienced Developers often argue for a simple solution rather than a complex and re-usable approach.  
 **Why?**
