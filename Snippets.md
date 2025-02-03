@@ -41,3 +41,18 @@ git show acc8bce66e49cd0f91f9351e3be02ba188664dd4 | sed 's/ExampleTable/'${NEW_T
 ```
 </details>
 
+<details>
+<summary> New Key Type for KeyValueStore </summary>
+
+Part of [this commit](https://github.com/msupply-foundation/open-msupply/commit/6741380effd7be7f24e5865ad4af6b0f7af90c53) 
+
+```bash
+NEW_VARIANT=LoadPluginProcessorCursor
+NEW_VARIANT_PG=LOAD_PLUGIN_PROCESSOR_CURSOR
+MIGRATION=2_06_00
+MIGRATION_NAME=add_some_variant
+
+git show acc8bce66e49cd0f91f9351e3be02ba188664dd4 | sed 's/LoadPluginProcessorCursor/'${NEW_VARIANT}'/g ; s/LOAD_PLUGIN_PROCESSOR_CURSOR/'${LOAD_PLUGIN_PROCESSOR_CURSOR}'/g ; s/2_06_00/'${MIGRATION}'/g ; s/add_load_plugin_processor_pg_enum_type/'${MIGRATION_NAME}'/g' | git apply --3 -C1 --whitespace=fix
+```
+</details>
+
