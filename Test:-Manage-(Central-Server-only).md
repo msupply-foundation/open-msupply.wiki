@@ -2,7 +2,7 @@
 
 ## Configuration
 - [ ] Ensure you have access to the mSupply Central Server.
-- [ ] User must have the `Can modify central data` permission.
+- [ ] User must have the `Can modify central data` permission ticked.
 - [ ] Under Settings, choose Configuration. Note that you'll only see this list on Open mSupply Central Server
 - [ ] In order to add the GAPS configuration changes, simply click the Initialise button
 - [ ] Once configured, the Initialise button will become disabled
