@@ -20,6 +20,9 @@
 - [ ] Click the `Edit` button in the app footer, next to your store name to edit your store's properties.
 - [ ] The `Edit Facility` window should open. Make changes to the store properties.
 - [ ] Click `OK` to save the changes and close the window. The changes should be saved.
+- [ ] In the top right corner, you can click 'Import Store Properties' -> a new modal pops up, where you can download a template or upload an existing file. Downloaded the template. 
+- [ ] The downloaded file should have all the facilities visible (you can compare the total count in OMS vs. the number of rows in the file), and columns that need to be filled out for import purposes. Try filling out a few cells and make sure the import is working as expected.
+- [ ] Check filtering and sorting works, as well as rows per page and clicking between pages. 
 
 ## Demographics
 
@@ -31,3 +34,4 @@
 - [ ] Click the `Add New Indicator` button in the top right corner.
 - [ ] Enter a name for the new demographic indicator and the percentage of the population included.
 - [ ] Click `Save`. The new demographic indicator should be added to the list.
+- [ ] The most important part is to make sure the calculations work and save when navigating away and back to the page. When testing demographic indicators, try entering different values in different fields and make sure the calculations change in the respective cells. Save changes, go to another part of OMS, come back and make sure the changes are still saved and showing.
