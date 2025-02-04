@@ -3,10 +3,10 @@
 ## Configuration
 - [ ] Ensure you have access to the mSupply Central Server.
 - [ ] In OG mSupply, go to Admin -> Edit Users -> your user -> Open mSupply Permissions. Ensure you select the correct store -> user must have the `Can modify central data` permission ticked.
-- [ ] Go back to omSupply. Under Settings, choose Configuration. Note that you'll only see this list on Open mSupply Central Server.
-- [ ] In order to add the GAPS configuration changes, simply click the Initialise button.
+- [ ] Go back to omSupply. Under Settings, choose `Configuration`. Note that you'll only see this list on Open mSupply Central Server.
+- [ ] In order to add the GAPS configuration changes, simply click the `Initialise` button.
 - [ ] Once configured, the Initialise button will become disabled.
-- [ ] An Edit button will also appear in the footer, where you can edit the store properties for the store you are currently logged into.
+- [ ] An `Edit` button will also appear in the footer, where you can edit the store properties for the store you are currently logged into.
 - [ ] Clicking that Edit button will open a new window, where you can view and edit your store properties.
 
 ## Facilities
