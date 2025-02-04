@@ -20,28 +20,25 @@
 - [ ] Go back to `Inventory -> View Stock` and click on the stock line you just tested -> Go to `Ledger`. The increase/decrease via Stocktake should have created a new ledger line. Check the numbers and the details are correct.
  
 ### Change via positive inventory adjustment of an existing stock line
-- [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
+- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Take notes of the batch.
 - [ ] Do an inventory adjustment and increase the number of units of this specific item.
-- [ ] 'increase/decrease' drop down should work, you can type the number of packs and adjust the reason, if any are enabled.
-- [ ] Finalise by clicking on the button 'save'.
-- [ ] Go back to 'stock' and click on the stock line selected to be tested
-- [ ] Check the ledger tab. The increase via stocktake should have created a new ledger line
+- [ ] 'Increase/Decrease' dropdown allows you to choose which way to adjust the inventory. If decreasing, `Reason` field becomes compulsory. Enter the number of packs.
+- [ ] Finalise by clicking `Save`. 
+- [ ] Go back to `Inventory -> View Stock` and click on the stock line you were testing. Ledger should be showing the increase via stocktake.
 
 ### Change via positive inventory adjustment on a new stock line
-- [ ] Go to stock and click on the button on the top right 'New stock'
-- [ ] Choose an item from the catalogue and add details like batch, number of units and expiry date.
-- [ ] If 'Reason' is configured, choose an option form the drop down list
-- [ ] Finalise by clicking on the button 'save'.
-- [ ] Go back to 'stock' and click on the stock line selected to be tested
-- [ ] Check the ledger tab. The increase via stocktake should have created a new ledger line
+- [ ] Go to `Inventory -> View Stock` and click on the button on the top right 'New stock'
+- [ ] Choose an item from the catalogue. Pack Qty is the only compulsory field in the modal, but you can add details like batch, number of units and expiry date. If 'Reason' is configured, choose an option form the drop down list.
+- [ ] Finalise by clicking on `Save` - this will bring you to a more detailed view of the stockline you just added. Note the tabs appeared at the top - `Log` and `Ledger`. 
+- [ ] Go to `Ledger` -> as this is a new stockline, you will only see one entry there - it should say Inventory Adjustment.
 
 ### Change via negative inventory adjustment
-- [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
+- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Take notes of the batch.
 - [ ] Do an inventory adjustment and decrease the number of units of this specific item.
-- [ ] 'increase/decrease' drop down should work, you can type the number of packs and adjust the reason, if any are enabled.
-- [ ] Finalise by clicking on the button 'save'.
+- [ ] 'Increase/Decrease' dropdown allows you to choose which way to adjust the inventory. If decreasing, `Reason` field becomes compulsory. Enter the number of packs.
+- [ ] Finalise by clicking `Save`. 
 - [ ] Go back to 'stock' and click on the stock line selected to be tested
-- [ ] Check the ledger tab. The decrease via stocktake should have created a new ledger line
+- [ ] Go back to `Inventory -> View Stock` and click on the stock line you were testing. Ledger should be showing the descrease via stocktake.
 
 ### Change via Outbound Shipment
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
@@ -87,7 +84,7 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Go back to 'stock' 
 - [ ] The decrease via Supplier Return should have created a new stock line. If you check the ledger tab it should say 'Supplier return'
 
-### Change via Repack all packs from 1 specific item line
+### Change via Repack: all packs
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to 'repack' and double the package size. If pack size =1, make it 2, and so on.
 - [ ] Confirm the repack 
@@ -96,7 +93,7 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] You should not be able to see any lines containing the old pack size.
 - [ ] Check the ledger tab. The changes via repacks should have created a new ledger line
 
-### Change via Repack only a few packs from 1 specific item line
+### Change via Repack: only a few packs
 - [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
 - [ ] Go to 'repack' and double the package size. If pack size =1, make it 2, and so on.
 - [ ] Confirm the repack 
