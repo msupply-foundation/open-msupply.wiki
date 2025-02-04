@@ -2,17 +2,14 @@
 
 * This test suit is designed to test in a single store environment (e.g. not between Store A and Store B, but rather all actions are taken within a single store). In future, the test suit will be expanded to include more scenarios.
 * When testing, you will mostly be checking 3 areas of Admin: `Catalogue -> Items`, `Inventory -> View Stock` and `Ledger`. 
-* `Catalogue -> Items` can be found here:
+
+* `Catalogue -> Items` can be found here (⬇️) - clicking on a specific item will lead you to the item's `Ledger`.
  
-<img width="1360" alt="Screenshot 2024-06-13 at 11 37 39 AM" src="https://github.com/msupply-foundation/open-msupply/assets/153777484/e80e41ed-a42a-4919-beff-17b9de93552e">
+<img width="955" alt="Screenshot 2025-02-05 at 12 07 50 PM" src="https://github.com/user-attachments/assets/34986a9c-70c0-4149-8fb1-eedfc5aa759d" />
 
-* `Inventory -> View Stock` can be found here: 
+* `Inventory -> View Stock` can be found here (⬇️) - clicking on a specific stock line will lead you to the line's `Ledger`.
 
-<img width="1364" alt="Screenshot 2024-06-13 at 11 43 17 AM" src="https://github.com/msupply-foundation/open-msupply/assets/153777484/dddf0c02-cf96-4614-a1e8-f5c99a077af0">
-
-* `Ledger` can be found by going to `Inventory -> View Stock` and clicking on a specific item, then navigating to the `Ledger` tab: 
-
-<img width="1360" alt="Screenshot 2024-06-13 at 11 45 12 AM" src="https://github.com/msupply-foundation/open-msupply/assets/153777484/2defc132-c74c-4a3f-8499-8cfe2152fd95">
+<img width="1047" alt="Screenshot 2025-02-05 at 12 08 31 PM" src="https://github.com/user-attachments/assets/e710f23e-9efe-455b-b95d-aa7799fdc166" />
 
 # Item Ledger
 
