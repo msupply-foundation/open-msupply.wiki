@@ -13,14 +13,14 @@
 
 # Item Ledger
 
-### Change via `Stocktake`
+### Change via Stocktake
 - [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Go to `Inventory -> Stocktakes` and create a new Stocktake. Add the batch you are testing.
 - [ ] Finalise the Stocktake.
 - [ ] Go back to `Inventory -> View Stock` and click on the stock line you just tested -> Go to `Ledger`. The increase/decrease via Stocktake should have created a new ledger line. Check the numbers and the details are correct.
  
 ### Change via positive inventory adjustment of an existing stock line
-- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Take notes of the batch.
+- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Do an inventory adjustment and increase the number of units of this specific item.
 - [ ] 'Increase/Decrease' dropdown allows you to choose which way to adjust the inventory. If decreasing, `Reason` field becomes compulsory. Enter the number of packs.
 - [ ] Finalise by clicking `Save`. 
@@ -33,15 +33,15 @@
 - [ ] Go to `Ledger` -> as this is a new stockline, you will only see one entry there - it should say Inventory Adjustment.
 
 ### Change via negative inventory adjustment
-- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Take notes of the batch.
+- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Do an inventory adjustment and decrease the number of units of this specific item.
 - [ ] 'Increase/Decrease' dropdown allows you to choose which way to adjust the inventory. If decreasing, `Reason` field becomes compulsory. Enter the number of packs.
 - [ ] Finalise by clicking `Save`. 
 - [ ] Go back to 'stock' and click on the stock line selected to be tested
-- [ ] Go back to `Inventory -> View Stock` and click on the stock line you were testing. Ledger should be showing the descrease via stocktake.
+- [ ] Go back to `Inventory -> View Stock` and click on the stock line you were testing. Ledger should be showing the decrease via stocktake.
 
 ### Change via Outbound Shipment
-- [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
+- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Go to 'Outbound shipments' and create a new shipment.
 - [ ] Add 2 units of the item you chose to be tested 
 - [ ] Confirm the shipment as `Picked`
@@ -49,7 +49,7 @@
 - [ ] Check the ledger tab. The decrease via outbound shipment should have created a new ledger line. Check the details to make sure they match.
 
 ### Change via Inbound Shipment
-- [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
+- [ ] Go to stock and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Go to 'Inbound shipments' and create a new shipment.
 - [ ] Add 2 units of the item you chose to be tested 
 - [ ] Confirm the shipment as `Delivered`
@@ -57,7 +57,7 @@
 - [ ] Check the ledger tab. The increase via Inbound Shipment should have created a new ledger line. Check the details to make sure they match.
 
 ### Change via Dispensing
-- [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
+- [ ] Go to stock and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Go to 'prescriptions' and create a new prescription
 - [ ] Add 2 units of the item you chose to be tested 
 - [ ] after adding units and confirming, the status changes from 'new' to 'picked'
@@ -69,7 +69,7 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] After deleting the 'picked' prescription, the quantity goes back to the initial point.
 
 ### Change via Customer Return
-- [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
+- [ ] Go to stock and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Go to Outbound shipments and create a new Customer return
 - [ ] Add 2 units of the item you chose to be tested 
 - [ ] Confirm the status as `Verified`
@@ -77,7 +77,7 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] The increase via Customer Return should have created a new stock line. If you check the ledger tab it should say 'Customer return'
 
 ### Change via Supplier Return
-- [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
+- [ ] Go to stock and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Go to Inbound shipments and create a new Supplier return
 - [ ] Add 2 units of the item you chose to be tested 
 - [ ] Confirm the status as `Picked`
@@ -85,7 +85,7 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] The decrease via Supplier Return should have created a new stock line. If you check the ledger tab it should say 'Supplier return'
 
 ### Change via Repack: all packs
-- [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
+- [ ] Go to stock and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Go to 'repack' and double the package size. If pack size =1, make it 2, and so on.
 - [ ] Confirm the repack 
 - [ ] Automatically the ledger tab will have the total quantity repacked with a negative sign. If repacked 80 packs, it will show -80
@@ -94,7 +94,7 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Check the ledger tab. The changes via repacks should have created a new ledger line
 
 ### Change via Repack: only a few packs
-- [ ] Go to stock and choose a stock line to be tested. Take notes of the batch.
+- [ ] Go to stock and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Go to 'repack' and double the package size. If pack size =1, make it 2, and so on.
 - [ ] Confirm the repack 
 - [ ] Automatically the ledger tab will have the total quantity repacked with a negative sign. If repacked 80 packs, it will show -80
@@ -136,7 +136,7 @@ Go back to 'stock' and click on the stock line selected to be tested
 
 # Repacks
 ### Repack all packs from 1 specific item line
-- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Take note of the batch.
+- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Click on the stock line -> `Repack`
 - [ ] Choose to repack ALL available packs
 - [ ] Double the package size. If pack size = 1, make it 2, for example.
@@ -145,7 +145,7 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Go to Catalogue -> Items -> the item you were testing -> Ledger. The repack should have created a new line, showing the quantity and the details. Confirm everything is shown correctly.
 
 ### Repack only a few packs from 1 specific item line
-- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Take note of the batch.
+- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Click on the stock line -> `Repack`
 - [ ] Choose to repack only half of the available packs
 - [ ] Double the package size. If pack size = 1, make it 2, for example.
