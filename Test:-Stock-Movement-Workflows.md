@@ -13,7 +13,7 @@
 
 # Item Ledger
 
-### Changes via Stocktake
+### Change via `Stocktake`
 - [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Go to `Inventory -> Stocktakes` and create a new Stocktake. Add the batch you are testing.
 - [ ] Finalise the Stocktake.
