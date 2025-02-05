@@ -19,20 +19,20 @@
 - [ ] Finalise the Stocktake.
 - [ ] Go back to `Inventory -> View Stock` and click on the stock line you just tested -> Go to `Ledger`. The increase/decrease via Stocktake should have created a new ledger line. Check the numbers and the details are correct.
  
-### Change via positive inventory adjustment (existing stock line)
+### Change via positive Inventory Adjustment (existing stock line)
 - [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Do an inventory adjustment and increase the number of units of this specific item.
 - [ ] 'Increase/Decrease' dropdown allows you to choose which way to adjust the inventory. If decreasing, `Reason` field becomes compulsory. Enter the number of packs.
 - [ ] Finalise by clicking `Save`. 
 - [ ] Go back to `Inventory -> View Stock` and click on the stock line you were testing. Ledger should be showing the increase via stocktake.
 
-### Change via positive inventory adjustment (new stock line)
+### Change via positive Inventory Adjustment (new stock line)
 - [ ] Go to `Inventory -> View Stock` and click on the button on the top right 'New stock'
 - [ ] Choose an item from the catalogue. Pack Qty is the only compulsory field in the modal, but you can add details like batch, number of units and expiry date. If 'Reason' is configured, choose an option form the drop down list.
 - [ ] Finalise by clicking on `Save` - this will bring you to a more detailed view of the stockline you just added. Note the tabs appeared at the top - `Log` and `Ledger`. 
 - [ ] Go to `Ledger` -> as this is a new stockline, you will only see one entry there - it should say Inventory Adjustment.
 
-### Change via negative inventory adjustment
+### Change via negative Inventory Adjustment
 - [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Do an inventory adjustment and decrease the number of units of this specific item.
 - [ ] 'Increase/Decrease' dropdown allows you to choose which way to adjust the inventory. If decreasing, `Reason` field becomes compulsory. Enter the number of packs.
