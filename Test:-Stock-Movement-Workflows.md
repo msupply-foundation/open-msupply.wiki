@@ -81,25 +81,20 @@
 ### Change via Repack (all packs)
 - [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Click `Repack` -> `New` and double the pack size. If pack size  was 1, make it 2 :)
-- [ ] Fill out all the details and confirm the repack.
-- [ ] Automatically the ledger tab will have the total quantity repacked with a negative sign. If you repacked 80 packs, it will show -80
-- [ ] Go back to items view. New item lines with correct pack size will be created.
-- [ ] You should not be able to see any lines containing the old pack size.
-- [ ] Check the ledger tab. The changes via repacks should have created a new ledger line
+- [ ] Fill out all the details and confirm the repack. When repacking all packs, the old stock line will disappear (as now you will have a new stock line reflecting the new pack size). The system will show you a prompt warning the stock line will be removed and you will be redirected to the new stock line.
+- [ ] In `Inventory -> View Stock`, the old stock line is removed and new one will be shown. You should not be able to see any lines containing the old pack size.
+- [ ] In `Catalogue` -> `Items` -> the item you are testing -> `Ledger`, the ledger will be showing the repack. Make sure all the details are correct. Note there will be 2 lines per repack - one will show something like `-50` to account for the first stock line, and another one will show `50` added back as a repack. The balance and Stock on Hand values should stay the same overall.
 
 ### Change via Repack (only a few packs)
-- [ ] Go to stock and choose a stock line to be tested. Note the batch you will be testing.
-- [ ] Go to 'repack' and double the package size. If pack size =1, make it 2, and so on.
-- [ ] Confirm the repack 
-- [ ] Automatically the ledger tab will have the total quantity repacked with a negative sign. If repacked 80 packs, it will show -80
-- [ ] Go back to items view. New item lines with correct pack size will be created.
-- [ ] Check the ledger tab. The changes via repacks should have created a new ledger line
-- [ ] Go back to items view. The old pack size is still there, with the remaining packs.
-- [ ] Check the ledger tab. The changes via repacks should have created a new ledger line 
+- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
+- [ ] Click `Repack` -> `New` and double the pack size. If pack size  was 1, make it 2 :)
+- [ ] Fill out all the details and confirm the repack. You will stay on the same page and in Ledger, you will see for example `-50` showing the repack was done.
+- [ ] Go back to `Inventory -> View Stock` -> you will now see 2 entries of the item you are testing. One will have the old pack size and one will have the new one. Make sure the total number of units is the same as before repacking (e.g. the system shows the numbers accurately).
+- [ ] In `Catalogue` -> `Items` -> the item you are testing -> `Ledger`, the ledger will be showing the repack. Make sure all the details are correct. Note there will be 2 lines per repack - one will show something like `-50` to account for the first stock line, and another one will show `50` added back as a repack. The balance and Stock on Hand values should stay the same overall.
 
 # Inbound Shipments
 
-- [ ] Start off by creating a new **Inbound Shipment**. 
+- [ ] Start off by creating a new `Inbound Shipment`. 
 - [ ] When status is `New`, the item quantity under `Catalogue -> Items` & `Inventory -> View Stock` is not updated. Deleting a batch from `New` inbound shipment will not update the stock levels either.
 - [ ] When status is updated to `Delivered`, the item quantity under `Catalogue -> Items` is updated. `Inventory -> View Stock` will now show an extra line with the batch number you just added, and the `Pack Qty` should match the quantity you entered previously. If you are entering multiple batches of the same item, then 2 separate lines will show, now one with the combined quantity. 
 - [ ] Deleting a batch from `Delivered` inbound shipment should update the quantity under `Catalogue -> Items`. `Inventory -> View Stock` will be updated also - if one batch is deleted, then just that specific line will be removed.
@@ -108,7 +103,7 @@
 
 # Outbound Shipments
 
-- [ ] Start off by creating a new **Outbound Shipment**.
+- [ ] Start off by creating a new `Outbound Shipment`.
 - [ ] When entering a new `Outbound Shipment`, you will select an item and quantity you want to issue - for example, 20 packs of 1 tablet each. At this point, Outbound Shipment is still in `New` and is not affecting any stock levels. Deleting a batch from `New` outbound shipment will not update the stock levels either.
 - [ ] When pressing `Confirm Allocated`, it will change the item quantity under `Catalogue -> Items`, but will not change it under `Inventory -> View Stock`. `Ledger` will not have any updates at this stage either. Deleting an item/batch will reverse any changes done to `Catalogue -> Items` - e.g. the item should return back to the original quantity. 
 - [ ] `Confirm Picked` -> the item quantity under `Catalogue -> Items` stays the same, and `Inventory -> View Stock` quantity has now changed. `Ledger` will be updated with the Outbound Shipment's details and the quantity will be displayed as something like '-20'.
@@ -116,14 +111,14 @@
 
 # Customer Returns
 
-- [ ] Start off by creating a new **Customer Return**.
+- [ ] Start off by creating a new `Customer Return`.
 - [ ] When selecting an item returning, enter the quantity that is being returned to the store -> `Customer Return` is sitting as `New`. At this stage, both `Catalogue -> Items` and `Inventory -> View Stock` quantities are unchanged. `Ledger` does not have any updates. 
 - [ ] `Confirm Delivered` -> `Catalogue -> Items` quantity is updated to include the returned quantity, and `Inventory -> View Stock` will now have a new extra line for the returned quantity. `Ledger` for that entry is updated with the quantity being added and `Type Customer Return`.
 - [ ] `Confirm Verified` does not have any further changes on the stock levels.
 
 # Supplier Returns
 
-- [ ] Start off by creating a new **Supplier Return**.
+- [ ] Start off by creating a new `Supplier Return`.
 - [ ] When selecting an item to return, enter the quantity that is going to be returned -> `Supplier Return` is sitting as `New`. At this stage, `Catalogue -> Items` quantity is unchanged and `Inventory -> View Stock` quantity is unchanged. `Ledger` does not have any updates. 
 - [ ] `Confirm Picked` -> `Catalogue -> Items` quantity is updated to exclude the returning quantity, and `Inventory -> View Stock` quantity has also changed. `Ledger` will be updated with the Outbound Shipment's details and the quantity.
 - [ ] `Confirm Shipped/Delivered/Verified` do not have any further changes on the stock levels.
