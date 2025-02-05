@@ -37,52 +37,46 @@
 - [ ] Do an inventory adjustment and decrease the number of units of this specific item.
 - [ ] 'Increase/Decrease' dropdown allows you to choose which way to adjust the inventory. If decreasing, `Reason` field becomes compulsory. Enter the number of packs.
 - [ ] Finalise by clicking `Save`. 
-- [ ] Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Go back to `Inventory -> View Stock` and click on the stock line you were testing. Ledger should be showing the decrease via stocktake.
 
 ### Change via Outbound Shipment
 - [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
-- [ ] Go to 'Outbound shipments' and create a new shipment.
-- [ ] Add 2 units of the item you chose to be tested 
-- [ ] Confirm the shipment as `Picked`
-- [ ] Go back to 'stock' and click on the stock line selected to be tested
-- [ ] Check the ledger tab. The decrease via outbound shipment should have created a new ledger line. Check the details to make sure they match.
+- [ ] Go to `Outbound shipments` and create a new shipment.
+- [ ] Add 2 units of the item you chose to be tested.
+- [ ] Confirm the shipment as `Picked`.
+- [ ] Go back to `Inventory -> View Stock` and click on the stock line you just tested. Ledger should be showing the decrease in stock and outbound shipment details. Check the details to make sure they match.
 
 ### Change via Inbound Shipment
-- [ ] Go to stock and choose a stock line to be tested. Note the batch you will be testing.
-- [ ] Go to 'Inbound shipments' and create a new shipment.
-- [ ] Add 2 units of the item you chose to be tested 
+- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
+- [ ] Go to `Inbound shipments` and create a new shipment.
+- [ ] Add 2 units of the item you chose to test.
 - [ ] Confirm the shipment as `Delivered`
 - [ ] Go back to 'stock' and click on the stock line selected to be tested
-- [ ] Check the ledger tab. The increase via Inbound Shipment should have created a new ledger line. Check the details to make sure they match.
+- [ ] Go back to `Inventory -> View Stock` and click on the stock line you just tested. Ledger should be showing the decrease in stock and outbound shipment details. Check the details to make sure they match.
 
 ### Change via Dispensing
-- [ ] Go to stock and choose a stock line to be tested. Note the batch you will be testing.
-- [ ] Go to 'prescriptions' and create a new prescription
-- [ ] Add 2 units of the item you chose to be tested 
-- [ ] after adding units and confirming, the status changes from 'new' to 'picked'
-- [ ] Go back to 'stock' and click on the stock line selected to be tested
-- [ ] Check the ledger tab. The decrease via dispensing should have created a new ledger line
-- [ ] Go to the prescription module, select the 'picked' prescription and delete it by clicking on 'actions
-Go back to 'stock' and click on the stock line selected to be tested
-- [ ] Check the ledger tab. Because the prescription was deleted, the ledger line is erased.
-- [ ] After deleting the 'picked' prescription, the quantity goes back to the initial point.
+- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
+- [ ] Go to `Dispensary -> Prescriptions` and create a new prescription.
+- [ ] Add 2 units of the item you chose to test.
+- [ ] As you add an item to the prescription, the status will automatically change to `Picked`.
+- [ ] Go back to `Inventory -> View Stock` and click on the stock line you just tested. Ledger should be showing the decrease in stock and prescription details. Check the details to make sure they match.
+- [ ] Go to the prescription module, select your `Picked` prescription and delete it.
+- [ ] Go back to `Inventory -> View Stock` and click on the stock line you just tested. Ledger line should be removed now as the prescription is deleted. 
+- [ ] When verifying a prescription, it has no further changes on ledger or stock levels.
 
 ### Change via Customer Return
-- [ ] Go to stock and choose a stock line to be tested. Note the batch you will be testing.
-- [ ] Go to Outbound shipments and create a new Customer return
-- [ ] Add 2 units of the item you chose to be tested 
+- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
+- [ ] Go to `Distribution` -> `Outbound Shipments` and create a new `Customer return`
+- [ ] Add 2 units of the item you chose to test.
 - [ ] Confirm the status as `Verified`
-- [ ] Go back to 'stock' 
-- [ ] The increase via Customer Return should have created a new stock line. If you check the ledger tab it should say 'Customer return'
+- [ ] Go back to `Inventory -> View Stock` and click on the stock line you just tested. Ledger should be showing the increase in stock and customer return details. Check the details to make sure they match.
 
 ### Change via Supplier Return
-- [ ] Go to stock and choose a stock line to be tested. Note the batch you will be testing.
-- [ ] Go to Inbound shipments and create a new Supplier return
-- [ ] Add 2 units of the item you chose to be tested 
-- [ ] Confirm the status as `Picked`
-- [ ] Go back to 'stock' 
-- [ ] The decrease via Supplier Return should have created a new stock line. If you check the ledger tab it should say 'Supplier return'
+- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
+- [ ] Go to `Replenishment` -> `Inbound Shipments` and create a new `Supplier return`.
+- [ ] Add 2 units of the item you chose to test.
+- [ ] Confirm the status as `Picked`.
+- [ ] Go back to `Inventory -> View Stock` and click on the stock line you just tested. Ledger should be showing the decrease in stock and customer return details. Check the details to make sure they match.
 
 ### Change via Repack (all packs)
 - [ ] Go to stock and choose a stock line to be tested. Note the batch you will be testing.
