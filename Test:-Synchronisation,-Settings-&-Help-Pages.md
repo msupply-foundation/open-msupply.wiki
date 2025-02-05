@@ -52,9 +52,7 @@
 - [ ] Interval seconds text field should be editable. 
 - [ ] For the time being, none of the changes can be saved unless the password is entered. If the password is not entered, the Save button is greyed out and not clickable. 
 
-### Support  
-
-**DESKTOP TESTING**
+### Support: Desktop Testing
 
 - [ ] You can click the 'View' button next to Server Log -> a window will appear, where you can choose a log file. Depending on how big the log file is, it can be split into multiple ones -> omsupply.log will always have the most up-to-date information. You should be able to click on the dropdown field to choose a log file. 
 - [ ] Clicking `Save` will download the file. 
@@ -64,7 +62,7 @@
 - [ ] In the top right corner, omSupply version number should be displayed, alongside the Site's name, the server being used and a QR code.
 - [ ] You should be able to click on the QR Code to enlarge it -> this is for an easier integration with Cold Chain, where you can scan the barcode with a camera.
 
-**TABLET TESTING**
+### Support: Tablet Testing
 
 - [ ] You can toggle the Mode between `Client` and `Server`. If you are on a Server setting, switching to Client will log you out and present you with the initial setup screen. There, you can select Available Servers -> select your home one. After that, you will need to log into omSupply. When using Client mode, you are unable to download the Database. The rest of the settings should look the same. 
 - [ ] If you are on a Client setting, switching to Server will not log you out, and you can continue testing as per normal. 
