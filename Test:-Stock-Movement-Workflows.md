@@ -84,7 +84,7 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] Go back to 'stock' 
 - [ ] The decrease via Supplier Return should have created a new stock line. If you check the ledger tab it should say 'Supplier return'
 
-### Change via Repack: all packs
+### Change via Repack (all packs)
 - [ ] Go to stock and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Go to 'repack' and double the package size. If pack size =1, make it 2, and so on.
 - [ ] Confirm the repack 
@@ -93,7 +93,7 @@ Go back to 'stock' and click on the stock line selected to be tested
 - [ ] You should not be able to see any lines containing the old pack size.
 - [ ] Check the ledger tab. The changes via repacks should have created a new ledger line
 
-### Change via Repack: only a few packs
+### Change via Repack (only a few packs)
 - [ ] Go to stock and choose a stock line to be tested. Note the batch you will be testing.
 - [ ] Go to 'repack' and double the package size. If pack size =1, make it 2, and so on.
 - [ ] Confirm the repack 
