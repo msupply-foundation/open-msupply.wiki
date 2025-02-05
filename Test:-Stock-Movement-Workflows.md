@@ -79,10 +79,10 @@
 - [ ] Go back to `Inventory -> View Stock` and click on the stock line you just tested. Ledger should be showing the decrease in stock and customer return details. Check the details to make sure they match.
 
 ### Change via Repack (all packs)
-- [ ] Go to stock and choose a stock line to be tested. Note the batch you will be testing.
-- [ ] Go to 'repack' and double the package size. If pack size =1, make it 2, and so on.
-- [ ] Confirm the repack 
-- [ ] Automatically the ledger tab will have the total quantity repacked with a negative sign. If repacked 80 packs, it will show -80
+- [ ] Go to `Inventory -> View Stock` and choose a stock line to be tested. Note the batch you will be testing.
+- [ ] Click `Repack` -> `New` and double the pack size. If pack size  was 1, make it 2 :)
+- [ ] Fill out all the details and confirm the repack.
+- [ ] Automatically the ledger tab will have the total quantity repacked with a negative sign. If you repacked 80 packs, it will show -80
 - [ ] Go back to items view. New item lines with correct pack size will be created.
 - [ ] You should not be able to see any lines containing the old pack size.
 - [ ] Check the ledger tab. The changes via repacks should have created a new ledger line
