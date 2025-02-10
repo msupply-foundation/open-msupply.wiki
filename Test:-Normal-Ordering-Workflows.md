@@ -52,7 +52,7 @@ There is a customer store (**store A**) and a supplying store (**store B**).
 - [ ] After the status is `Picked`, the same quantity of the items is reduced from the stocklines
   - [ ] Under `Inventory>View Stock`, see that the quantity of the item (from the outbound) is reduced as per the outbound quantity
 
-## Receiving through Inbounds
+## Store A: Receiving an Inbound Shipment
 - [ ] Now after the order has been fulfilled, in customer-side we receive the inbound
 - [ ] Navigate to `Replenishment>Inbound Shipment`
 - [ ] Open the received inbound.
