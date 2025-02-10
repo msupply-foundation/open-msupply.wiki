@@ -23,20 +23,18 @@ There is a customer store (**store A**) and a supplying store (**store B**).
 > To test the customer requisitions as a part of a workflow, you will need to test both auto-generated customer requisitions (meaning it came from an internal order from another store), and manual requisitions.
 
 ### Auto-generated Customer Requisition
-
-- [ ] You will need to create an internal order from another store, addressed to your testing store. Once generated for a few items, sync both stores and navigate to Distribution -> Requisitions to view your new customer requisition.
-- [ ] Click on it -> you will see the items added to it and some fields you can edit when issuing quantity. You will see `Stock on Hand` and `AMC` fields - they are the requesting store's numbers, make sure they match with the store that created the internal order. 
-- [ ] Changing the Issued cells do not have any effect on ledger or item quantity - creating and shipping the actual outbound shipment from the customer requisition will. But this is tested in another testing suite :)
+- [ ] Once an Internal Order from the above testing steps has been generated, sync both stores and navigate to `Distribution` -> `Requisitions` to view your new customer requisition.
+- [ ] Click on it -> you will see the items added to it and some fields you can edit when issuing quantity. You will see `Stock on Hand` and `AMC` fields - they are the customer store's numbers, make sure they match with the store that created the internal order. 
+- [ ] Changing the `Issued cells` does not have any effect on ledger or item quantity - creating and shipping the actual outbound shipment from the customer requisition will. But this is tested in another testing suite :)
 - [ ] Finalising the requisition will prevent you from creating an outbound shipment, so to continue testing create an outbound shipment and move onto the next testing suite. 
 
 ### Manual Customer Requisition
-
 - [ ] The main difference is that you are now able to add items to the requisition. `Stock on Hand`, `AMC`, `Requested Quantity`, `Quantity to Supply` and `Comment` are now all editable. 
 - [ ] Changing the `Stock on Hand` or `AMC` fields will not have effect on the requesting store's details as those are manually entered. 
-- [ ] Similarly, changing the Issued cells do not have any effect on ledger or item quantity - creating and shipping the actual outbound shipment from the customer requisition will. But this is tested in another testing suite :)
+- [ ] Similarly, changing the `Issued cells` does not have any effect on ledger or item quantity - creating and shipping the actual outbound shipment from the customer requisition will. But this is tested in another testing suite :)
 - [ ] Finalising the requisition will prevent you from creating an outbound shipment, so to continue testing create an outbound shipment and move onto the next testing suite. 
 
-## Supplying through Outbounds
+## Store B: Creating an Outbound Shipment
 - [ ] In the newly opened Outbound, only the items for for which valid(positive) quan was supplied in previous Requisition appear here
 - [ ] The supplied quantity from previous requisition is the **same value** as `Pack Qty` in this Outbound
 - [ ] By default, all the lines appeared are placeholder lines
