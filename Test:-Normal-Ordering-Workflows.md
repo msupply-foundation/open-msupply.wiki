@@ -1,5 +1,13 @@
-# Normal Ordering & Receiving Workflows
-**USER STORY**:
+# Normal Ordering Workflows
+
+The easiest way to understand the ordering process in omSupply is: 
+
+There is a customer store (store A) and a supplying store (store B). 
+
+* Store A: Places an Internal order for items they need to restock. 
+* Store B: Receives a Customer Requisition. They fulfil it and send it to Store A as an Outbound Shipment.
+* Store A: Receives an Inbound Shipment.
+
 * **As a customer**: I would place an order with list of items I'd want to restock for my store. Upon successful completion of the order, I'll receive those ordered stocks.
 * **As a supplier**: I would receive the order, which I'll process and then supply back to the customer.
 
