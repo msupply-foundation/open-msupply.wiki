@@ -8,9 +8,6 @@ There is a customer store (store A) and a supplying store (store B).
 * Store B: Receives a Customer Requisition. They fulfil it and send it to Store A as an Outbound Shipment.
 * Store A: Receives an Inbound Shipment.
 
-* **As a customer**: I would place an order with list of items I'd want to restock for my store. Upon successful completion of the order, I'll receive those ordered stocks.
-* **As a supplier**: I would receive the order, which I'll process and then supply back to the customer.
-
 ## Creating/Placing Internal Order
 - [ ] Navigate to Replenishment>Internal Orders
 - [ ] On top right, click the `New Order` button
