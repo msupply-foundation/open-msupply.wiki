@@ -2,7 +2,7 @@
 
 The easiest way to understand the ordering process in omSupply is: 
 
-There is a customer store (store A) and a supplying store (store B). 
+There is a customer store (**store A**) and a supplying store (**store B**). 
 
 * **Store A**: Places an `Internal Order` for items they need to restock. 
 * **Store B**: Receives a `Customer Requisition`. They fulfil it and send it to Store A as an `Outbound Shipment`.
