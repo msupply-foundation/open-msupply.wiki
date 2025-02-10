@@ -17,9 +17,10 @@ There is a customer store (**store A**) and a supplying store (**store B**).
 - [ ] There is confirmation alert -> when clicking OK, the order status is now changed to `Sent`.
 - [ ] The order details are not editable anymore, but you can still change the status to `Finalised`.
 
-## Receiving Customer Requisitions
+## Store B: Receiving a Customer Requisition
 
-- [ ] To test the customer requisitions as a part of a workflow, you will need to test both auto-generated customer requisitions (meaning it came from an internal order from another store), and manual requisitions.
+> [!NOTE]
+> To test the customer requisitions as a part of a workflow, you will need to test both auto-generated customer requisitions (meaning it came from an internal order from another store), and manual requisitions.
 
 ### Auto-generated Customer Requisition
 
