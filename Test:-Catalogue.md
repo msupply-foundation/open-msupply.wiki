@@ -87,22 +87,11 @@ Assets under Catalogue are for viewing the Equipment that can be added under the
 - [ ] Choose Catalogue -> Master Lists in the Navigation Panel.
 - [ ] You will be presented with a list of Master Lists (if you don't see any, you are probably just starting!).
 
-### Filtering
-
-- [ ] Click on arrow next to Name -> the lists should be sorted alphabetically.
-- [ ] Click on arrow next to Description -> the lists should be sorted alphabetically. 
-- [ ] In the top left corner, you will see a search box. Typing in a few letters from a word should bring up results, for example if you type in 'MOS', the results will include words such as 'Moscow', 'Thermos' etc.
-- [ ] You cannot search by words in Description. 
-
 ### Master List Details
 
 - [ ] You should be able to click on any Master List and the new window, showing detailed view, will appear.
 - [ ] At the top of the page, you will see a description, if this Master List has one. You will see the list of items included in that specific Master List. 
-- [ ] None of the details should be editable (at this current stage), as the Master Lists get synced from mSupply Desktop.
-- [ ] Click on the arrow next to Code -> the codes should be sorted from smallest number to largest, and vice versa. If you have any codes starting with letters, they will come after the largest number.
-- [ ] Click on arrow next to Name -> the lists should be sorted alphabetically.
-
-### Other
-
-- [ ] Rows per page in the bottom right corner should be clickable - e.g. click between different options of how to display records per page. You should be able to change between pages as well.
-- [ ] In the top right corner, you should click the 'Export' button. The expected behaviour is that the exported Excel sheet will show the Master Lists the store has visibility into. E.g. if you are seeing 2 Master Lists in omSupply, the report will also only show 2 Master Lists. Check the report to make sure other Master Lists are not visible. 
+- [ ] None of the details should be editable (at this current stage), as the Master Lists get synced from mSupply.
+- [ ] Sorting by columns should work. Filtering by Master List name should work. 
+- [ ] You can also export the Master Lists by clicking the `Export` button in the top right corner. The expected behaviour is that the exported Excel sheet will show the Master Lists the store has visibility into. E.g. if you are seeing 2 Master Lists in omSupply, the report will also only show 2 Master Lists. Check the report to make sure other Master Lists are not visible. 
+- [ ] In both detailed view and list view of all master lists, filtering, sorting, rows per page and clicking through pages should work as expected.
