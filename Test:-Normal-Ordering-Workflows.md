@@ -35,42 +35,21 @@ There is a customer store (**store A**) and a supplying store (**store B**).
 - [ ] Finalising the requisition will prevent you from creating an outbound shipment, so to continue testing create an outbound shipment and move onto the next testing suite. 
 
 ## Store B: Creating an Outbound Shipment
-- [ ] In the newly opened Outbound, only the items for for which valid(positive) quan was supplied in previous Requisition appear here
-- [ ] The supplied quantity from previous requisition is the **same value** as `Pack Qty` in this Outbound
-- [ ] By default, all the lines appeared are placeholder lines
-- [ ] You can select the lines and click `Allocate placeholder lines` from Actions
-- [ ] This will allocate the lines with existing stock
-- [ ] For successful allocation, there will be proper toast message like `n no. of lines allocated`, where n is the no. of lines allocated
-- [ ] In case the line could not be allocated (this could be because of stocks not available, or expired stocks, etc), there will be error toast message like  `n no. of lines not allocated`, where n is the no. of lines not-allocated
-    - [ ] The unallocated lines still remain as placeholder lines
-- [ ] Click on `Confirm Allocated`
-    - [ ] Until the placeholder lines are not deleted from the Outbound, you can't proceed.
-- [ ] After deleting placeholder lines, you can `Confirm Allocated`.
-- [ ] The next status is `Picked`
-- [ ] The final status is `Shipped`
-- [ ] You can also directly proceed to `Shipped` by selecting the last, but note: you cannot move back
-- [ ] After the status is `Picked`, the same quantity of the items is reduced from the stocklines
-  - [ ] Under `Inventory>View Stock`, see that the quantity of the item (from the outbound) is reduced as per the outbound quantity
+- [ ] Once you create an Outbound Shipment from a Customer Requisition, you will be taken to the page where you can edit the details.
+- [ ] The supplied quantity from customer requisition is the **same value** as `Pack Qty` in this Outbound Shipment.
+- [ ] By default, all the lines shown are placeholder lines. You can select the lines and click `Allocate placeholder lines` from Actions.
+- [ ] The unallocated lines remain as placeholder lines.
+- [ ] Click on `Confirm Allocated` - this action will also remove any placeholder lines that have not been allocated. 
+- [ ] As this is a testing suite for workflow only, we will not be covering the in-depth testing of filters, adding items and buttons on the screen - this will be done as a part of [Distribution](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Distribution) testing further on.
+- [ ] Changing the status to Picked will affect the ledger quantity - it should go down. Once the Outbound Shipment is sent, it should appear as `Inbound Shipment` in Store A.
 
 ## Store A: Receiving an Inbound Shipment
-- [ ] Now after the order has been fulfilled, in customer-side we receive the inbound
-- [ ] Navigate to `Replenishment>Inbound Shipment`
-- [ ] Open the received inbound.
-    - [ ] In case there are other Inbounds as well, one way to identify your Inbound is to check/open the IO you created
-    - [ ] Under `More`, there link to shipment-number under the `Related documents`
-- [ ] Since this is a result of stock-transfer (i.e., through outbound from another oms-store to current oms-store), you'll see some info message regarding it. It could be sth like `this shipment was created automatically....`
-- [ ] There are item lines which were in the previous outbound shipment
-- [ ] The `Unit Qty` is the same as the values entered in the previous outbound shipment
-- [ ] The `Add item` buttons are disabled until the status is `Delivered`
-- [ ] Confirm shipment as `Delivered`
-- [ ] Now the item lines have been stocked-in
-    - [ ] Check under `Inventory>View stock`
-    - [ ] The item lines which were confirmed delivered appear 
-- [ ] After `Delivered`, the `Add item` buttons are now enabled
-- [ ] You can add new items to the inbound
-- [ ] You can edit the existing item lines (quan, batch, expiry-date, prices)
-- [ ] On editing the item lines, the changes reflect in inventory as well
-    - [ ] Check under `Inventory>View stock`
-- [ ] Confirm the status to `Verified`
-- [ ] Now the inbound is not editable anymore
-- [ ] Also, the stocks are still the same in inventory
+- [ ] After the Outbound Shipment from Store B has been sent, you will now receive Inbound Shipment in Store A. Navigate to `Replenishment` -> `Inbound Shipments` to view it.
+- [ ] When you open the Inbound Shipment, Under `More`, there is a link to shipment number under `Related documents`.
+- [ ] Since this is a result of a **stock transfer** (i.e., through a transaction from one omSupply store to another), you will see a message - it will be something like `this shipment was created automatically...`
+- [ ] Check that all the items from Outbound Shipment are showing in the Inbound Shipment. The `Unit Qty` value is the same as the value entered in the Outbound Shipment.
+- [ ] The `Add item` button is disabled until the status of the shipment is `Delivered`.
+- [ ] When you confirm shipment as `Delivered`, the item ledger will have the quantity added - you can check under `Inventory` -> `View Stock` and under `Catalogue` -> `Items` -> `your item's ledger`.
+- [ ] The `Add item` button is now enabled - you can add new items to the Inbound Shipment.
+- [ ] As this is a testing suite for workflow only, we will not be covering the in-depth testing of filters, adding items and buttons on the screen - this will be done as a part of [Replenishment](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Replenishment) testing further on.
+- [ ] Confirm the shipment as `Verified` - now the Inbound Shipment is not editable anymore.
