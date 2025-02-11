@@ -42,18 +42,37 @@ Assets under Catalogue are for viewing the Equipment that can be added under the
 ### Item Details
 
 - [ ] When clicking on a specific item, you will see 4 tabs - `General`, `Master Lists`, `Ledger` and `Variants`.
-- [ ] Under `General`, you will see general details for the item. At this stage, none of them are editable in omSupply -> as a part of testing this suite, change a few details in mSupply, sync both stores and see if the details have updated in omSupply.
+- [ ] `General`: you will see general details for the item. At this stage, none of them are editable in omSupply -> as a part of testing this suite, change a few details in mSupply, sync both stores and see if the details have updated in omSupply.
 - [ ] If you are testing on a Remote Site (e.g. not a Central Server), you will be able to assign a Cold chain storage location with temperature ranges on that page. This is not available on the Central Server - once tested on a Remote Site, make sure your changes are saved.
-- [ ] Under `Master Lists`, you will see all Master Lists the item is currently a part of. To test this, add this item to a few Master Lists and remove from a few in mSupply, sync and see if the changes are saved.
-- [ ] Under `Ledger`, you will be able to see all historic transactions the item was a part of. Item Ledger is tested thoroughly as a part of [Stock Movement Workflows](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Stock-Movement-Workflows) testing suite, so we will not go in-depth here. However, it is still worth checking the item balance makes sense through the transactions and nothing really stands out! Also, clicking on a specific transaction will bring you to that transaction - unless it was an inventory adjustment, which does not have an 'entry' in omSupply.
-- [ ] Under `Variants`, you will be able to create Item Variants. 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] `Master Lists`: you will see all Master Lists the item is currently a part of. To test this, add this item to a few Master Lists and remove from a few in mSupply, sync and see if the changes are saved.
+- [ ] `Ledger`: you will be able to see all historic transactions the item was a part of. Item Ledger is tested thoroughly as a part of [Stock Movement Workflows](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Stock-Movement-Workflows) testing suite, so we will not go in-depth here. However, it is still worth checking the item balance makes sense through the transactions and nothing really stands out! Also, clicking on a specific transaction will bring you to that transaction - unless it was an inventory adjustment, which does not have an 'entry' in omSupply.
+
+#### Variants
+
+- [ ] `Variants`: you will be able to create Item Variants. On OMS Central server, click the `Add Variant` button in the top right - it will open a modal.
+- [ ] You can't save until you define a name.
+- [ ] To see `Temperature` options, you will need to add location types in mSupply.
+- [ ] To see `Manufacturers` options, you will need to add names marked as Manufacturer.
+- [ ] Saving an item variant adds it to the view, and clicking the `Edit` button reopens the modal and you can make changes.
+- [ ] Clicking the delete button gives a confirmation modal, then deletes the variant.
+
+#### Item bundling 
+
+- [ ] Have variants configured for at least 2 different items.
+- [ ] Under a variant, click the add bundled item button.
+- [ ] You cannot select the item you are already editing (i.e. you cannot bundle 2 variants of the same item). So select a variant of the other item.
+- [ ] Define a ratio and click Save - a row has been added to the bundled items table.
+- [ ] Click the row to edit; delete button shows a confirmation, then deletes the bundled item.
+- [ ] After adding a bundled item, ensure you can't bundle the same variant twice
+- [ ] When viewing the other variant, the inverse of the ratio is shown
+- [ ] You cannot bundle items onto the other variant (nested bundling NOT allowed)
+- [ ] Item variant column/input should now be visible in
+   - [ ] Customer return edit modal
+   - [ ] Inbound shipment edit modal
+   - [ ] Stock view detail page
+        - [ ] The item variant options on these pages should be available on remote sites after syncing
+        - [ ] You should be able to reinitialise remote site and the item variants still populated in e.g. inbound shipment
+  - [ ] On OMS Remote site, there is no `Variants` tab in item detail
 
 # Master Lists
 
