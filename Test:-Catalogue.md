@@ -27,7 +27,7 @@ Assets under Catalogue are for viewing the Equipment that can be added under the
 
 - [ ] Make sure all the sorting works - click on each column twice and make sure the page is not crashing, there is no infinite loading spinner and the sorting is working as expected.
 - [ ] You can filter by most columns - at the moment, there are options between `Category`, `Code`, `Manufacturer`, `Model`, `Sub catalogue` and `Type`. Make sure filtering produces appropriate results - for example, the results match whatever you enter and don't show any extra lines.
-- [ ] `Rows per page` should be working as expected.
+- [ ] `Rows per page` should be working as expected, and you are able to click through pages.
 
 # Items
 
@@ -73,6 +73,12 @@ Assets under Catalogue are for viewing the Equipment that can be added under the
         - [ ] The item variant options on these pages should be available on remote sites after syncing
         - [ ] You should be able to reinitialise remote site and the item variants still populated in e.g. inbound shipment
   - [ ] On OMS Remote site, there is no `Variants` tab in item detail
+
+### Other
+
+- [ ] Make sure all the sorting works - click on each column twice and make sure the page is not crashing, there is no infinite loading spinner and the sorting is working as expected.
+- [ ] You can filter by item code or name.
+- [ ] `Rows per page` should be working as expected, and you are able to click through pages.
 
 # Master Lists
 
