@@ -23,28 +23,11 @@ Assets under Catalogue are for viewing the Equipment that can be added under the
 - [ ] In the top right corner, click `Create Log Reason` - you should be able to enter the name and choose a status to associate with it. The choice is 6 options - `Decommissioned`, `Functioning`, `Functioning but needs attention`, `Not functioning`, `Not in use` & `Unserviceable`.
 - [ ] You should also be able to delete Log Reasons. You should also be able to filter by status.
 
-### Filtering
-- [ ] Click on the arrow next to Sub Catalogue -> the catalogues should be sorted alphabetically from A-Z and vice versa. 
-- [ ] Click on the arrow next to Code -> the codes should be sorted from smallest number to largest, and vice versa. 
-- [ ] Type should not have sorting enabled. Click on the arrow next to Manufacturer -> the names should be sorted alphabetically from A-Z and vice versa.
-- [ ] Click on the arrow next to Model -> the models should be sorted from smallest number to largest, and vice versa. If you have any codes starting with letters, they will come after the largest number. 
-- [ ] Class and Category should not have sorting enabled. 
-- [ ] In the top left corner, you should see a 'Filters' dropdown box, which you can click on and select appropriate filters. 
-- [ ] Category should be a dropdown box, where you can select pre-set options and filter the items that way. Code, Manufacturer, Model and Sub catalogue are search boxes, where you can enter the values you are looking for. Type is also a dropdown box with pre-selected options. 
-- [ ] Clicking 'Remove all filters' should remove all boxes and reset the view on the main screen. 
-### Log Reasons
-- [ ] In the top right corner, you should be able to click "Manage asset log reasons" which will open another window with options.
-- [ ] You should be able to select certain log reasons and click Actions -> Delete Selected Lines to remove a log reason. 
-- [ ] In the top left corner, you can click 'Filter by status' and select out of 5 options - Decommissioned, Functioning, Functioning but needs attention, Not functioning and Not in use. 
-- [ ] To create a new log reason, click the button in the top right corner -> this will open a new window where you can enter the necessary details. 
-- [ ] Enter the reason, then select a status from a dropdown menu -> click OK -> your new reason should display on the main screen now.
-### Asset details
-- [ ] At this stage, you cannot click into a specific Asset. On the most righthand side of the screen, you can select individual assets and delete them by pressing Actions dropdown -> 'Delete selected lines'. 
-- [ ] Clicking the three lines should allow you to hide/show certain columns. 
 ### Other
-- [ ] In the top right corner, clicking 'Import' should allow you to import a file of assets if you have one. 
-- [ ] Clicking 'Export' will download a CSV file onto your device. 
-- [ ] Rows per page in the bottom right corner should be clickable - e.g. click between different options of how to display records per page. You should be able to change between pages as well. 
+
+- [ ] Make sure all the sorting works - click on each column twice and make sure the page is not crashing, there is no infinite loading spinner and the sorting is working as expected.
+- [ ] You can filter by most columns - at the moment, there are options between `Category`, `Code`, `Manufacturer`, `Model`, `Sub catalogue` and `Type`. Make sure filtering produces appropriate results - for example, the results match whatever you enter and don't show any extra lines.
+- [ ] `Rows per page` should be working as expected.
 
 # Items
 
