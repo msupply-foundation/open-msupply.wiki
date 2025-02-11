@@ -8,12 +8,20 @@ Assets under Catalogue are for viewing the Equipment that can be added under the
 - [ ] You will be presented with a list of Assets (if you don't see any, you are probably just starting!). 
 - [ ] To view or use the list of Assets, User Permissions must be given to the default user. Instructions can be found [here](https://docs.msupply.org.nz/admin:managing_users?s[]=user&s[]=permission)
 
-### Importing Assets
+### Importing & Exporting Assets
 
 - [ ] On the page, you are able to import new assets into your store. Click on the `Import` button to get started.
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] You will have an option to download a template you can fill out - please note, on a tablet, the function of downloading the file is not supported, so you can only fill out the template when testing on a desktop.
+- [ ] Open the template - you will see some columns with hints on how to fill them out - e.g. code or type, and some columns that are left blank. Play around with the cells for testing purposes - e.g. try uploading duplicated assets (same code), leave some cells blank, fill out all the cells etc. It is good to try and upload a few files to test different scenarios on how users might fill out the spreadsheet.
+- [ ] If you run into any errors during import, the editing window should let you know which cells are causing the issues - e.g. it can let you know `X isn't a valid class`, `Y isn't a valid Category`. You are also able to export the file with errors and edit that instead of your original spreadsheet.
+- [ ] Once all the errors are fixed, your import should be successful - the new assets will now appear in your list view. Make sure the details match the ones you entered when importing.
+- [ ] Clicking on the `Export` button downloads a CSV file with all the assets that have been added to your store.
+
+### Manage Asset Log Reasons
+
+- [ ] In the top right corner, you should be able to click `Manage asset log reasons` which will open another window with options.
+- [ ] In the top right corner, click `Create Log Reason` - you should be able to enter the name and choose a status to associate with it. The choice is 6 options - `Decommissioned`, `Functioning`, `Functioning but needs attention`, `Not functioning`, `Not in use` & `Unserviceable`.
+- [ ] You should also be able to delete Log Reasons. You should also be able to filter by status.
 
 ### Filtering
 - [ ] Click on the arrow next to Sub Catalogue -> the catalogues should be sorted alphabetically from A-Z and vice versa. 
