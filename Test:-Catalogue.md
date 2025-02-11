@@ -33,27 +33,27 @@ Assets under Catalogue are for viewing the Equipment that can be added under the
 
 ### General
 
-A few things to note:
-
-1. Currently, omSupply does not have the functionality to add items, and they have to be added through mSupply and sync over. This is not included in testing. 
-2. omSupply docs for Items: [here](https://docs.msupply.foundation/docs/catalogue/items/)
+>[!NOTE]
+> Currently, omSupply does not have the functionality to add items, and they have to be added through mSupply and synced. This is not included in testing. 
 
 - [ ] Choose Catalogue -> Items in the Navigation Panel. 
 - [ ] You will be presented with a list of Items (if you don't see any, you are probably just starting!).
-### Filtering
-- [ ] Click on the arrow next to Code -> the codes should be sorted from smallest number to largest, and vice versa. If you have any codes starting with letters, they will come after the largest number. 
-- [ ] Click on arrow next to Name -> the items should be sorted alphabetically. 
-- [ ] Clicking on ⓘ (and holding it if on Android) next to SOH, AMC or MOS should display a little text box, providing explanation what abbreviations stand for. 
-- [ ] In the top left corner, you will see a search box. Typing in a few letters from a word should bring up results, for example if you type in 'acc', the results will include words such as 'accessory', 'vaccine' and 'accucheck'
-- [ ] The same concept applies to item codes - if you search by typing in 53, the following code can appear: 03_0553 as well as 53_0876. 
-- [ ] '_' is a wild card, which gets treated as a random number. if you type in 55_1, it can be treated as 5501, 5511, 5521, 5591 etc. 
+
 ### Item Details
-- [ ] You should be able to click on any item and the new window, showing detailed view, will appear. 
-- [ ] None of the details should be editable (at this current stage), as the products get synced from mSupply Desktop. 
-- [ ] When navigating from 'List' view into a specific product view, make sure the numbers shown under SOH/AMC/MOS in 'List' view match the numbers you see in a specific view. For example, if MOS is 0.5 months in List view, it should be the same in detailed view. The formatting/rounding of numbers should be consistent too. 
-- [ ] Master Lists tab should be clickable -> you should see the master list details. 
-### Other
-- [ ] Rows per page in the bottom right corner should be clickable - e.g. click between different options of how to display records per page. You should be able to change between pages as well. 
+
+- [ ] When clicking on a specific item, you will see 4 tabs - `General`, `Master Lists`, `Ledger` and `Variants`.
+- [ ] Under `General`, you will see general details for the item. At this stage, none of them are editable in omSupply -> as a part of testing this suite, change a few details in mSupply, sync both stores and see if the details have updated in omSupply.
+- [ ] If you are testing on a Remote Site (e.g. not a Central Server), you will be able to assign a Cold chain storage location with temperature ranges on that page. This is not available on the Central Server - once tested on a Remote Site, make sure your changes are saved.
+- [ ] Under `Master Lists`, you will see all Master Lists the item is currently a part of. To test this, add this item to a few Master Lists and remove from a few in mSupply, sync and see if the changes are saved.
+- [ ] Under `Ledger`, you will be able to see all historic transactions the item was a part of. Item Ledger is tested thoroughly as a part of [Stock Movement Workflows](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Stock-Movement-Workflows) testing suite, so we will not go in-depth here. However, it is still worth checking the item balance makes sense through the transactions and nothing really stands out! Also, clicking on a specific transaction will bring you to that transaction - unless it was an inventory adjustment, which does not have an 'entry' in omSupply.
+- [ ] Under `Variants`, you will be able to create Item Variants. 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
 
 # Master Lists
 
