@@ -1,11 +1,11 @@
 # Locations
 
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] Go to `Inventory` -> `Locations`: here you will be able to see a list of locations currently added to your store. If nothing is showing there, you are probably just starting out! :)
+- [ ] In the top right, you can click `New Location` -> this will bring a pop-up window where you can edit the details. Enter the name, the code and choose a cold storage type with temperature ranges which you want to associate with your location. If no options are available, you will need to add location types in mSupply.
+- [ ] Clicking `On Hold` will put location into an on hold state, meaning goods in this location cannot be selected for issue to customers. Goods can be moved in to, and out, of the location but they cannot be issued from that location.
+- [ ] To test the above, choose one location you will put on hold and try issuing stock from it using different scenarios - e.g. move stock to a different location, try dispensing an item from an on hold location etc.
+- [ ] Once all the changes are done, save your location by clicking `Ok` or by clicking `Ok & Next` if you are adding multiple ones. 
+- [ ] 
 - [ ]
 - [ ]
 - [ ]
