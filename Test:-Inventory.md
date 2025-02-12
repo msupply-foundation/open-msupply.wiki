@@ -5,12 +5,9 @@
 - [ ] Clicking `On Hold` will put location into an on hold state, meaning goods in this location cannot be selected for issue to customers. Goods can be moved in to, and out, of the location but they cannot be issued from that location.
 - [ ] To test the above, choose one location you will put on hold and try issuing stock from it using different scenarios - e.g. move stock to a different location, try dispensing an item from an on hold location etc.
 - [ ] Once all the changes are done, save your location by clicking `Ok` or by clicking `Ok & Next` if you are adding multiple ones. 
-- [ ] 
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] You can also export your location list -> clicking on `Export` button will download a CSV file to your device. Make sure all the details are matching, and that locations that are not on hold have `FALSE` in the respective column.
+- [ ] Make sure filtering, sorting, rows per page and clicking between different pages work as expected. 
+- [ ] You should also be able to delete a location.
 
 #  View Stock
 
