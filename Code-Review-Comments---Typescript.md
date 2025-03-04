@@ -105,5 +105,52 @@ Instead of
 
 This makes is clear exactly what is being exported, and therefore depended on, out of the package. It's also neater ( personal opinion! ) and less fragile. If you are exporting from the root of the package then the internal structure can safely change.
 
+## Avoid nested ternary
+Nested ternary operators can make code difficult to read and understand, which can lead to maintenance issues and bugs. 
 
+Instead:
 
+* Using `if/else` statements: 
+
+```typescript
+let result;
+if (condition1) {
+    if (condition2) {
+        result = value1;
+    } else {
+        result = value2;
+    }
+} else {
+    result = value3;
+}
+```
+
+* Using functions:
+
+```typescript
+function getResult(condition1, condition2, value1, value2, value3) {
+    if (condition1) {
+        return condition2 ? value1 : value2;
+    } else {
+        return value3;
+    }
+}
+```
+
+* Using switch statements: 
+
+```typescript
+let result;
+switch (true) {
+    case condition1 && condition2:
+        result = value1;
+        break;
+    case condition1:
+        result = value2;
+        break;
+    default:
+        result = value3;
+}
+```
+
+ 
