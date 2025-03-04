@@ -115,24 +115,20 @@ Instead:
 ```typescript
 let result;
 if (condition1) {
-    if (condition2) {
-        result = value1;
-    } else {
-        result = value2;
-    }
+    result = value1;
 } else {
-    result = value3;
+    result = value2;
 }
 ```
 
 * Using functions:
 
 ```typescript
-function getResult(condition1, condition2, value1, value2, value3) {
+function getResult(condition1, value1, value2) {
     if (condition1) {
-        return condition2 ? value1 : value2;
+        return value1;
     } else {
-        return value3;
+        return value2;
     }
 }
 ```
@@ -142,10 +138,10 @@ function getResult(condition1, condition2, value1, value2, value3) {
 ```typescript
 let result;
 switch (true) {
-    case condition1 && condition2:
+    case condition1:
         result = value1;
         break;
-    case condition1:
+    case condition2:
         result = value2;
         break;
     default:
