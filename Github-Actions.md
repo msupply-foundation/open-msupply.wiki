@@ -12,3 +12,34 @@ The runner is installed in `~/actions-runner/` which is consistent with the docs
 To find the latest log file you can run `ls -r ~/actions-runner/_diag | tail -1`
 
 To see the end of that log file use `tail ~/action-running/_diag/FILENAME_FROM_COMMAND_ABOVE`
+
+# Client Code Checks  
+
+This GitHub Actions workflow ensures that the client-side code is correctly formatted, free of linting errors, and successfully recompiled.  
+
+## Triggering the Workflow  
+
+The workflow runs automatically on pull requests that modify files in the `client` directory. It can also be triggered manually if needed.  
+
+## Handling Linting Warnings  
+
+Some areas of the codebase may generate linting warnings, which could cause the `prettier` check in GitHub Actions to return an error. This is expected and can be ignored.  
+
+### Example Output  
+
+On a successful run, the workflow will output a result similar to this:  
+![Screenshot 2025-03-05 at 2 20 59 PM](https://github.com/user-attachments/assets/e66fa96a-cc20-445a-89a3-6fdaecf58cb7)  
+
+## Common Linting Warnings  
+
+In some cases, you may encounter linting warnings in your code.  
+
+A common example involves the dependency array in `useEffect`. ESLint rules can be strict about dependencies, but real-world use cases sometimes require omitting certain dependencies.  
+
+If a `useEffect` is functioning correctly without the suggested dependencies, you can safely suppress the warning using an ESLint directive:  
+
+```tsx
+// eslint-disable-next-line react-hooks/exhaustive-deps
+```
+
+Before ignoring a warning, check if it actually matters. If the suggested fix isn’t needed, you can progress without working on it or suppress it.  
