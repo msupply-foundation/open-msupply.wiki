@@ -43,3 +43,7 @@ If a `useEffect` is functioning correctly without the suggested dependencies, yo
 ```
 
 Before ignoring a warning, check if it actually matters. If the suggested fix isn’t needed, you can progress without working on it or suppress it.  
+
+## ESLint Version
+
+Currently running on version `^8.50.0`. This is behind the latest version of of ESLint. Need to work on migrating it to the latest version.
