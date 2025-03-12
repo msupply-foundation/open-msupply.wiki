@@ -32,9 +32,9 @@ On a successful run, the workflow will output a result similar to this:
 
 ### Error Output
 
-When it fails it'll tell you what file specifically needs fixing.
+When it fails it'll tell you what file specifically needs fixing. But as you go through it, you'll be greeted by a sea of warnings. 
 
-But as you go through it, you'll be greeted by a sea of warnings. It's OKAY to ignore these and just fix the files with the errors. The warnings requires further discussion on how we'll cover them.
+It's OKAY to ignore these and just fix the files with the errors. The warnings requires further discussion on how we'll support some of them.
 
 ![Screenshot 2025-03-12 at 4 42 50 PM](https://github.com/user-attachments/assets/52dbbddd-9a7d-4cf9-a8cb-673edfbbc77f)
 
