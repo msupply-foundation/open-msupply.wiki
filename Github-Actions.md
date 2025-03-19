@@ -74,4 +74,15 @@ To make life easier and to get rid of the big list of warnings for this GitHub A
 
 Our Prettier config is set up under `.prettierrc` in the `client` directory.
 
+Can also just grab this code snippet and add to your `settings.json` for VSCode.
+
+```
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+    "editor.formatOnSave": true
+  },
+```
+
 💡 *Note: Prettier only affects `client` directory. 🚀
