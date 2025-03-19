@@ -56,3 +56,22 @@ Before ignoring a warning, check if it actually matters. If the suggested fix is
 ## ESLint Version
 
 Currently running on version `^8.50.0`. This is behind the latest version of ESLint. Need to work on migrating it to the latest version.
+
+
+## Prettier
+
+To make life easier and to get rid of the big list of warnings for this GitHub Action, please ensure that you have Prettier set as your formatter when auto-saving.
+
+### Configure Prettier on Auto Save
+
+1. **Set Prettier as Default Formatter**  
+   - Open VS Code settings (`Ctrl + ,` or `Cmd + ,` on Mac).  
+   - Search for `"editor.defaultFormatter"` and select `"Prettier - Code formatter"`.
+
+2. **Enable Format on Save**  
+   - In VS Code settings, search for `"editor.formatOnSave"`.  
+   - Ensure it is checked (`true`).
+
+Our Prettier config is set up under `.prettierrc` in the `client` directory.
+
+💡 *Note: Prettier only affects `client` directory. 🚀
