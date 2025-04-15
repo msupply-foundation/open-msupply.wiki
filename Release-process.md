@@ -26,6 +26,8 @@ For non-critical bugs:
 
 # Open mSupply Release Process
 
+On the week of the RC release, schedule a demo session with 1 person from each team and the QA team to ensure they have an idea of what they would be testing.
+
 This is the process followed when creating a release. It's written out here as a knowledge sharing process really, those of you who do the releases will know most of this, though perhaps a checklist or reference is helpful.
 
 ## Checklist
