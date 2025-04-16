@@ -14,3 +14,4 @@ To be discussed:
 - Practices
   - Where encountered/created, code duplication is removed
   - Frontend logic and display is separated, so logic can be tested
+  - Feature flags until done - so release/deployment not blocked by incomplete feature 👀 
