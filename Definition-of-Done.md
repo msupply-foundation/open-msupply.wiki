@@ -9,7 +9,7 @@ To be discussed:
   - Workflow tests (like the tests for our service methods, check that it all hangs together correctly) - should just be for key use cases?
   - Integration tests (...E2E 👀)
   - GraphQL API contract tests
-- No bugs
+- No bugs (workflow bugs)
 - Documentation drafted
 - Practices
   - Where encountered/created, code duplication is removed
