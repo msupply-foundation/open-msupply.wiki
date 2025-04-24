@@ -10,7 +10,13 @@ To be discussed:
   - Integration tests (...E2E 👀)
   - GraphQL API contract tests
 - No bugs (workflow bugs)
-- Documentation drafted
+- Documentation
+  - External documentation drafted as part of the issue
+    - This might look like having the steps drafted, leave screenshots until feature is complete
+  - If any new flows, patterns etc. are added, internal documentation should be written
+  - If you go looking for documentation for something...
+    - If it exists, link to it from the places you looked first
+    - If it doesn't exist, and you've had to do some learning, write it up!
 - Practices
   - Where encountered/created, code duplication is removed
   - Frontend logic and display is separated, so logic can be tested
