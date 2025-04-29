@@ -4,6 +4,7 @@ As a team, it's important we have an agreed understanding of what it means for a
 
 To be discussed:
 - Done = value delivered... and what this means in our context, where a deployment may be a long time after we release
+- Issue management - how can we make issues best work for us, we want small manageable PRs, but to capture carry over well
 - Testing
   - Unit testing of single-task logic methods (dependencies mocked)
   - Workflow tests (like the tests for our service methods, check that it all hangs together correctly) - should just be for key use cases?
