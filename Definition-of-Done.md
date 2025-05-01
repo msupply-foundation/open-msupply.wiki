@@ -2,6 +2,19 @@
 
 As a team, it's important we have an agreed understanding of what it means for a piece of work to be considered "done". It defines the level of quality we commit to, and what others can expect from our software once we say something is done.
 
+### Outcomes
+
+We expect the focus on the below practices to result in:
+
+- Increased confidence in the code released
+- Fewer bugs found during RC phase
+- Fewer regression bugs over time (due to being caught by tests)
+- Greater understanding for PMs/QA of feature implementation and its current state, due to draft documentation (& regular demos)
+  - Any misunderstandings/required rework is caught earlier
+
+
+### Definition
+
 For us, "development done" of an issue means:
 
 - No known bugs in the new area
@@ -15,6 +28,8 @@ For us, "development done" of an issue means:
   - At minimum, add a TLDR in relevant place
   - If needed, create an issue for further context to be added by area expert
 - Testing steps have been written with PR reviewer and QA in mind, and I have gone through these steps myself
+- Refactoring has been completed where code duplication would have been created - endeavour to introduce as little technical debt as possible
+- PR approved and merged
 
 
 And for "done" of a feature:
