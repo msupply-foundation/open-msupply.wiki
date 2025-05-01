@@ -1,24 +1,50 @@
-> This is a draft, to be a living document, first experimented with by Team Ruru
+> This is a living document, first experimented with by Team Ruru for 2.8 release
 
 As a team, it's important we have an agreed understanding of what it means for a piece of work to be considered "done". It defines the level of quality we commit to, and what others can expect from our software once we say something is done.
 
-To be discussed:
-- Done = value delivered... and what this means in our context, where a deployment may be a long time after we release
-- Issue management - how can we make issues best work for us, we want small manageable PRs, but to capture carry over well
-- Testing
-  - Unit testing of single-task logic methods (dependencies mocked)
-  - Workflow tests (like the tests for our service methods, check that it all hangs together correctly) - should just be for key use cases?
-  - Integration tests (...E2E 👀)
-  - GraphQL API contract tests
-- No bugs (workflow bugs)
-- Documentation
-  - External documentation drafted as part of the issue
-    - This might look like having the steps drafted, leave screenshots until feature is complete
-  - If any new flows, patterns etc. are added, internal documentation should be written
-  - If you go looking for documentation for something...
-    - If it exists, link to it from the places you looked first
-    - If it doesn't exist, and you've had to do some learning, write it up!
-- Practices
-  - Where encountered/created, code duplication is removed
-  - Frontend logic and display is separated, so logic can be tested
-  - Feature flags until done - so release/deployment not blocked by incomplete feature 👀 
+For us, "development done" of an issue means:
+
+- No known bugs in the new area
+- Any unhandled cases are apparent to user and in code (either due to out-of-scope or in-development)
+- All added logic has associated unit tests
+- GraphQL nodes added to an API contract test (types based - ensure stability of GQL API for 3rd party consumers)
+- Issue acceptance criteria have been met
+- Draft documentation has been added to the Google Doc (reference docs for users)
+- Internal documentation written for any patterns added (where sensible, may be comments, README, KDD...)
+- If internal docs are missing for existing pattern, context, command etc.
+  - At minimum, add a TLDR in relevant place
+  - If needed, create an issue for further context to be added by area expert
+- Testing steps have been written with PR reviewer and QA in mind, and I have gone through these steps myself
+
+
+And for "done" of a feature:
+
+- Docs are cleaned up with user friendly language, screenshots, and deployed to staging docs
+
+
+Practices to help:
+
+- Treat `develop` branch as deployable - we should be confident that everything we merge there works
+- Test-driven development - write the tests first
+  - Proves that any code added is required, in order for a piece of logic to succeed
+  - Ensures we write testable code
+- Separate logic methods and their consumers, so tests are easier to write (e.g. a lot easier to test outputs of a function, than test a React component renders in various different ways!)
+
+
+### Ongoing discussion
+
+This understanding should be wider than the development team. The flow of value is only really complete when it is in front of a user. As such, we might only consider something done after a deployment of that feature has been rolled out. 
+
+However, there can be a long time between the release of a version, and its deployment in country, so in our context, it might feel more correct for "done" to equate to "released", and deployable at any time. 
+
+As such, things that should be included in done:
+
+- Feature is QA'd
+- Product documentation written (devs do reference docs, but a PM is better placed to do more of the why, the user guide)
+- Feature released
+
+We'd love to see earlier QA (e.g. nightly builds, QA testing latest changes, rather than full features during RC phase) and PMs writing preliminary docs before/during development, describing intended workflow.
+
+These aren't within our control as a dev team though, but things to work towards as an org.
+
+Also - "treating develop as deployable" would take the full dev team agreement, and a decision on how we handle in-progress features. Feature flags, hidden pages etc. We can revisit this in future :)
