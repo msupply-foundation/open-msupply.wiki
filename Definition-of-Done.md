@@ -56,6 +56,7 @@ As such, things that should be included in done:
 
 - Feature is QA'd
 - Product documentation written (devs do reference docs, but a PM is better placed to do more of the why, the user guide)
+- New/updated translations completed across our supported languages
 - Feature released
 
 We'd love to see earlier QA (e.g. nightly builds, QA testing latest changes, rather than full features during RC phase) and PMs writing preliminary docs before/during development, describing intended workflow.
