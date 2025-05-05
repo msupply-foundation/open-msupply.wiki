@@ -30,6 +30,7 @@ For us, "development done" of an issue means:
 - Testing steps have been written with PR reviewer and QA in mind, and I have gone through these steps myself
 - Refactoring has been completed where code duplication would have been created - endeavour to introduce as little technical debt as possible
 - PR approved and merged
+- Integration tests added/passes
 
 
 And for "done" of a feature:
