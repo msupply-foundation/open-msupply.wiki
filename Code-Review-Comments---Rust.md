@@ -193,3 +193,16 @@ pub struct TableName {
     pub field_four: string,
 }
 ```
+
+## "empty_str_as_option" for Legacy Sync
+
+In our Legacy mSupply product, often when records are saved, default values are used for the columns. In the case of a String/Alpha/Text column this equates to an `""` or empty string. It's important that we handle this correctly when syncing to open-mSupply because empty string would normally be seen as a value value, and if it's a foreign key constraint may prevent records from being inserted into the database.
+
+For example `donor_id` on the `stock_line` table is a foreign key constraint to the `name`.
+
+If we don't have code like this when deserializing the `LegacyStockLineRow`, all stocklines WITHOUT a `donor_id` set will not be inserted into the database.
+
+    #[serde(default)]
+    #[serde(deserialize_with = "empty_str_as_option_string")]
+    pub donor_id: Option<String>,
+
