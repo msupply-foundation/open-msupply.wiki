@@ -68,22 +68,43 @@ Create a new prescription:
 - [ ] When clicked on the field, you should be able to choose the date in the past, but not in the future. Choose the date and click `Ok` -> you just backdated the prescription. 
 - [ ] To make QA easier, find an item which has a few stock movements on different dates. Here is a hypothetical product to make scenarios easier: 
 
-> Injection\
-> 22/02/2024: **50**\
-> 07/03/2024: **-10**\
-> 15/03/2024: **-20**\
-> 21/03/2024: **-10**\
-> 22/03/2024: **+50**\
-> Total on hand (at the moment): **60**
+Backdating prescriptions: 
 
-The logic is to allow the users to backdate prescriptions without messing up the actions that were done afterwards. For example, let's say on 23d of February you had 60 items in stock. But 50 items were dispensed through time up until today, so actually you only have 10 items available to dispense. So if you were backdate the prescription to 23d of February, the system should only allow you to dispense 10 items and not 60.
+# Pfizer Vaccine
 
-- [ ] Issuing 60 today should be allowed by the system ✅ 
-- [ ] Issuing 60 on 23d of February should not be allowed by the system 🚫 (because 50 items get dispensed through time until today's date, so in reality you only have 10 items to dispense). The system should give you an error and reset the date to today.
-- [ ] Issuing 10 on 23d of February should be allowed by the system ✅ 
-- [ ] Issuing 60 on 23d of March should be allowed by the system ✅ 
-- [ ] Issuing 61+ packs should not be allowed, in the past or now 🚫 (because it's more than you ever have in stock)
-- [ ] If you try and add another item to the prescription, and the stock for it is not available on the date you set previously, the system should give you an error and not allow to add 🚫
+| Date | Movement | Balance |
+|--------|--------|--------|
+| 26.05.2025 | +500 | 500 |
+| 26.05.2025 | +100 | 600 |
+| 27.05.2025 | +225 | 825 |
+| 27.05.2025 | +300 | 1125 |
+| 27.05.2025 | +145 | 1270 | 
+| 27.05.2025 | +45 | 1315 | 
+| 27.05.2025 | -145 | 1170 | 
+| 27.05.2025 | -5 | 1165 | 
+| 29.05.2025 | -34 | 1131 | 
+| 30.05.2025 | -20 | 1111 | 
+| **30.05.2025** | **-135** | **976** |
+
+- [x] Ordering before 26.05.2025 should not be allowed as the stock was not in the system 🚫 
+- [x] Ordering more than 976 at any given point of time should not be allowed - you only have 976 units in stock now, and if you try to backdate for more than 976, it should give an error as it should account for future transactions 🚫 
+- [x] Backdating prescriptions manipulates stock in the system at the end of the day - meaning any changes to stock movement will be noted down as 23:59PM in the system. E.g. if your backdated prescription is for last Monday, it will be 23:59PM of that Monday. 
+- [x] At any given point of time, the system is looking for the lowest number and helps you figure out how much you can dispense. For example, if you were to dispense a backdated prescription on 26th of May, the system will be looking at the in-between of these two transactions: 
+
+| Date | Movement | Balance |
+|--------|--------|--------|
+| 26.05.2025 | +100 | 600 |
+| 27.05.2025 | +225 | 825 |
+
+Therefore you should be able to dispense 600 ✅ 
+- [x] If you are looking at dispensing on 28th of May, you will be looking at the in-between of these two: 
+
+| Date | Movement | Balance |
+|--------|--------|--------|
+| 27.05.2025 | -5 | 1165 | 
+| 29.05.2025 | -34 | 1131 | 
+
+But because you only have 976 units in stock now, you should be able to dispense 976 units ✅ 
 
 Make sure to test not only recently created prescriptions (e.g. if you create one on the day you are testing), but also repeat the actions for prescriptions that have been created previously and have been in the system for a few days/weeks. 
 
