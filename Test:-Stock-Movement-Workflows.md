@@ -181,10 +181,10 @@
 | 30.05.2025 | -20 | 1111 | 
 | **30.05.2025** | **-135** | **976** |
 
-- [x] Ordering before 26.05.2025 should not be allowed as the stock was not in the system 🚫 
-- [x] Ordering more than 976 at any given point of time should not be allowed - you only have 976 units in stock now, and if you try to backdate for more than 976, it should give an error as it should account for future transactions 🚫 
-- [x] Backdating prescriptions manipulates stock in the system at the end of the day - meaning any changes to stock movement will be noted down as 23:59PM in the system. E.g. if your backdated prescription is for last Monday, it will be 23:59PM of that Monday. 
-- [x] At any given point of time, the system is looking for the lowest number and helps you figure out how much you can dispense. For example, if you were to dispense a backdated prescription on 26th of May, the system will be looking at the in-between of these two transactions: 
+- [ ] Ordering before 26.05.2025 should not be allowed as the stock was not in the system 🚫 
+- [ ] Ordering more than 976 at any given point of time should not be allowed - you only have 976 units in stock now, and if you try to backdate for more than 976, it should give an error as it should account for future transactions 🚫 
+- [ ] Backdating prescriptions manipulates stock in the system at the end of the day - meaning any changes to stock movement will be noted down as 23:59PM in the system. E.g. if your backdated prescription is for last Monday, it will be 23:59PM of that Monday. 
+- [ ] At any given point of time, the system is looking for the lowest number and helps you figure out how much you can dispense. For example, if you were to dispense a backdated prescription on 26th of May, the system will be looking at the in-between of these two transactions: 
 
 | Date | Movement | Balance |
 |--------|--------|--------|
@@ -192,7 +192,7 @@
 | 27.05.2025 | +225 | 825 |
 
 Therefore you should be able to dispense 600 ✅ 
-- [x] If you are looking at dispensing on 28th of May, you will be looking at the in-between of these two: 
+- [ ] If you are looking at dispensing on 28th of May, you will be looking at the in-between of these two: 
 
 | Date | Movement | Balance |
 |--------|--------|--------|
