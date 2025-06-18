@@ -10,7 +10,7 @@ There is a customer store (**store A**) and a supplying store (**store B**).
 
 * This is the most up-to-date diagram of how different manipulations with stock affect `Available Quantity` and `Stock On Hand`
 
-![Stock!!](https://github.com/user-attachments/assets/b345781a-d1f1-4bc7-9898-862443a2afa8) 
+![Stock!](https://github.com/user-attachments/assets/307b090f-de7f-4373-b9c9-6344d51de356)
 
 ## Store A: Creating an Internal Order
 - [ ] Navigate to `Replenishment` -> `Internal Orders`.
