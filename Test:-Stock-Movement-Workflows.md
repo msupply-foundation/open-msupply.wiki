@@ -14,7 +14,7 @@
 
 * This is the most up-to-date diagram of how different manipulations with stock affect `Available Quantity` and `Stock On Hand`
 
-![Stock!!](https://github.com/user-attachments/assets/b345781a-d1f1-4bc7-9898-862443a2afa8) 
+![Stock!](https://github.com/user-attachments/assets/979f094b-9f45-4753-9577-a1f5fa4eb22c)
 
 # Item Ledger
 
