@@ -8,6 +8,10 @@ There is a customer store (**store A**) and a supplying store (**store B**).
 * **Store B**: Receives a `Customer Requisition`. They fulfil it and send it to Store A as an `Outbound Shipment`.
 * **Store A**: Receives an `Inbound Shipment`.
 
+* This is the most up-to-date diagram of how different manipulations with stock affect `Available Quantity` and `Stock On Hand`
+
+![Stock!!](https://github.com/user-attachments/assets/b345781a-d1f1-4bc7-9898-862443a2afa8) 
+
 ## Store A: Creating an Internal Order
 - [ ] Navigate to `Replenishment` -> `Internal Orders`.
 - [ ] Click `New Order` to create one -> you will see a pop-up window allowing you to select the supplying store.
