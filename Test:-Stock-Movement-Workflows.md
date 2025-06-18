@@ -165,8 +165,6 @@
 
 ### When backdating
 
-Backdating prescriptions: 
-
 # Pfizer Vaccine
 
 | Date | Movement | Balance |
