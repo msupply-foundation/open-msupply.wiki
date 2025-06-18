@@ -1,6 +1,7 @@
 ### Before you get started
 
 * This test suit is designed to test in a single store environment (e.g. not between Store A and Store B, but rather all actions are taken within a single store). In future, the test suit will be expanded to include more scenarios.
+
 * When testing, you will mostly be checking 3 areas of Admin: `Catalogue -> Items`, `Inventory -> View Stock` and `Ledger`. 
 
 * `Catalogue -> Items` can be found here (⬇️) - clicking on a specific item will lead you to the item's `Ledger`.
@@ -10,6 +11,10 @@
 * `Inventory -> View Stock` can be found here (⬇️) - clicking on a specific stock line will lead you to the line's `Ledger`.
 
 <img width="1047" alt="Screenshot 2025-02-05 at 12 08 31 PM" src="https://github.com/user-attachments/assets/e710f23e-9efe-455b-b95d-aa7799fdc166" />
+
+* This is the most up-to-date diagram of how different manipulations with stock affect `Available Quantity` and `Stock On Hand`
+
+![Stock!!](https://github.com/user-attachments/assets/b345781a-d1f1-4bc7-9898-862443a2afa8) 
 
 # Item Ledger
 
