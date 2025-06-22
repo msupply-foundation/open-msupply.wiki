@@ -48,7 +48,7 @@ async fn test_enum() {
 
 ### Mocking the repository layer
 
-The most confidence we can get that a piece of our app works is by testing it end to end (click some things in the UI, does it now look as I expect, all the data updated correctly?) But these tests are expensive to write, run, and maintain. Whether done manually or automatically, it would be impossible to test every possible state of every area of our app in this way.
+The most confidence we can get that a piece of our app works is by testing it end to end - click some things in the UI, does it now look as I expect, all the data updated correctly? But these tests are expensive to write, run, and maintain. Whether done manually or automatically, it would be impossible to test every possible state of every area of our app in this way.
 
 Meanwhile, a small unit test is very fast to write, and easy to read and maintain. They give us confidence that each building block works as expected. But they don't ensure that the building blocks all work together for the outcome we intend.
 
@@ -60,7 +60,7 @@ The typical tests we write in our service layer would be considered integration 
 
 Here's an example:
 
-https://github.com/msupply-foundation/open-msupply/blob/d87ccbb5e2d32cb4533ac4faf8aa16a495355eaf/server/service/src/stocktake/update/mod.rs#L206-L660
+https://github.com/msupply-foundation/open-msupply/blob/d87ccbb5e2d32cb4533ac4faf8aa16a495355eaf/server/service/src/stocktake/update/mod.rs#L206-319
 
 These tests are super valuable, but we wouldn't want to have to set up every single success and error case in this manner - it's too time consuming!
 
