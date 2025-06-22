@@ -1,4 +1,4 @@
-``````### Why we do them
+### Why we do them
 
 Unit test serve to validate that logic complies with specifications, they are also useful when a bug is found to quickly replicate it. Unit test are super important in managing regression, and increase confidence in doing refactor work.
 
@@ -151,11 +151,26 @@ Let's look at some code then!
 
 In Rust, mocking is made possible with traits. Traits describe the methods available on a struct (their names, input and output types) but they don't describe the internal workings. This is the trait for our Clinician Row Repository:
 
-https://github.com/msupply-foundation/open-msupply/blob/d87ccbb5e2d32cb4533ac4faf8aa16a495355eaf/server/repository/src/db_diesel/clinician_row.rs#L67-L71
+```rs
+pub trait ClinicianRowRepositoryTrait<'a> {
+    fn find_one_by_id(&self, row_id: &str) -> Result<Option<ClinicianRow>, RepositoryError>;
+   // ... other methods as needed
+}
+```
 
 Then, our usual runtime code  implements this trait, here is a snippet:
 
-https://github.com/msupply-foundation/open-msupply/blob/d87ccbb5e2d32cb4533ac4faf8aa16a495355eaf/server/repository/src/db_diesel/clinician_row.rs#L73-L80
+```rs
+impl<'a> ClinicianRowRepositoryTrait<'a> for ClinicianRowRepository<'a> {
+    fn find_one_by_id(&self, row_id: &str) -> Result<Option<ClinicianRow>, RepositoryError> {
+        let result = clinician::dsl::clinician
+            .filter(clinician::dsl::id.eq(row_id))
+            .first(self.connection.lock().connection())
+            .optional()?;
+        Ok(result)
+    }
+}
+```
 
 Now, in our service layer, instead of calling `ClinicianRowRepository` directly, we can expect _something that implements the ClinicianRowRepositoryTrait_ to be passed in:
 
@@ -183,7 +198,19 @@ Our runtime service code would pass in the usual repo:
 
 But in our tests, we can provide a different implementation! In our clinician repo layer, we also defined a Mock clinician row repo, and implemented the trait:
 
-https://github.com/msupply-foundation/open-msupply/blob/d87ccbb5e2d32cb4533ac4faf8aa16a495355eaf/server/repository/src/db_diesel/clinician_row.rs#L149-L152
+```rs
+#[derive(Default)]
+pub struct MockClinicianRowRepository {
+    pub find_one_by_id_result: Option<ClinicianRow>,
+}
+
+
+impl<'a> ClinicianRowRepositoryTrait<'a> for MockClinicianRowRepository {
+    fn find_one_by_id(&self, _row_id: &str) -> Result<Option<ClinicianRow>, RepositoryError> {
+        Ok(self.find_one_by_id_result.clone())
+    }
+}
+```
 
 This allows our test setup to look a little more like this:
 
