@@ -1,0 +1,158 @@
+### Why we do them
+
+Unit test serve to validate that logic complies with specifications, they are also useful when a bug is found to quickly replicate it. Unit test are super important in managing regression, and increase confidence in doing refactor work.
+
+### Examples
+
+#### Checking postgres enum vs rust enum
+
+Derive strum on the enum
+
+```rust
+#[cfg_attr(test, derive(strum::EnumIter))]
+enum MyEnum {
+```
+
+In test
+
+```rust
+#[actix_rt::test]
+async fn test_enum() {
+    let (_, connection, _, _) =
+        setup_all("test_enum", MockDataInserts::none()).await;
+
+    let repo = Repository::new(&connection);
+    // Try upsert all variants, confirm that diesel enums match postgres
+    for variant in MyEnum::iter() {
+        let id = format!("{variant:?}");
+        let result = repo.upsert_one(&Row {
+            id: id.clone(),
+            enum: variant.clone(),
+            ..Default::default()
+        });
+        assert_matches!(result, Ok(_));
+
+        assert_eq!(
+            repo.find_one_by_id(&id),
+            Ok(Some(Row {
+                id,
+                enum: variant.clone(),
+                ..Default::default()
+            }))
+        );
+    }
+}
+```
+
+
+
+### Mocking the repository layer
+
+The most confidence we can get that a piece of our app works is by testing it end to end (click some things in the UI, does it now look as I expect, all the data updated correctly?) But these tests are expensive to write, run, and maintain. Whether done manually or automatically, it would be impossible to test every possible state of every area of our app in this way.
+
+Meanwhile, a small unit test is very fast to write, and easy to read and maintain. They give us confidence that each building block works as expected. But they don't ensure that the building blocks all work together for the outcome we intend.
+
+Good test coverage is best implemented with a layered testing approach. Layered testing accepts these facts, and so encourages us to write many unit tests, and then a few integration and end-to-end tests to ensure the critical paths hang together.
+
+![image](https://github.com/user-attachments/assets/55bb2baf-abdf-400e-a9c7-6bb3238241b7)
+
+The typical tests we write in our service layer would be considered integration tests: set up a database with some test data, call a service function, and assert that data, potentially across many tables, has been updated successfully. Many units have to work together to get the desired outcome. They're pretty time consuming to write, and often hard to read/determine was is actually being tested.
+
+Here's an example:
+
+https://github.com/msupply-foundation/open-msupply/blob/d87ccbb5e2d32cb4533ac4faf8aa16a495355eaf/server/service/src/stocktake/update/mod.rs#L206-L660
+
+These tests are super valuable, but we wouldn't want to have to set up every single success and error case in this manner - it's too time consuming!
+
+Enter ✨mocking✨ 
+
+Mocking allows us to assume that a dependency works as expected, and has been tested separately, so we can fake its responses. We can then easily provide different states to the code under test, and ensure we get the right result in each case.
+
+When I test each `validate` step in the service layer, the dependency is our database/repository layer. In pseudocode, this is the change in test setup:
+
+Without mocking:
+```rs
+// Configure test database
+// Insert a test-data invoice line (which also involves adding a test invoice for it to relate to!)
+// Call the validate function, expecting it to fail as the invoice line doesn't have XXX (whatever logic we're testing)
+```
+
+With mocking:
+```rs
+// Set up the broken invoice line, to be returned by the mock
+// Call the validate function with the mock - it fails as expected
+```
+
+Let's look at some code then!
+
+In Rust, mocking is made possible with traits. Traits describe the methods available on a struct (their names, input and output types) but they don't describe the internal workings. This is the trait for our Clinician Row Repository:
+
+https://github.com/msupply-foundation/open-msupply/blob/d87ccbb5e2d32cb4533ac4faf8aa16a495355eaf/server/repository/src/db_diesel/clinician_row.rs#L67-L71
+
+Then, our usual runtime code  implements this trait, here is a snippet:
+
+https://github.com/msupply-foundation/open-msupply/blob/d87ccbb5e2d32cb4533ac4faf8aa16a495355eaf/server/repository/src/db_diesel/clinician_row.rs#L73-L80
+
+Now, in our service layer, instead of calling `ClinicianRowRepository` directly, we can expect _something that implements the ClinicianRowRepositoryTrait_ to be passed in:
+
+```rs
+ pub fn validate<'a>(
+    clinician_repo: impl ClinicianRowRepositoryTrait<'a>,
+    input: InsertClinicianInput
+) -> Result<(), InsertClinicianError> {
+    let clinician = clinician_repo.find_one_by_id(&input.id)?;
+
+    if clinician.is_some() {
+        return Err(InsertClinicianError::ClinicianAlreadyExists);
+    }
+
+    ...
+}
+```
+
+Our runtime service code would pass in the usual repo:
+
+```rs
+ let clinician_repo = ClinicianRowRepository::new(connection);
+ validate(clinician_repo, input)?;
+```
+
+But in our tests, we can provide a different implementation! In our clinician repo layer, we also defined a Mock clinician row repo, and implemented the trait:
+
+https://github.com/msupply-foundation/open-msupply/blob/d87ccbb5e2d32cb4533ac4faf8aa16a495355eaf/server/repository/src/db_diesel/clinician_row.rs#L149-L152
+
+This allows our test setup to look a little more like this:
+
+```rs
+ #[test]
+    fn clinician_already_exists_error() {
+        let mock_repo = MockClinicianRowRepository {
+            find_one_by_id_result: Some(ClinicianRow::default_with_id("existing_id")), // Simulate existing clinician,
+        };
+
+        let input = InsertClinician {
+            id: "existing_id".to_string(),
+            ..Default::default()
+        };
+
+        assert_eq!(
+            validate(mock_repo, &input),
+            Err(InsertClinicianError::ClinicianAlreadyExists)
+        );
+    }
+```
+
+No in-memory database setup, no extra test data required. You'll notice the MockClinicianRowRepository has a `find_one_by_id_result` - a helper field, so we only need to set the expected value, rather implementing the whole `find_one_by_id` method for each test.
+
+Mocking gives us lots of flexibility though, if we wanted, we could have implemented the mock `find_one_by_id` as:
+
+```rs
+fn find_one_by_id(&self, row_id: &str) -> Result<Option<ClinicianRow>, RepositoryError> {
+    assert_eq!(row_id, "existing_id");
+    Some(ClinicianRow::default())
+}
+```
+
+i.e. we can do custom assertions on the thing that find_one_by_id got called with! Just think of the possibilities! 😁 
+
+The actual validate function for clinicians looks slightly more complex, you can check it our [here](https://github.com/msupply-foundation/open-msupply/blob/develop/server/service/src/clinician/insert/validate.rs). It passes all required repositories in on a struct, which requires boxing. It was implemented this way to ensure this pattern was possible even with many dependent repositories, but to keep your code and tests simpler, I'd recommend avoiding the parent `Repositories` struct until necessary!
