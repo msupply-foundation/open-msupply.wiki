@@ -1,4 +1,4 @@
-### Why we do them
+``````### Why we do them
 
 Unit test serve to validate that logic complies with specifications, they are also useful when a bug is found to quickly replicate it. Unit test are super important in managing regression, and increase confidence in doing refactor work.
 
@@ -60,7 +60,71 @@ The typical tests we write in our service layer would be considered integration 
 
 Here's an example:
 
-https://github.com/msupply-foundation/open-msupply/blob/d87ccbb5e2d32cb4533ac4faf8aa16a495355eaf/server/service/src/stocktake/update/mod.rs#L206-319
+```rs
+  #[actix_rt::test]
+    async fn update_stocktake() {
+        fn mock_stocktake_finalised() -> StocktakeRow {
+            inline_init(|r: &mut StocktakeRow| {
+                r.id = "mock_stocktake_finalised".to_string();
+                r.store_id = "store_a".to_string();
+                r.stocktake_number = 20;
+                r.created_datetime = NaiveDate::from_ymd_opt(2024, 12, 14)
+                    .unwrap()
+                    .and_hms_milli_opt(12, 33, 0, 0)
+                    .unwrap();
+                r.status = StocktakeStatus::Finalised;
+            })
+        }
+
+
+        fn mock_stocktake_finalised_line() -> StocktakeLineRow {
+            inline_init(|r: &mut StocktakeLineRow| {
+                r.id = "mock_stocktake_finalised_line".to_string();
+                r.stocktake_id = mock_stocktake_existing_line().id;
+                r.stock_line_id = Some(mock_existing_stock_line().id);
+                r.counted_number_of_packs = Some(20.0);
+                r.snapshot_number_of_packs = 20.0;
+                r.item_link_id = mock_item_a().id;
+                r.cost_price_per_pack = Some(1.0);
+                r.sell_price_per_pack = Some(2.0);
+            })
+        }
+
+        let (_, connection, connection_manager, _) = setup_all_with_data(
+            "update_stocktake",
+            MockDataInserts::all(),
+            inline_init(|r: &mut MockData| {
+                r.stocktakes = vec![
+                    mock_stocktake_finalised(),
+                ];
+                r.stocktake_lines = vec![
+                    mock_stocktake_finalised_line(),
+                ];
+            }),
+        )
+        .await;
+
+        let service_provider = ServiceProvider::new(connection_manager);
+        let mut context = service_provider
+            .context("store_a".to_string(), "".to_string())
+            .unwrap();
+        let service = service_provider.stocktake_service;
+
+        // error: CannotEditFinalised
+        let stocktake = mock_stocktake_finalised();
+        let error = service
+            .update_stocktake(
+                &context,
+                inline_init(|i: &mut UpdateStocktake| {
+                    i.id = stocktake.id;
+                    i.comment = Some("Comment".to_string());
+                }),
+            )
+            .unwrap_err();
+        assert_eq!(error, UpdateStocktakeError::CannotEditFinalised);
+```
+
+
 
 These tests are super valuable, but we wouldn't want to have to set up every single success and error case in this manner - it's too time consuming!
 
