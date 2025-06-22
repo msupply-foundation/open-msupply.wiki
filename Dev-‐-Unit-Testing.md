@@ -132,22 +132,34 @@ Enter ✨mocking✨
 
 Mocking allows us to assume that a dependency works as expected, and has been tested separately, so we can fake its responses. We can then easily provide different states to the code under test, and ensure we get the right result in each case.
 
-When I test each `validate` step in the service layer, the dependency is our database/repository layer. In pseudocode, this is the change in test setup:
+When I test each `validate` step in the service layer, the dependency is our database/repository layer. By comparison, we could write something like this:
 
-Without mocking:
 ```rs
-// Configure test database
-// Insert a test-data invoice line (which also involves adding a test invoice for it to relate to!)
-// Call the validate function, expecting it to fail as the invoice line doesn't have XXX (whatever logic we're testing)
+ #[test]
+    fn cant_edit_verified_error() {
+        let verified_stocktake = StocktakeRow {
+            id: "verified".to_string(),
+            status: StocktakeStatus::Finalised;
+            ..Default::default()
+        };
+
+        let mock_repo = MockStocktakeRowRepository {
+            find_one_by_id_result: Some(verified_stocktake)
+        };
+
+        let input = UpdateStocktake {
+            id: "verified".to_string(),
+            ..Default::default()
+        };
+
+       let error = validate(mock_repo, input).unwrap_err();
+        assert_eq!(error, UpdateStocktakeError::CannotEditFinalised);
+    }
 ```
 
-With mocking:
-```rs
-// Set up the broken invoice line, to be returned by the mock
-// Call the validate function with the mock - it fails as expected
-```
 
-Let's look at some code then!
+
+Let's look a little deeper.
 
 In Rust, mocking is made possible with traits. Traits describe the methods available on a struct (their names, input and output types) but they don't describe the internal workings. This is the trait for our Clinician Row Repository:
 
@@ -196,7 +208,7 @@ Our runtime service code would pass in the usual repo:
  validate(clinician_repo, input)?;
 ```
 
-But in our tests, we can provide a different implementation! In our clinician repo layer, we also defined a Mock clinician row repo, and implemented the trait:
+But in our tests, we can provide a different implementation! We also defined a `mock` clinician row repo, and implemented the trait:
 
 ```rs
 #[derive(Default)]
@@ -233,7 +245,11 @@ This allows our test setup to look a little more like this:
     }
 ```
 
-No in-memory database setup, no extra test data required. You'll notice the MockClinicianRowRepository has a `find_one_by_id_result` - a helper field, so we only need to set the expected value, rather implementing the whole `find_one_by_id` method for each test.
+No in-memory database setup, no extra test data required. We used mocking to set up the exact environment we needed for the area of code under test, and nothing more.
+
+#### A little deeper
+
+You'll notice the MockClinicianRowRepository has a `find_one_by_id_result` - a helper field, so we only need to set the expected value, rather implementing the whole `find_one_by_id` method for each test.
 
 Mocking gives us lots of flexibility though, if we wanted, we could have implemented the mock `find_one_by_id` as:
 
