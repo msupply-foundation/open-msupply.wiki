@@ -159,7 +159,7 @@ When I test each `validate` step in the service layer, the dependency is our dat
 
 
 
-Let's look a little deeper.
+#### How does it work?
 
 In Rust, mocking is made possible with traits. Traits describe the methods available on a struct (their names, input and output types) but they don't describe the internal workings. This is the trait for our Clinician Row Repository:
 
@@ -170,7 +170,7 @@ pub trait ClinicianRowRepositoryTrait<'a> {
 }
 ```
 
-Then, our usual runtime code  implements this trait, here is a snippet:
+Then, our usual runtime code ClinicianRowRepository implements this trait, here is a snippet:
 
 ```rs
 impl<'a> ClinicianRowRepositoryTrait<'a> for ClinicianRowRepository<'a> {
@@ -208,7 +208,7 @@ Our runtime service code would pass in the usual repo:
  validate(clinician_repo, input)?;
 ```
 
-But in our tests, we can provide a different implementation! We also defined a `mock` clinician row repo, and implemented the trait:
+But in our tests, we can provide a different implementation! We define a `mock` clinician row repo, and implement the same trait - except this time, we just return some data, rather than accessing any database:
 
 ```rs
 #[derive(Default)]
