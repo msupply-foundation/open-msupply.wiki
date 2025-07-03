@@ -10,6 +10,7 @@
   - [Feature flagging](./Feature-development)
 - [Refactoring](./Refactoring)
 - [GH Actions](./Github-Actions)
+  - [Nightly Automated Builds](./Nightly---Automated-Builds)
   - [Client Code Checks](./Client-Code---Checks)
 - [Test Scripts](./Test-Scripts-🧪)
 
