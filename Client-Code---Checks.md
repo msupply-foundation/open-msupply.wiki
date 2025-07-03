@@ -1,5 +1,3 @@
-# Client Code Checks  
-
 This GitHub Actions workflow ensures that the client-side code is correctly formatted, free of linting errors, and successfully recompiled.  
 
 ## Triggering the Workflow  
