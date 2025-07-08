@@ -22,7 +22,7 @@ For us, "development done" of an issue means:
 - All added logic has associated unit tests
 - GraphQL nodes added to an API contract test (types based - ensure stability of GQL API for 3rd party consumers)
 - Issue acceptance criteria have been met
-- Draft documentation has been added to the Google Doc (reference docs for users)
+- Bullet points of the changed areas have been added to the Draft Docs Google Doc (to be written into the external docs by RC phase)
 - Internal documentation written for any patterns added (where sensible, may be comments, README, KDD...)
 - If internal docs are missing for existing pattern, context, command etc.
   - At minimum, add a TLDR in relevant place
