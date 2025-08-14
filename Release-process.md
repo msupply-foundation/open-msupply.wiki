@@ -37,23 +37,26 @@ Here's an outline of the steps to take when making a release. Think of this as y
 
 * [ ] Check that [weblate](https://translate.msupply.org/projects/open-msupply/#repository) has pushed all changes to the repo before making the release branch! 
 * [ ] Name the release branch `v*RC` to ensure branch protection e.g. v2.1.0-RC, v1.0.0-RC
-* [ ] Git fetch 
-* [ ] Pull release branch & main
-* [ ] (maybe) Bump the version in the root `package.json`
-* [ ] Push the changes
-* [ ] Add tag `git tag vX.Y.Z`
-* [ ] Push tag `git push origin vX.Y.Z`
-* [ ] Create android build
-* [ ] Draft a new pre-release on GitHub (make sure to link the to the issues instead of PR and remove author. Features should link to `epics` and have a small description next to them describing what the feature is)
-* [ ] Edit details
-* [ ] Upload assets
-* [ ] Create a new milestone for the next RC
+* [ ] Update package json from e.g. `2.1.0-develop` to `2.1.0-rc`
+* [ ] Publish the branch
+
+The `v*-RC` structure of the branchname will be picked up by our [nightly build process](https://github.com/msupply-foundation/open-msupply/wiki/Nightly---Automated-Builds). Installers for the RC will be built and published each night.
+
+#### Urgent builds
+
+If an urgent build is required, rather than waiting for nightly build, simply create a tag:
+
+- `git tag v2.1.0-rc-170125-2` (this example uses the date + `-2` to help distiguish, but you can use whatever suffix)
+- `git push origin tag v2.1.0-rc-170125-2` 
+
+The `v` prefix will get picked up by our actions and kick of a build. 
 
 ### Release
 
 * [ ] Merge feature branch to main
 * [ ] Merge main to develop
 * [ ] Delete the release branch
+* [ ] Create a tag for the release version e.g. `v2.1.0` and push to kick of installers
 * [ ] Post in `omSupply Releases` in Telegram to announce the new release
 
 ## Branches overview
