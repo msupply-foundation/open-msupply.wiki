@@ -96,9 +96,8 @@ We create the release candidate branch after PR merge deadline.
    ```
 
 
-1. Create a new milestone `vX.Y.Z-RCx` (Replace with next RC version for history) and move all the uncompleted issues for version into this milestone so testers know which bugs have been fixed with what version in their tester board. From here, any bug fixes as a result of QA will go into the release branch
 
-1. Move any incomplete issues (that aren't to be fixed in the RCs) into the Carryover milestone to be re-triaged
+1. Triage any incomplete issues - move any that won't be finished during RC phase into the Carryover milestone to be re-triaged
 
 1. When the code is ready to release, navigate to the project on
    [Github](www.github.com) and open a pull request with the following branch
@@ -121,11 +120,6 @@ We create the release candidate branch after PR merge deadline.
 
    note that for the Jenkins build, the tag must start with `v`
 
-1. Create the android build
-   ```
-   cd ./client
-   yarn android:build:release
-   ```
 
 1. Now you are ready to create the actual release. Navigate to the [project page](https://github.com/openmsupply/open-msupply/releases)
    on Github and draft a new release (or pre-release for RC versions)
@@ -160,19 +154,19 @@ We create the release candidate branch after PR merge deadline.
 
 ## QA Cycle
 
-1. Move all completed issues that are in milestone `vX.Y.Z-RCx` into the version milestone.
 
 1. Update docs for current version (see below)
 
 1. Do daily triage for critical bugs that may stop the user from using some functionality and add them to the RCx milestone.
 
-1. Evenly assign bug issues to each team.
 
 ### Documentation updates
 
 Public documentation for new features should be written by the team that built the feature. However, PRs for bug fixes/small enhancements throughout the cycle which have UI changes will be assigned a `docs: external` label. 
 
 Once in the testing sprint, filter `Done` PRs by `docs: external`, and update any relevant screenshots/descriptions. The `docs: external` label can then be replaced with `docs: done`.
+
+Where possible, teams should write docs as they go, rather than leaving this to the end :)
 
 ### QA Process
 
