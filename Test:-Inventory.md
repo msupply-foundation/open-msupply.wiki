@@ -9,6 +9,8 @@
 - [ ] Make sure filtering, sorting, rows per page and clicking between different pages work as expected. 
 - [ ] You should also be able to delete a location.
 
+<img width="1170" height="215" alt="Image" src="https://github.com/user-attachments/assets/522fc823-edb8-44eb-8e14-b153b2d6805e" />
+
 #  View Stock
 
 - [ ] Click on 'View stock' and a list of all stock available should come up.
