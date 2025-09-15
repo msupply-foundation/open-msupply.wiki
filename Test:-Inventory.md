@@ -8,6 +8,7 @@
 - [ ] You can also export your location list -> clicking on `Export` button will download a CSV file to your device. Make sure all the details are matching, and that locations that are not on hold have `FALSE` in the respective column.
 - [ ] Make sure filtering, sorting, rows per page and clicking between different pages work as expected. 
 - [ ] You should also be able to delete a location.
+- [ ] To test location volumes, use the diagram below and see if the values are showing up correctly
 
 <img width="1170" height="215" alt="Image" src="https://github.com/user-attachments/assets/522fc823-edb8-44eb-8e14-b153b2d6805e" />
 
