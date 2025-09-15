@@ -20,7 +20,7 @@
 - [ ] By clicking on 'cancel' the window closes and nothing happens
 - [ ] By clicking on 'Save' a .csv file is downloaded.
 - [ ] Click on any item line and a new window will prompt with more details like pack Qty, Cost Price, etc 
-* * ![Screenshot 2024-03-22 at 5 16 20 PM](https://github.com/msupply-foundation/open-msupply/assets/132425096/c3e8f39c-4b28-4b4f-a8a5-7f2712589276)
+* ![Screenshot 2024-03-22 at 5 16 20 PM](https://github.com/msupply-foundation/open-msupply/assets/132425096/c3e8f39c-4b28-4b4f-a8a5-7f2712589276)
 - [ ] You should be able to edit the details if you have the correct permissions
 - [ ] If you click on 'On hold' no stock can be issued from that specific batch.
 ![Screenshot 2024-03-22 at 5 17 50 PM](https://github.com/msupply-foundation/open-msupply/assets/132425096/a10f7ff2-7140-459e-bdbf-7ad8f794588e)
