@@ -1,6 +1,6 @@
 The new implementation of front-end **Data Tables** uses the [**Material React Table**](https://www.material-react-table.com/) library, which is Material-UI wrapper around [**Tanstack Table**](https://tanstack.com/table/latest) — **Tanstack Table** provides a powerful (though headless) table framework, and **Material React Table** provides Material UI components to work with it.
 
-Both those libraries are very well-documented, so you are encouraged to read and understand the relevant areas if you need to make any changes to our implementations.
+Both those libraries are very well documented, so you are encouraged to read and understand the relevant areas if you need to make any changes to our implementations.
 
 These new tables provide much-expanded functionality for the user as well as making implementation and configuration simpler and more powerful for developers. New functionality (for the user) includes:
 - 🚀 Much better **performance**, even with tables that have thousands of rows
@@ -74,7 +74,7 @@ return <>
 ### Input props
 
 **Required**:
-- `tableId`: Must be unique throughout the whole app — this is used as part of the data key when the table config is saved to local storage
+- `tableId`: Must be unique throughout the whole app — this is used as part of the data key when the table config is saved to local storage. You should stick to the naming pattern established for the Outbound Shipments, which includes the area of the app and the specific table, e.g. `outbound-shipment-detail-view`
 - `columns`: Column definitions, as described [below](#column-definitions)
 - `data`: `T[] | undefined` The data to display, as an array of objects which correspond to rows in the table
 
