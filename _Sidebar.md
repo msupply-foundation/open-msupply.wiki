@@ -8,6 +8,7 @@
 - [Patterns](./Patterns)
   - [Unit testing & mocking](./Dev-‐-Unit-Testing)
   - [Feature flagging](./Feature-development)
+  - [Table implementation](./Dev-‐-Table-implementation)
 - [Refactoring](./Refactoring)
 - [GH Actions](./Github-Actions)
   - [Nightly Automated Builds](./Nightly---Automated-Builds)
