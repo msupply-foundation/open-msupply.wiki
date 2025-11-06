@@ -184,6 +184,8 @@ If you require a more complex way of extracting the required data, provide an `a
 
 If you use an `accessorFn`, you must also provide an `id` — a unique identifier for the column. (This is not necessary with an `accessorKey`, as the `accessorKey` also serves as a unique id.)
 
+The `id` or `accessorKey` is the same key used for filtering and sort, which is updated via the URL, so ensure you use the correct key required by the API.
+
 The `header` is simply the string to display as the header row of the column.
 
 > [!TIP]
@@ -194,6 +196,7 @@ The `header` is simply the string to display as the header row of the column.
 You have access to the full range of [MRT column properties](https://www.material-react-table.com/docs/api/column-options) if required, but most of the time the defaults we've specified in our custom hooks will be adequate. We've also defined a handful of our own "convenience" properties which map to groups of column properties (or more complex versions) internally, or define additional functionality:
 
 - `description`: Short explanation of the column. Displays in the Column context menu (three dots), and is useful to expand on the column header, which should be kept as concise as possible.
+- `filterKey`: As explained above, the `id`/`accessorKey` will be the filter key. However, if they need to be different due to API configuration, you can specify a distinct filter key here.
 - `columnType`: `ColumnType enum` A shorthand property that maps to all the MRT properties required to properly display a certain data type. Default is `string`, but valid variants (as of 26/09/2025) are:
   - `ColumnType.String`
   - `ColumnType.Number` — renders a `NumericTextDisplay` component, right-aligned
