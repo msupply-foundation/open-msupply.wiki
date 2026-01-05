@@ -86,6 +86,7 @@ return <>
 - `getIsRestrictedRow`: `(row: T) => boolean` Tester function to determine if a row should be `disabled` — i.e. greyed out and unable to be clicked
 - `groupByField`: `string` field (property on row type) to be used for matching when "Grouping" is enabled
 - `noDataElement`: `React.ReactNode` JSX to display when there is no data to display in the table. Defaults to a generic "Nothing to display" icon and message
+- `noUrlFiltering`: `boolean` used to disable storing filter state in the url. This is useful when you have a table in a popup and don't want its filters to affect other tables on the page or persist when the popup is closed.
 
 The above should be sufficient for most implementations, but all of the Material React Table options are available to use if needed: https://www.material-react-table.com/docs/api/table-options
 
