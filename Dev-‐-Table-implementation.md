@@ -85,7 +85,7 @@ return <>
 - `initialSort`: `{ key: string; dir: 'asc' | 'desc' }` Field to sort data by initially, as per the `UrlQuerySort` type in `useUrlQueryParams`
 - `getIsPlaceholderRow`: `(row: T) => boolean` Tester function to determine if a row should be formatted as a **placeholder** 
 - `getIsRestrictedRow`: `(row: T) => boolean` Tester function to determine if a row should be `disabled` — i.e. greyed out and unable to be clicked
-- `groupByField`: `string` field (property on row type) to be used for matching when "Grouping" is enabled
+- `grouping`: `{ enabled: boolean; field?: string; groupedByDefault?: boolean }` used to enable grouping for the table as well as define what column to group on. Currently only works on non paginated tables.
 - `noDataElement`: `React.ReactNode` JSX to display when there is no data to display in the table. Defaults to a generic "Nothing to display" icon and message
 - `noUrlFiltering`: `boolean` used to disable storing filter state in the url. This is useful when you have a table in a popup and don't want its filters to affect other tables on the page or persist when the popup is closed.
 
