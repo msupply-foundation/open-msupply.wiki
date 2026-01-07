@@ -77,6 +77,7 @@ return <>
 - `tableId`: Must be unique throughout the whole app — this is used as part of the data key when the table config is saved to local storage. You should stick to the naming pattern established for the Outbound Shipments, which includes the area of the app and the specific table, e.g. `outbound-shipment-detail-view`
 - `columns`: Column definitions, as described [below](#column-definitions)
 - `data`: `T[] | undefined` The data to display, as an array of objects which correspond to rows in the table
+- `totalCount`: `number` Number of rows in the table, only required for paginated tables
 
 **Optional**: 
 - `onRowClick`: `(row: T) => void` Callback to execute when table rows are clicked
