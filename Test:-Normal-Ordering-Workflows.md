@@ -53,7 +53,8 @@ There is a customer store (**store A**) and a supplying store (**store B**).
 - [ ] Since this is a result of a **stock transfer** (i.e., through a transaction from one omSupply store to another), you will see a message - it will be something like `this shipment was created automatically...`
 - [ ] Check that all the items from Outbound Shipment are showing in the Inbound Shipment. The `Unit Qty` value is the same as the value entered in the Outbound Shipment.
 - [ ] The `Add item` button is disabled until the status of the shipment is `Delivered`.
-- [ ] When you confirm shipment as `Delivered`, the item ledger will have the quantity added - you can check under `Inventory` -> `View Stock` and under `Catalogue` -> `Items` -> `your item's ledger`.
+- [ ] When you confirm shipment as `Delivered`, the item ledger will **NOT** have the quantity added - you can check under `Inventory` -> `View Stock` and under `Catalogue` -> `Items` -> `your item's ledger`.
 - [ ] The `Add item` button is now enabled - you can add new items to the Inbound Shipment.
+- [ ] When you confirm shipment as `Received`, the item ledger will have the quantity added - you can check under `Inventory` -> `View Stock` and under `Catalogue` -> `Items` -> `your item's ledger`.
 - [ ] As this is a testing suite for workflow only, we will not be covering the in-depth testing of filters, adding items and buttons on the screen - this will be done as a part of [Replenishment](https://github.com/msupply-foundation/open-msupply/wiki/Test:-Replenishment) testing further on.
 - [ ] Confirm the shipment as `Verified` - now the Inbound Shipment is not editable anymore.
