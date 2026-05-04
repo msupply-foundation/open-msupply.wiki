@@ -7,6 +7,7 @@ On top of managing the milestone and creating the release, the release team will
 - Triage incoming bugs
 - Liaise with QA
 - Update docs before the release
+- Update the [release spreadsheet](https://docs.google.com/spreadsheets/d/1VmviJcym4owNtLXq2uQRG4k4PHhN3_BJA004m8l3iao) with expected release dates and status
 
 ## Daily bug triage
 
